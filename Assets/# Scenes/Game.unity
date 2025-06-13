@@ -561404,6 +561404,10 @@ PrefabInstance:
       propertyPath: spawnPoint
       value: 
       objectReference: {fileID: 251919489}
+    - target: {fileID: 1839048686389832819, guid: de85055c3214e8c40b3f231938ba078c, type: 3}
+      propertyPath: spawnPoint
+      value: 
+      objectReference: {fileID: 251919489}
     - target: {fileID: 7128082598401766802, guid: de85055c3214e8c40b3f231938ba078c, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

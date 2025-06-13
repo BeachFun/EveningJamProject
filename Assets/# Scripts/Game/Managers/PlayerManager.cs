@@ -8,6 +8,7 @@ public class PlayerManager : MonoBehaviour
     [SerializeField] private Transform spawnPoint;
     [SerializeField] private GameObject playerPrefab;
 
+    [Inject] private DiContainer container;
     [Inject] private CheckpointManager checkpointManager;
 
     private PlayerController currentPlayer;
@@ -35,6 +36,8 @@ public class PlayerManager : MonoBehaviour
             currentPlayer = Instantiate(playerPrefab, spawnPoint.position, spawnPoint.rotation)
                 .GetComponent<PlayerController>();
 
+            container.Inject(currentPlayer);
+
             currentPlayer.OnKilled.AddListener(OnKill);
         }
         else
@@ -51,12 +54,12 @@ public class PlayerManager : MonoBehaviour
         if (point is null) SpawnPlayer();
         else
         {
-            currentPlayer._fpsController.enabled = false;
+            currentPlayer.fpsController.enabled = false;
             Vector3 pos = point.transform.position;
             pos.y += 2f;
             currentPlayer.transform.position = pos;
             currentPlayer.transform.rotation = point.transform.rotation;
-            currentPlayer._fpsController.enabled = true;
+            currentPlayer.fpsController.enabled = true;
         }
     }
 }

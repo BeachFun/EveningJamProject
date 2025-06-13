@@ -8,7 +8,9 @@ public class GameManagersInstaller : MonoInstaller
     {
         DiContainer = Container;
 
+        Container.Bind<CheckpointManager>().FromNew().AsSingle().NonLazy();
         Container.Bind<GameoverManager>().FromComponentInHierarchy().AsSingle().NonLazy();
+        Container.Bind<PlayerManager>().FromComponentInHierarchy().AsSingle().NonLazy();
         Container.Bind<TimeManager>().FromComponentInHierarchy().AsSingle().NonLazy();
     }
 }

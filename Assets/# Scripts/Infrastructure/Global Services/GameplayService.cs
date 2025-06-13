@@ -6,12 +6,11 @@ using R3;
 
 namespace Infrastructure
 {
-    public class GameService : ServiceBase, IGameService
+    public class GameplayService : ServiceBase, IGameService
     {
         [Inject] private GlobalStateService gameStateService;
         [Inject] private SceneService sceneService;
         [Inject] private InputService _inputService;
-        [Inject] private GameoverManager _gameoverManager;
 
 
         #region [Методы] Инициализация и запуск
@@ -21,11 +20,6 @@ namespace Infrastructure
             _inputService.EscapeIsDown
                 .Where(isDown => isDown)
                 .Subscribe(x => SwitchGameState())
-                .AddTo(this);
-
-            _gameoverManager.State
-                .Where(x => x != GameoverState.None)
-                .Subscribe(x => gameStateService.ChangeGameState(GlobalGameState.GameOver))
                 .AddTo(this);
 
             this.status.Value = LifecycleState.Started;

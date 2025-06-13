@@ -362,7 +362,7 @@ GameObject:
   - component: {fileID: 6503530739641881973}
   - component: {fileID: 3707686967538826305}
   m_Layer: 0
-  m_Name: Game service
+  m_Name: Gameplay service
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

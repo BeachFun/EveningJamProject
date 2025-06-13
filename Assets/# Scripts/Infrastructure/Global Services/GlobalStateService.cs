@@ -1,6 +1,7 @@
 using UnityEngine;
 using R3;
 using Core;
+using VInspector;
 
 namespace Infrastructure
 {
@@ -9,6 +10,7 @@ namespace Infrastructure
     /// </summary>
     public class GlobalStateService : ServiceBase
     {
+        [ShowInInspector]
         private readonly ReactiveProperty<GlobalGameState> _gameState = new();
 
         public ReadOnlyReactiveProperty<GlobalGameState> CurrentGameState => _gameState.ToReadOnlyReactiveProperty();

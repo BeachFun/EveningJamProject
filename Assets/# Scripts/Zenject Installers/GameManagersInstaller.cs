@@ -1,4 +1,5 @@
-﻿using Zenject;
+﻿using Game;
+using Zenject;
 
 public class GameManagersInstaller : MonoInstaller
 {
@@ -8,9 +9,16 @@ public class GameManagersInstaller : MonoInstaller
     {
         DiContainer = Container;
 
+        // Managers
         Container.Bind<CheckpointManager>().FromNew().AsSingle().NonLazy();
         Container.Bind<GameoverManager>().FromComponentInHierarchy().AsSingle().NonLazy();
         Container.Bind<PlayerManager>().FromComponentInHierarchy().AsSingle().NonLazy();
         Container.Bind<TimeManager>().FromComponentInHierarchy().AsSingle().NonLazy();
+
+        // Sensor System
+        Container.Bind<SensorManager>().AsSingle().WithArguments<int>(3).NonLazy();
+        Container.Bind<PowerSensor>().AsSingle().NonLazy();
+        Container.Bind<AuditorySensor>().AsSingle().NonLazy();
+        Container.Bind<ZombieSensor>().AsSingle().NonLazy();
     }
 }

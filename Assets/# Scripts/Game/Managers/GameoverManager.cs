@@ -8,6 +8,7 @@ public class GameoverManager : ManagerBase
     // поля для настройки условий победы или поражения
 
     [Inject] private UIService uiService;
+    [Inject] private GlobalStateService gameStateService;
 
     private readonly ReactiveProperty<GameoverState> state = new();
 
@@ -29,6 +30,8 @@ public class GameoverManager : ManagerBase
         state.Value = isWin
             ? GameoverState.Win
             : GameoverState.Lose;
+
+        gameStateService.ChangeGameState(GlobalGameState.GameOver);
 
         if (isWin)
             uiService?.OpenCanvas("VictoryScreen");

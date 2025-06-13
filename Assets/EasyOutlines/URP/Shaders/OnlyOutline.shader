@@ -161,9 +161,23 @@ Shader "Easy Outlines/Only Outline"
 		ENDHLSL
 
 		
+		Tags 
+        {
+            "RenderPipeline" = "UniversalPipeline"
+            "Queue" = "Transparent+500"  // Рендерим после основного меша, но до дочерних
+            "RenderType" = "Transparent"
+        }
+
+        // Настройка Stencil Buffer (чтобы контур не перекрывал родительский материал)
+        Stencil
+        {
+            Ref 1
+            Comp NotEqual  // Рендерим только там, где Stencil != 1
+            Pass Replace
+        }
+
 		Pass
 		{
-			
 			Name "Forward"
 			Tags { "LightMode"="UniversalForwardOnly" }
 

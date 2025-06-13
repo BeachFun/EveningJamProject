@@ -1,11 +1,17 @@
 using Zenject;
 using Infrastructure;
 using Infrastructure.Abstactions;
+using UnityEngine;
+using UnityEngine.Audio;
 
 public class GlobalServicesInstaller : MonoInstaller
 {
+    [SerializeField] private AudioMixer mixer;
+
     public override void InstallBindings()
     {
+        Container.Bind<AudioMixer>().FromInstance(mixer).AsSingle().NonLazy();
+
         // Low Level
         Container.Bind<ISceneLoader>().To<SceneLoader>().FromNew().AsSingle().NonLazy();
 

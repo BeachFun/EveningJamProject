@@ -2,6 +2,7 @@
 using UnityEngine.Audio;
 using R3;
 using Core;
+using Zenject;
 
 namespace Infrastructure
 {
@@ -12,8 +13,8 @@ namespace Infrastructure
         [SerializeField] private ReactiveProperty<float> _volumeMusic = new();
         [SerializeField] private ReactiveProperty<float> _volumeSFX = new();
         [SerializeField] private ReactiveProperty<float> _volumeVoice = new();
-        [Header("References")]
-        [SerializeField] private AudioMixer _mixer;
+
+        [Inject] private AudioMixer _mixer;
 
         public ReactiveProperty<float> MasterVolume => _volumeMaster;
         public ReactiveProperty<float> MusicVolume => _volumeMusic;

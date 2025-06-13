@@ -4,20 +4,22 @@ using UnityEngine;
 using UnityEngine.Events;
 using Zenject;
 using R3;
+using Game;
 
 [RequireComponent(typeof(FirstPersonController))]
-public class PlayerController : MonoBehaviour, IKillable
+public class Player : MonoBehaviour, IKillable
 {
-    [Header("Settings")]
-    //[SerializeField] private ;
     [Header("Actions")]
     [SerializeField, Space] private UnityEvent onKilled;
 
-    [HideInInspector] public FirstPersonController fpsController;
-
     [Inject] private GlobalStateService gameStateService;
+    [Inject] private PowerSensor powerSensor;
+
+    private FirstPersonController fpsController;
 
     public UnityEvent OnKilled => onKilled;
+    public FirstPersonController FpsController => fpsController;
+    public PowerState PowerState => powerSensor.State.CurrentValue;
 
 
     private void Awake()
@@ -36,4 +38,9 @@ public class PlayerController : MonoBehaviour, IKillable
     {
         OnKilled.Invoke();
     }
+}
+
+public enum PlayerPower
+{
+
 }

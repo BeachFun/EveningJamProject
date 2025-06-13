@@ -11,9 +11,9 @@ public class PlayerManager : MonoBehaviour
     [Inject] private DiContainer container;
     [Inject] private CheckpointManager checkpointManager;
 
-    private PlayerController currentPlayer;
+    private Player currentPlayer;
 
-    public PlayerController Player => currentPlayer;
+    public Player Player => currentPlayer;
 
 
     private void Start()
@@ -34,7 +34,7 @@ public class PlayerManager : MonoBehaviour
         if (playerPrefab != null && spawnPoint != null)
         {
             currentPlayer = Instantiate(playerPrefab, spawnPoint.position, spawnPoint.rotation)
-                .GetComponent<PlayerController>();
+                .GetComponent<Player>();
 
             container.Inject(currentPlayer);
 

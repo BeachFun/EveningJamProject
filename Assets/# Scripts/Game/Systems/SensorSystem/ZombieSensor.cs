@@ -2,6 +2,9 @@
 
 namespace Game
 {
+    /// <summary>
+    /// Сенсор в зависиомости от состояния позволяет видеть врагов через стены и пожирать врагов
+    /// </summary>
     public class ZombieSensor : Sensor
     {
         public ZombieSensor()
@@ -13,7 +16,7 @@ namespace Game
 
         private ReactiveProperty<ZombieSensorState> state = new();
 
-        public ReadOnlyReactiveProperty<ZombieSensorState> Sate => state.ToReadOnlyReactiveProperty();
+        public ReadOnlyReactiveProperty<ZombieSensorState> State => state.ToReadOnlyReactiveProperty();
 
         protected override void OnSensorStateUpdate()
         {

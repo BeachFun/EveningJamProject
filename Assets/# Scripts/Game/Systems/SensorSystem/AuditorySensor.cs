@@ -13,7 +13,7 @@ namespace Game
 
         private ReactiveProperty<AuditorySensorState> state = new();
 
-        public ReadOnlyReactiveProperty<AuditorySensorState> Sate => state.ToReadOnlyReactiveProperty();
+        public ReadOnlyReactiveProperty<AuditorySensorState> State => state.ToReadOnlyReactiveProperty();
 
         protected override void OnSensorStateUpdate()
         {

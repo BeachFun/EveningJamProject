@@ -11,30 +11,30 @@ namespace Game
             data.MaxLevel = new(2);
         }
 
-        private ReactiveProperty<PowerSensorState> state = new();
+        private ReactiveProperty<PowerState> state = new();
 
-        public ReadOnlyReactiveProperty<PowerSensorState> Sate => state.ToReadOnlyReactiveProperty();
+        public ReadOnlyReactiveProperty<PowerState> State => state.ToReadOnlyReactiveProperty();
 
         protected override void OnSensorStateUpdate()
         {
             if (data.IsLocked.CurrentValue)
             {
-                state.Value = PowerSensorState.Locked;
+                state.Value = PowerState.Locked;
                 return;
             }
 
             switch (data.Level.CurrentValue)
             {
-                case 0: state.Value = PowerSensorState.Weak; break;
-                case 1: state.Value = PowerSensorState.Medium; break;
-                case 2: state.Value = PowerSensorState.Strong; break;
+                case 0: state.Value = PowerState.Weak; break;
+                case 1: state.Value = PowerState.Medium; break;
+                case 2: state.Value = PowerState.Strong; break;
 
-                default: state.Value = PowerSensorState.None; break;
+                default: state.Value = PowerState.None; break;
             }
         }
     }
 
-    public enum PowerSensorState
+    public enum PowerState
     {
         None,
         Locked,

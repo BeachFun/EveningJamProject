@@ -25,15 +25,13 @@ public class GameoverManager : ManagerBase
     #endregion
 
 
-    public void Finish(bool isWin)
+    public void Finish(GameoverState state)
     {
-        state.Value = isWin
-            ? GameoverState.Win
-            : GameoverState.Lose;
+        this.state.Value = state;
 
         gameStateService.ChangeGameState(GlobalGameState.GameOver);
 
-        if (isWin)
+        if (state == GameoverState.Win)
             uiService?.OpenCanvas("VictoryScreen");
         else
             uiService?.OpenCanvas("GameoverScreen");
@@ -44,5 +42,6 @@ public enum GameoverState
 {
     None,
     Win,
-    Lose
+    LoseHunger,
+    LoseDetected
 }

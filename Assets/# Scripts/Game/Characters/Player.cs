@@ -15,7 +15,7 @@ public class Player : MonoBehaviour, IKillable
     [Inject] private GlobalStateService gameStateService;
     [Inject] private PowerSensor powerSensor;
 
-    private FirstPersonController fpsController;
+    [HideInInspector] public FirstPersonController fpsController;
 
     public UnityEvent OnKilled => onKilled;
     public FirstPersonController FpsController => fpsController;

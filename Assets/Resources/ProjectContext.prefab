@@ -175,6 +175,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aafee326dd594144397cf02bffa90c39, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  mixer: {fileID: 24100000, guid: 1b14474c1c2968c47bce6c5486e203ca, type: 2}
 --- !u!1 &3800075755778284499
 GameObject:
   m_ObjectHideFlags: 0
@@ -563,7 +564,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 28ac1539ffa2c08489f01d939ff2842b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _mixer: {fileID: 24100000, guid: 1b14474c1c2968c47bce6c5486e203ca, type: 2}
 --- !u!1 &8989746701778339102
 GameObject:
   m_ObjectHideFlags: 0

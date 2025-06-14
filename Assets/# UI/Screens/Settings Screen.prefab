@@ -491,7 +491,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   backgroundInactive: {fileID: 21300000, guid: 03a3bb5b68c30e64588a3c5b9fb73b01, type: 3}
-  backgroundActive: {fileID: 21300000, guid: 19a26697051a72144b1648403dfa31d2, type: 3}
+  backgroundActive: {fileID: 21300000, guid: d615016ff18cacd43acb2880bd61400e, type: 3}
   tabButtons:
   - Key: {fileID: 2664761068375743998}
     Value: {fileID: 1594583057837745850}

@@ -105,6 +105,7 @@ MonoBehaviour:
         - globalObjectIdString: GlobalObjectId_V1-2-ffc1c327cd7cd8d409918da489393d01-908531838-0
         - globalObjectIdString: GlobalObjectId_V1-2-ffc1c327cd7cd8d409918da489393d01-1105307411-0
         - globalObjectIdString: GlobalObjectId_V1-2-ffc1c327cd7cd8d409918da489393d01-342578351165311866-1247064172555897084
+        - globalObjectIdString: GlobalObjectId_V1-2-ffc1c327cd7cd8d409918da489393d01-2112599648-0
         values:
         - colorIndex: 0
           iconNameOrGuid: Settings Icon
@@ -120,6 +121,8 @@ MonoBehaviour:
           iconNameOrGuid: Canvas Icon
         - colorIndex: 0
           iconNameOrGuid: Settings Icon
+        - colorIndex: 0
+          iconNameOrGuid: DirectionalLight Icon
     - goDatas_byGlobalId:
         keys:
         - globalObjectIdString: GlobalObjectId_V1-2-51a9342bc74466e44ad4c74bfc8c7448-1020440602-0

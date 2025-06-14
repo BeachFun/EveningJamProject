@@ -14,7 +14,7 @@ public class PMCanvas : CanvasBase
     {
         if (stateService is null || _uiService is null)
         {
-            GameManagersInstaller.DiContainer.Inject(this); // TODO: заделать дыру
+            GlobalServicesInstaller.DiContainer.Inject(this); // TODO: заделать дыру
         }
 
         stateService.CurrentGameState

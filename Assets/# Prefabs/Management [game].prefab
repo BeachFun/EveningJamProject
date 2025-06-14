@@ -320,7 +320,7 @@ GameObject:
   m_Component:
   - component: {fileID: 8019940678000157892}
   - component: {fileID: 5111453432160064732}
-  - component: {fileID: 3382171434052298381}
+  - component: {fileID: 2079988101740912162}
   m_Layer: 0
   m_Name: Interaction system
   m_TagString: Untagged
@@ -359,7 +359,7 @@ MonoBehaviour:
   interactableLayer:
     serializedVersion: 2
     m_Bits: 128
---- !u!114 &3382171434052298381
+--- !u!114 &2079988101740912162
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

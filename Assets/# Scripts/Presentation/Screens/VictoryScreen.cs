@@ -9,7 +9,7 @@ public class VictoryScreen : ScreenBase
     {
         base.Awake();
 
-        GameManagersInstaller.DiContainer.Inject(this);
+        GlobalServicesInstaller.DiContainer.Inject(this); // TODO: заделать дыру
     }
 
     public void Exit()

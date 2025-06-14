@@ -15,6 +15,11 @@ public class HungerSkill : SensorSkill
 
     private void Awake()
     {
+        GameManagersInstaller.DiContainer.Inject(this); // TODO: заделать дыру
+    }
+
+    private void Start()
+    {
         sensor.State
             .Subscribe(x => OnSensorStateUpdate())
             .AddTo(this);

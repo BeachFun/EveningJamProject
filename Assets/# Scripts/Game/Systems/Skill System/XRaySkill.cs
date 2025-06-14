@@ -15,6 +15,11 @@ public class XRaySkill : SensorSkill
 
     private void Awake()
     {
+        GameManagersInstaller.DiContainer.Inject(this); // TODO: заделать дыру
+    }
+
+    private void Start()
+    {
         sensor.State
             .Subscribe(x => OnSensorStateUpdate())
             .AddTo(this);
@@ -26,6 +31,8 @@ public class XRaySkill : SensorSkill
 
         enemies = FindObjectsByType<Enemy>(FindObjectsSortMode.None);
 
+        if (enemies is null) return;
+
         enemies
             .Where(x => x != null)
             .ToList()
@@ -35,6 +42,8 @@ public class XRaySkill : SensorSkill
     public override void Deactivate()
     {
         base.Deactivate();
+
+        if (enemies is null) return;
 
         enemies
             .Where(x => x != null)

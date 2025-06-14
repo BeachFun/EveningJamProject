@@ -870,6 +870,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1536987904408982064}
+  - component: {fileID: 3685207359862697087}
+  - component: {fileID: 6318910167433912848}
   - component: {fileID: 4878619471065073738}
   m_Layer: 0
   m_Name: NPC_Punk_Male_02
@@ -914,6 +916,43 @@ Transform:
   - {fileID: 6572800431852893854}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3685207359862697087
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2170641525546862730}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c22bbe2f684042d4dbe9fc7c9e7ab24b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _animator: {fileID: 4878619471065073738}
+  _rigidbody: {fileID: 0}
+  _moveSpeed: 3
+  _stoppingDistance: 0.2
+  _rotationSpeed: 10
+--- !u!114 &6318910167433912848
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2170641525546862730}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3195e6ec92d1d24690bc1090f59e423, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _viewDistance: 10
+  _viewAngle: 60
+  _obstacleMask:
+    serializedVersion: 2
+    m_Bits: 0
+  _rayCount: 50
+  _idleColor: {r: 0, g: 1, b: 1, a: 0.2}
+  _detectedColor: {r: 1, g: 0, b: 0, a: 0.3}
 --- !u!95 &4878619471065073738
 Animator:
   serializedVersion: 7
@@ -924,7 +963,7 @@ Animator:
   m_GameObject: {fileID: 2170641525546862730}
   m_Enabled: 1
   m_Avatar: {fileID: 9000000, guid: f3aa3c15af1915d47b2095266d6e1eb6, type: 3}
-  m_Controller: {fileID: 9100000, guid: aaece1b872798584983b1bbaf7e1c6fc, type: 2}
+  m_Controller: {fileID: 0}
   m_CullingMode: 1
   m_UpdateMode: 0
   m_ApplyRootMotion: 1

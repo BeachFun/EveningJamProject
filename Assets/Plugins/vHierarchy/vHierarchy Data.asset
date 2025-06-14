@@ -103,6 +103,8 @@ MonoBehaviour:
         - globalObjectIdString: GlobalObjectId_V1-2-ffc1c327cd7cd8d409918da489393d01-1466908417-0
         - globalObjectIdString: GlobalObjectId_V1-2-ffc1c327cd7cd8d409918da489393d01-852742900-0
         - globalObjectIdString: GlobalObjectId_V1-2-ffc1c327cd7cd8d409918da489393d01-908531838-0
+        - globalObjectIdString: GlobalObjectId_V1-2-ffc1c327cd7cd8d409918da489393d01-1105307411-0
+        - globalObjectIdString: GlobalObjectId_V1-2-ffc1c327cd7cd8d409918da489393d01-342578351165311866-1247064172555897084
         values:
         - colorIndex: 0
           iconNameOrGuid: Settings Icon
@@ -114,6 +116,10 @@ MonoBehaviour:
           iconNameOrGuid: Canvas Icon
         - colorIndex: 0
           iconNameOrGuid: Camera Icon
+        - colorIndex: 0
+          iconNameOrGuid: Canvas Icon
+        - colorIndex: 0
+          iconNameOrGuid: Settings Icon
     - goDatas_byGlobalId:
         keys:
         - globalObjectIdString: GlobalObjectId_V1-2-51a9342bc74466e44ad4c74bfc8c7448-1020440602-0

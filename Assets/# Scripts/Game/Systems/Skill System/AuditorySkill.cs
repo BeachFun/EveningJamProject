@@ -11,15 +11,18 @@ public class AuditorySkill : SensorSkill
 
     private void Awake()
     {
-        sensor.State
-            .Subscribe(x => OnSensorStateUpdate())
-            .AddTo(this);
+        GameManagersInstaller.DiContainer.Inject(this); // TODO: заделать дыру
     }
 
     private void Start()
     {
+        sensor.State
+            .Subscribe(x => OnSensorStateUpdate())
+            .AddTo(this);
+
         Activate();
     }
+
 
     public override void Activate()
     {

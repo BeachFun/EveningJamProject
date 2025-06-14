@@ -8,8 +8,12 @@ public class GlobalServicesInstaller : MonoInstaller
 {
     [SerializeField] private AudioMixer mixer;
 
+    public static DiContainer DiContainer;
+
     public override void InstallBindings()
     {
+        DiContainer = Container;
+
         Container.Bind<AudioMixer>().FromInstance(mixer).AsSingle().NonLazy();
 
         // Low Level

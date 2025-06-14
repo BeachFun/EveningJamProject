@@ -229,7 +229,7 @@ MonoBehaviour:
   isVisible: 1
   ConfirmLabel: "\u041D\u0430\u0436\u043C\u0438\u0442\u0435 \u043B\u044E\u0431\u0443\u044E
     \u043A\u043D\u043E\u043F\u043A\u0443"
-  progressBar: {fileID: 0}
+  progressBar: {fileID: 5454997387027575886}
   textNeedConfirm: {fileID: 8863474021644969135}
 --- !u!1 &5454997387027575886
 GameObject:

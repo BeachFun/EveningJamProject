@@ -8,7 +8,6 @@ public class PlayerManager : MonoBehaviour
     [SerializeField] private Transform spawnPoint;
     [SerializeField] private GameObject playerPrefab;
 
-    [Inject] private DiContainer container;
     [Inject] private CheckpointManager checkpointManager;
 
     private Player currentPlayer;
@@ -36,7 +35,7 @@ public class PlayerManager : MonoBehaviour
             currentPlayer = Instantiate(playerPrefab, spawnPoint.position, spawnPoint.rotation)
                 .GetComponent<Player>();
 
-            container.Inject(currentPlayer);
+            GameManagersInstaller.DiContainer.Inject(currentPlayer);
 
             currentPlayer.OnKilled.AddListener(OnKill);
         }

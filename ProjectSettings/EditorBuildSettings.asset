@@ -6,9 +6,6 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
-  - enabled: 1
     path: Assets/# Scenes/Bootstrap.unity
     guid: 9c70cc81518ab7c438055e714dbf7185
   - enabled: 1
@@ -18,11 +15,11 @@ EditorBuildSettings:
     path: Assets/# Scenes/PreGame.unity
     guid: bac88977c5e593344b6d32c120a8fbd5
   - enabled: 1
-    path: Assets/# Scenes/GameHUD.unity
-    guid: ec1dec0f4d096064cb1e7fe7a447e6f2
-  - enabled: 1
     path: Assets/# Scenes/Game.unity
     guid: ffc1c327cd7cd8d409918da489393d01
+  - enabled: 1
+    path: Assets/# Scenes/Game_Environment.unity
+    guid: 2d9a57f2e57d08948ada7849cd469443
   - enabled: 1
     path: Assets/# Scenes/GUI.unity
     guid: 286d0a65d45ece4419ab59368fcad6fa

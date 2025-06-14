@@ -145,6 +145,8 @@ AudioMixerController:
     name: MasterVolume
   - guid: 1de95d798db022f4ab04b402fe102518
     name: MusicVolume
+  - guid: 36cb15a954e1be846960ceb0a6040646
+    name: NPCVoiceVolume
   - guid: 81723c993b353de4d9052bbdb974c9b2
     name: SFXVolume
   - guid: f5682fa68cdda3048b7a3a01004a3231

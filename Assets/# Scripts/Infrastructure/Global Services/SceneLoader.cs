@@ -24,6 +24,7 @@ namespace Infrastructure
         public async UniTask UnloadSceneAsync(string sceneName)
         {
             // TODO: Можно улучшить, чтобы был экран выгрузки сцены, если сцена нагруженная
+            if (string.IsNullOrEmpty(sceneName)) return;
 
             SceneManager.UnloadSceneAsync(sceneName);
         }
@@ -51,7 +52,7 @@ namespace Infrastructure
             currentLoadOp.allowSceneActivation = false;
 
             // Обновление прогресса
-            while (currentLoadOp.progress <= 0.9f)
+            while (currentLoadOp.progress < 0.79f)
             {
                 progress.Value = currentLoadOp.progress;
                 await UniTask.Yield();

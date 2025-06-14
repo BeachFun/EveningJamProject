@@ -56,7 +56,7 @@ namespace Infrastructure
             {
                 Pause();
             }
-            else
+            else if (gameStateService.CurrentGameState.CurrentValue == GlobalGameState.Paused)
             {
                 Resume();
             }

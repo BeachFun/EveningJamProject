@@ -53,7 +53,7 @@ public class AuditorySkill : SensorSkill
         mixer.SetFloat("AuditoryVolume", ToLinear(value));
 
     private void UpdateVoiceMixer(float value) =>
-        mixer.SetFloat("VoiceVolume", ToLinear(value));
+        mixer.SetFloat("NPCVoiceVolume", ToLinear(value));
 
     private float ToLinear(float volume) => Mathf.Approximately(volume, 0f) ? -80f : 20f * Mathf.Log10(volume);
 }

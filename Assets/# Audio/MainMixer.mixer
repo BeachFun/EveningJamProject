@@ -20,6 +20,20 @@ AudioMixerGroupController:
   m_Mute: 0
   m_Solo: 0
   m_BypassEffects: 0
+--- !u!244 &-3159609025197860813
+AudioMixerEffectController:
+  m_ObjectHideFlags: 3
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_EffectID: 5773204e07c346e409730ddcb823ea7a
+  m_EffectName: Attenuation
+  m_MixLevel: 30a5f8b11d6ee2b4aba7afb46d1ef4cf
+  m_Parameters: []
+  m_SendTarget: {fileID: 0}
+  m_EnableWetMix: 0
+  m_Bypass: 0
 --- !u!244 &-2529845481407547130
 AudioMixerEffectController:
   m_ObjectHideFlags: 3
@@ -34,6 +48,25 @@ AudioMixerEffectController:
   m_SendTarget: {fileID: 0}
   m_EnableWetMix: 0
   m_Bypass: 0
+--- !u!243 &-2486080929670770905
+AudioMixerGroupController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: NPC Voice
+  m_AudioMixer: {fileID: 24100000}
+  m_GroupID: 589fe7ada3e5b8445b89028399724345
+  m_Children: []
+  m_Volume: 36cb15a954e1be846960ceb0a6040646
+  m_Pitch: f889886819384cd45b83cc46075c5937
+  m_Send: 00000000000000000000000000000000
+  m_Effects:
+  - {fileID: -3159609025197860813}
+  m_UserColorIndex: 0
+  m_Mute: 0
+  m_Solo: 0
+  m_BypassEffects: 0
 --- !u!244 &-1986515960391599999
 AudioMixerEffectController:
   m_ObjectHideFlags: 3
@@ -123,6 +156,7 @@ AudioMixerController:
     - 15b65b51b9c331d4091b7fd669b0bdc1
     - 242bcac36e4321d4b812512e3b29eff2
     - 6fcefb031a369e746aadec6e33d72439
+    - 589fe7ada3e5b8445b89028399724345
     name: View
   m_CurrentViewIndex: 0
   m_TargetSnapshot: {fileID: 24500006}
@@ -184,7 +218,8 @@ AudioMixerGroupController:
   m_Name: Voice
   m_AudioMixer: {fileID: 24100000}
   m_GroupID: 242bcac36e4321d4b812512e3b29eff2
-  m_Children: []
+  m_Children:
+  - {fileID: -2486080929670770905}
   m_Volume: f5682fa68cdda3048b7a3a01004a3231
   m_Pitch: 80ea0432517e6d44786c488136e25025
   m_Send: 00000000000000000000000000000000

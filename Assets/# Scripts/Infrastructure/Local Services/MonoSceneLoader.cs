@@ -22,4 +22,12 @@ public class MonoSceneLoader : MonoBehaviour
             });
         }
     }
+
+    private void OnDestroy()
+    {
+        foreach (var sceneName in sceneNames)
+        {
+            sceneLoader.UnloadSceneAsync(sceneName);
+        }
+    }
 }

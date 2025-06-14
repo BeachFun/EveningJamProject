@@ -1,0 +1,55 @@
+using Game;
+using Infrastructure;
+using R3;
+using UnityEngine;
+using Zenject;
+
+public class Interactor : MonoBehaviour
+{
+    [Inject] private InputService inputService;
+    [Inject] private GlobalStateService globalStateService;
+    [Inject] private GameStateService gameStateService;
+
+    private ReactiveProperty<Interaction> currentInteraction = new();
+
+    public ReadOnlyReactiveProperty<Interaction> CurrentInteraction 
+        => currentInteraction.ToReadOnlyReactiveProperty();
+
+
+    public void ChangeInteraction(Interaction newInteraction)
+    {
+        if (currentInteraction.CurrentValue == newInteraction) return;
+
+        if (currentInteraction != null)
+        {
+            currentInteraction.CurrentValue.SetHighlight(false);
+        }
+
+        currentInteraction.Value = newInteraction;
+
+        if (currentInteraction != null)
+        {
+            currentInteraction.CurrentValue.SetHighlight(true);
+        }
+    }
+
+    private void Awake()
+    {
+        inputService.Interact += Interact;
+    }
+
+    private void OnDestroy()
+    {
+        inputService.Interact -= Interact;
+    }
+
+    private void Interact()
+    {
+        if (currentInteraction != null && 
+            globalStateService.CurrentGameState.CurrentValue == GlobalGameState.Gameplay &&
+            gameStateService.CurrentGameState.CurrentValue == GameState.FreeRoam)
+        {
+            currentInteraction.CurrentValue.Interact();
+        }
+    }
+}

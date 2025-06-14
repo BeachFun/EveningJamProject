@@ -6,6 +6,9 @@ namespace Presentation
     [AddComponentMenu("UI/Tabs/Tab Group")]
     public class TabGroup : MonoBehaviour
     {
+        [Header("Settings")]
+        [SerializeField] private Sprite backgroundInactive;
+        [SerializeField] private Sprite backgroundActive;
         [Header("Bindgins")]
         [SerializeField] private Core.KeyValuePair<TabButton, TabView>[] tabButtons;
 
@@ -39,10 +42,12 @@ namespace Presentation
             {
                 tabButtons[CurrentTabIndex].Key.SetSelected(false);
                 tabButtons[CurrentTabIndex].Value.Hide();
+                tabButtons[CurrentTabIndex].Key.Background.sprite = backgroundInactive;
             }
 
             tabButtons[index].Key.SetSelected(true);
             tabButtons[index].Value.Show();
+            tabButtons[index].Key.Background.sprite = backgroundActive;
 
             CurrentTabIndex = index;
         }

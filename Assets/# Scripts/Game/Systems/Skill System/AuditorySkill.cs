@@ -25,16 +25,8 @@ public class AuditorySkill : SensorSkill
     {
         base.Activate();
 
-        if (sensor.State.CurrentValue == AuditorySensorState.Heared)
-        {
-            UpdateAuditoryMixer(0.6f); // 60%
-            UpdateVoiceMixer(0.5f); // 50%
-        }
-        else
-        {
-            UpdateAuditoryMixer(1f); // 100%
-            UpdateVoiceMixer(1f); // 100%
-        }
+        UpdateAuditoryMixer(1f); // 100%
+        UpdateVoiceMixer(1f); // 100%
     }
 
     public override void Deactivate()
@@ -42,16 +34,13 @@ public class AuditorySkill : SensorSkill
         base.Deactivate();
 
         UpdateAuditoryMixer(0.2f); // 20%
-        UpdateVoiceMixer(0.05f); // 5%
+        UpdateVoiceMixer(0.05f); // 20%
     }
 
     protected override void OnSensorStateUpdate()
     {
         switch (sensor.State.CurrentValue)
         {
-            case AuditorySensorState.Deaf:
-                Activate();
-                break;
             case AuditorySensorState.Heared:
                 Activate();
                 break;

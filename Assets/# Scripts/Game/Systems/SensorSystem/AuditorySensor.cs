@@ -8,7 +8,7 @@ namespace Game
         {
             data.IsLocked = new(false);
             data.Level = new(0);
-            data.MaxLevel = new(2);
+            data.MaxLevel = new(1);
         }
 
         private ReactiveProperty<AuditorySensorState> state = new();
@@ -26,8 +26,7 @@ namespace Game
             switch (data.Level.CurrentValue)
             {
                 case 0: state.Value = AuditorySensorState.Disabled; break;
-                case 1: state.Value = AuditorySensorState.Deaf; break;
-                case 2: state.Value = AuditorySensorState.Heared; break;
+                case 1: state.Value = AuditorySensorState.Heared; break;
 
                 default: state.Value = AuditorySensorState.None; break;
             }
@@ -39,7 +38,6 @@ namespace Game
         None,
         Locked,
         Disabled,
-        Deaf,
         Heared
     }
 }

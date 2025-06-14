@@ -7,7 +7,7 @@ public class LoadingScreen : ScreenBase, IDataUpdatable<float>
     [Header("Settings")]
     [SerializeField] private string ConfirmLabel;
     [Header("Bindings")]
-    [SerializeField] private ProgressBar progressBar;
+    [SerializeField] private GameObject progressBar;
     [SerializeField] private TMP_Text textNeedConfirm;
 
 
@@ -19,7 +19,10 @@ public class LoadingScreen : ScreenBase, IDataUpdatable<float>
 
     private void Start()
     {
-        progressBar.Refresh();
+        //progressBar?.Refresh();
+
+        progressBar?.gameObject.SetActive(true);
+        textNeedConfirm?.gameObject.SetActive(false);
     }
 
     private void OnEnable() => ShowConfirmLabel(false);
@@ -28,7 +31,7 @@ public class LoadingScreen : ScreenBase, IDataUpdatable<float>
 
     public void UpdateData(float data)
     {
-        progressBar.UpdateData(data);
+        //progressBar?.UpdateData(data);
     }
 
     /// <summary>
@@ -36,7 +39,7 @@ public class LoadingScreen : ScreenBase, IDataUpdatable<float>
     /// </summary>
     public void ShowConfirmLabel(bool isShow)
     {
-        progressBar.gameObject.SetActive(!isShow);
-        textNeedConfirm.gameObject.SetActive(isShow);
+        progressBar?.gameObject.SetActive(!isShow);
+        textNeedConfirm?.gameObject.SetActive(isShow);
     }
 }

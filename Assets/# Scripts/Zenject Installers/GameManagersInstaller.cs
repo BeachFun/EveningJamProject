@@ -20,5 +20,9 @@ public class GameManagersInstaller : MonoInstaller
         Container.Bind<PowerSensor>().AsSingle().NonLazy();
         Container.Bind<AuditorySensor>().AsSingle().NonLazy();
         Container.Bind<ZombieSensor>().AsSingle().NonLazy();
+
+        // Interaction System
+        Container.Bind<Interactor>().FromComponentInHierarchy().AsSingle().NonLazy();
+        Container.Bind<InteractionDetector>().FromComponentInHierarchy().AsSingle().NonLazy();
     }
 }

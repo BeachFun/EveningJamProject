@@ -34,7 +34,7 @@ namespace Infrastructure
 
         private void OnGameStateChanged(GlobalGameState state)
         {
-            Debug.Log($"[GameSessionService] Game state changed to <b>{state}</b>");
+            Debug.Log($"[{nameof(GlobalStateService)}] Global state changed to <b>{state}</b>");
         }
     }
 

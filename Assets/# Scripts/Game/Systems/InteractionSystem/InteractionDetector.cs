@@ -1,0 +1,55 @@
+﻿using UnityEngine;
+using Zenject;
+
+public class InteractionDetector : MonoBehaviour
+{
+    [Header("Settings")]
+    [SerializeField] private float detectionRange = 3f;
+    [SerializeField] private LayerMask interactableLayer;
+
+    [Inject] private Interactor interactor;
+
+    private Camera mainCamera;
+
+    private void Start()
+    {
+        mainCamera = Camera.main;
+        if (interactor == null)
+        {
+            Debug.LogError("Interactor reference is not set in InteractionDetector!");
+        }
+    }
+
+    private void FixedUpdate()
+    {
+        Interaction currentInteraction = DetectInteraction();
+        interactor.ChangeInteraction(currentInteraction);
+    }
+
+    private Interaction DetectInteraction()
+    {
+        if (mainCamera == null) return null;
+
+        Ray ray = mainCamera.ViewportPointToRay(new Vector3(0.5f, 0.5f, 0));
+        RaycastHit hit;
+
+        if (Physics.Raycast(ray, out hit, detectionRange, interactableLayer))
+        {
+            return hit.collider.GetComponent<Interaction>();
+        }
+
+        return null;
+    }
+
+    /// <summary>
+    /// Визуализация в редакторе
+    /// </summary>
+    private void OnDrawGizmosSelected()
+    {
+        if (mainCamera == null) return;
+
+        Gizmos.color = Color.cyan;
+        Vector3 rayOrigin = mainCamera.ViewportToWorldPoint(new Vector3(0.5f, 0.5f, 0));
+        Gizmos.DrawLine(rayOrigin, rayOrigin + mainCamera.transform.forward * detectionRange);
+    }
+}

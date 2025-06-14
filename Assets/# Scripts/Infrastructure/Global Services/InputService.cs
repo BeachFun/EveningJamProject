@@ -1,12 +1,14 @@
 using R3;
 using Core;
 using UnityEngine;
+using System;
 
 namespace Infrastructure
 {
     public class InputService : ServiceBase
     {
         public ReactiveProperty<bool> EscapeIsDown { get; private set; } = new();
+        public Action Interact { get; set; }
 
 
         #region [Методы] Инициализация и запуск
@@ -22,6 +24,11 @@ namespace Infrastructure
         private void Update()
         {
             EscapeIsDown.Value = Input.GetKeyDown(KeyCode.Escape);
+
+            if (Input.GetKeyDown(KeyCode.E))
+            {
+                Interact.Invoke();
+            }
         }
     }
 }

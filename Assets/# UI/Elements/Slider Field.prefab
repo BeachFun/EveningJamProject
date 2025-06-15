@@ -154,6 +154,7 @@ GameObject:
   - component: {fileID: 4815689572916428836}
   - component: {fileID: 7251644645036341279}
   - component: {fileID: 7966841986712452387}
+  - component: {fileID: 5490900499118228152}
   m_Layer: 0
   m_Name: Button - decrease
   m_TagString: Untagged
@@ -262,6 +263,19 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &5490900499118228152
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 856393300857538474}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3dd387b84d8e4540a312ca5180f1f1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  effect: 1
 --- !u!1 &1267194713847130010
 GameObject:
   m_ObjectHideFlags: 0
@@ -274,6 +288,7 @@ GameObject:
   - component: {fileID: 816832112443505624}
   - component: {fileID: 951949041470853825}
   - component: {fileID: 7190476680899566414}
+  - component: {fileID: 3464678338414557834}
   m_Layer: 0
   m_Name: Button - encrease
   m_TagString: Untagged
@@ -382,6 +397,19 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &3464678338414557834
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1267194713847130010}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3dd387b84d8e4540a312ca5180f1f1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  effect: 1
 --- !u!1 &1451863210188946239
 GameObject:
   m_ObjectHideFlags: 0

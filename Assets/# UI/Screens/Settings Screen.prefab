@@ -65,7 +65,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "\u0413\u0435\u0435\u0439\u043C\u043F\u043B\u0435\u0439"
+  m_text: "\u0413\u0435\u0439\u043C\u043F\u043B\u0435\u0439"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 7e076dd9330e3b642aa526a0c1fd2d6a, type: 2}
   m_sharedMaterial: {fileID: -4717938734637625204, guid: 7e076dd9330e3b642aa526a0c1fd2d6a, type: 2}
@@ -149,6 +149,7 @@ GameObject:
   - component: {fileID: 129172320866707532}
   - component: {fileID: 5350063769516667720}
   - component: {fileID: 2664761068375743998}
+  - component: {fileID: 510716282972053047}
   m_Layer: 0
   m_Name: Button
   m_TagString: Untagged
@@ -278,6 +279,19 @@ MonoBehaviour:
   onDeselected:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &510716282972053047
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 758147856783010590}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3dd387b84d8e4540a312ca5180f1f1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  effect: 1
 --- !u!1 &1216739062123105347
 GameObject:
   m_ObjectHideFlags: 0
@@ -514,6 +528,7 @@ GameObject:
   - component: {fileID: 6180767181215499051}
   - component: {fileID: 990361232083741658}
   - component: {fileID: 4088164713919959640}
+  - component: {fileID: 5629799312548647571}
   m_Layer: 0
   m_Name: Button
   m_TagString: Untagged
@@ -643,6 +658,19 @@ MonoBehaviour:
   onDeselected:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &5629799312548647571
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1927949077997490113}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3dd387b84d8e4540a312ca5180f1f1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  effect: 1
 --- !u!1 &2162102048772489393
 GameObject:
   m_ObjectHideFlags: 0
@@ -656,6 +684,7 @@ GameObject:
   - component: {fileID: 729371991825839821}
   - component: {fileID: 3566324970493458024}
   - component: {fileID: 7710839133134592639}
+  - component: {fileID: 8139555843065377198}
   m_Layer: 0
   m_Name: Button
   m_TagString: Untagged
@@ -785,6 +814,19 @@ MonoBehaviour:
   onDeselected:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &8139555843065377198
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2162102048772489393}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3dd387b84d8e4540a312ca5180f1f1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  effect: 1
 --- !u!1 &2172274544859438698
 GameObject:
   m_ObjectHideFlags: 0
@@ -1052,6 +1094,7 @@ GameObject:
   - component: {fileID: 5215785951509698414}
   - component: {fileID: 4335738101765931478}
   - component: {fileID: 7537887472135171575}
+  - component: {fileID: 2413742037533137062}
   m_Layer: 0
   m_Name: Button
   m_TagString: Untagged
@@ -1181,6 +1224,19 @@ MonoBehaviour:
   onDeselected:
     m_PersistentCalls:
       m_Calls: []
+--- !u!114 &2413742037533137062
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3778369054253327013}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3dd387b84d8e4540a312ca5180f1f1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  effect: 1
 --- !u!1 &4548759481428274255
 GameObject:
   m_ObjectHideFlags: 0
@@ -1733,6 +1789,7 @@ GameObject:
   - component: {fileID: 6913820014990913948}
   - component: {fileID: 8529074067423786541}
   - component: {fileID: 5829875363361780560}
+  - component: {fileID: 5472300668573974284}
   m_Layer: 0
   m_Name: Button - back
   m_TagString: Untagged
@@ -1854,6 +1911,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &5472300668573974284
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8468596332414684013}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3dd387b84d8e4540a312ca5180f1f1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  effect: 2
 --- !u!1 &8538864992656255052
 GameObject:
   m_ObjectHideFlags: 0
@@ -2051,7 +2121,19 @@ PrefabInstance:
       value: Slider Field (2)
       objectReference: {fileID: 0}
     - target: {fileID: 2330819762934468565, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2330819762934468565, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
       propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2330819762934468565, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5218018697268719358, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
+      propertyPath: m_AnchorMax.x
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5218018697268719358, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
@@ -2176,7 +2258,19 @@ PrefabInstance:
       value: Slider Field (1)
       objectReference: {fileID: 0}
     - target: {fileID: 2330819762934468565, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2330819762934468565, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
       propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2330819762934468565, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5218018697268719358, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
+      propertyPath: m_AnchorMax.x
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5218018697268719358, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
@@ -2301,7 +2395,19 @@ PrefabInstance:
       value: Slider Field (3)
       objectReference: {fileID: 0}
     - target: {fileID: 2330819762934468565, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2330819762934468565, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
       propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2330819762934468565, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5218018697268719358, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
+      propertyPath: m_AnchorMax.x
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5218018697268719358, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
@@ -2426,7 +2532,19 @@ PrefabInstance:
       value: Slider Field
       objectReference: {fileID: 0}
     - target: {fileID: 2330819762934468565, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2330819762934468565, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
       propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2330819762934468565, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5218018697268719358, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
+      propertyPath: m_AnchorMax.x
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5218018697268719358, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}

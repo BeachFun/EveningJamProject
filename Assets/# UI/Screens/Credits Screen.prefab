@@ -340,7 +340,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 7693702968058900709}
   m_Direction: 2
   m_Value: 1
-  m_Size: 0.082833335
+  m_Size: 0.16273338
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -675,6 +675,7 @@ GameObject:
   - component: {fileID: 7986388961684496491}
   - component: {fileID: 8350245456058010603}
   - component: {fileID: 2908527585808560533}
+  - component: {fileID: 253458338033055532}
   m_Layer: 0
   m_Name: Button - back
   m_TagString: Untagged
@@ -795,6 +796,19 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!114 &253458338033055532
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6012028937929962249}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3dd387b84d8e4540a312ca5180f1f1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  effect: 2
 --- !u!1 &6017731015505570570
 GameObject:
   m_ObjectHideFlags: 0

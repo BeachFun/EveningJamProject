@@ -20,14 +20,14 @@ public class Interactor : MonoBehaviour
     {
         if (currentInteraction.CurrentValue == newInteraction) return;
 
-        if (currentInteraction != null)
+        if (currentInteraction.CurrentValue != null)
         {
             currentInteraction.CurrentValue.SetHighlight(false);
         }
 
         currentInteraction.Value = newInteraction;
 
-        if (currentInteraction != null)
+        if (currentInteraction.CurrentValue != null)
         {
             currentInteraction.CurrentValue.SetHighlight(true);
         }
@@ -50,6 +50,7 @@ public class Interactor : MonoBehaviour
             gameStateService.CurrentGameState.CurrentValue == GameState.FreeRoam)
         {
             currentInteraction.CurrentValue.Interact();
+            currentInteraction.Value = null;
         }
     }
 }

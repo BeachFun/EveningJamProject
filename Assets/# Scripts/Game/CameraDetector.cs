@@ -1,7 +1,8 @@
 using UnityEngine;
 using System.Collections.Generic;
+using Core;
 
-public class CameraDetector : MonoBehaviour
+public class CameraDetector : MonoBehaviour, IActivatable, IDeactivable
 {
     [Tooltip("Укажите маску слоёв, на которых нужно искать объекты")]
     public LayerMask targetLayerMask;
@@ -10,6 +11,7 @@ public class CameraDetector : MonoBehaviour
     public bool debugMode = true;
 
     private Camera mainCamera;
+    private bool m_isActivated = true;
 
     private void Start()
     {
@@ -24,6 +26,8 @@ public class CameraDetector : MonoBehaviour
     public List<GameObject> FindVisibleObjectsOnLayer()
     {
         List<GameObject> visibleObjects = new List<GameObject>();
+
+        if (!m_isActivated) return visibleObjects;
 
         if (mainCamera == null)
         {
@@ -86,5 +90,15 @@ public class CameraDetector : MonoBehaviour
     public void FindAndLogVisibleObjects()
     {
         FindVisibleObjectsOnLayer();
+    }
+
+    public void Activate()
+    {
+        m_isActivated = true;
+    }
+
+    public void Deactivate()
+    {
+        m_isActivated = false;
     }
 }

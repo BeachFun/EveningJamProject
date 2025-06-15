@@ -371,7 +371,7 @@ MonoBehaviour:
   detectionRange: 3
   interactableLayer:
     serializedVersion: 2
-    m_Bits: 128
+    m_Bits: 129
 --- !u!114 &2079988101740912162
 MonoBehaviour:
   m_ObjectHideFlags: 0

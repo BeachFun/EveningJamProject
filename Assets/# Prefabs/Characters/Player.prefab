@@ -154,10 +154,10 @@ MonoBehaviour:
   holdToCrouch: 1
   crouchKey: 306
   crouchHeight: 0.75
-  speedReduction: 0.1
+  speedReduction: 0.5
   enableHeadBob: 1
   joint: {fileID: 4459864851508666808}
-  bobSpeed: 10
+  bobSpeed: 4
   bobAmount: {x: 0, y: 0.1, z: 0}
 --- !u!1 &4459864850190357393
 GameObject:
@@ -751,7 +751,7 @@ SphereCollider:
     serializedVersion: 2
     m_Bits: 0
   m_LayerOverridePriority: 0
-  m_IsTrigger: 0
+  m_IsTrigger: 1
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3

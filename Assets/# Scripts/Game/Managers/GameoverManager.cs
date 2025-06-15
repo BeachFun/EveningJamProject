@@ -1,14 +1,14 @@
 ﻿using Core;
 using Infrastructure;
 using R3;
+using UnityEngine;
 using Zenject;
 
 public class GameoverManager : ManagerBase
 {
     // поля для настройки условий победы или поражения
 
-    [Inject] private UIService uiService;
-    [Inject] private GlobalStateService gameStateService;
+    [Inject] private GameStateService gameStateService;
 
     private readonly ReactiveProperty<GameoverState> state = new();
 
@@ -29,13 +29,15 @@ public class GameoverManager : ManagerBase
     {
         this.state.Value = state;
 
-        gameStateService.ChangeGameState(GlobalGameState.GameOver);
-
-        if (state == GameoverState.Win)
-            uiService?.OpenCanvas("VictoryScreen");
-        else
-            uiService?.OpenCanvas("GameoverScreen");
+        gameStateService.ChangeGameState(GameState.GameOver);
     }
+
+    [ContextMenu("Выиграть - Сбежать")]
+    public void Win() => Finish(GameoverState.Win);
+    [ContextMenu("Проиграть - Люди зааметили")]
+    public void LoseDetected() => Finish(GameoverState.LoseDetected);
+    [ContextMenu("Проиграть - Зомби победил")]
+    public void LoseHunger() => Finish(GameoverState.LoseHunger);
 }
 
 public enum GameoverState

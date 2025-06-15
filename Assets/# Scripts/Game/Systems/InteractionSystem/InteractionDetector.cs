@@ -23,7 +23,10 @@ public class InteractionDetector : MonoBehaviour
     private void FixedUpdate()
     {
         Interaction currentInteraction = DetectInteraction();
-        interactor.ChangeInteraction(currentInteraction);
+        if (currentInteraction == null)
+            interactor.ChangeInteraction(currentInteraction);
+        else if (!currentInteraction.IsDeactived)
+            interactor.ChangeInteraction(currentInteraction);
     }
 
     private Interaction DetectInteraction()

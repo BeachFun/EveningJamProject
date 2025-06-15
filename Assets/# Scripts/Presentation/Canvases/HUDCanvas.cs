@@ -28,7 +28,7 @@ public class HUDCanvas : CanvasBase
             .AddTo(this);
 
         Interactor.CurrentInteraction
-            .Subscribe(x => textInteractTip.gameObject.SetActive(x != null))
+            .Subscribe(OnInteractionUpdated)
             .AddTo(this);
 
         sensorManager.currentActiveSensor
@@ -54,5 +54,13 @@ public class HUDCanvas : CanvasBase
             SensorType.AuditorySensor => auditorySprite,
             _ => null
         };
+    }
+
+    private void OnInteractionUpdated(Interaction interaction)
+    {
+        textInteractTip.gameObject.SetActive(interaction != null);
+
+        if (interaction != null)
+            textInteractTip.text = $"<color=grey>E</color> - {interaction.Hint}";
     }
 }

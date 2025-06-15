@@ -57,6 +57,7 @@ namespace Infrastructure
         SensorAdaptive,
         Paused,
         Dialogue,
-        Cinematic
+        Cinematic,
+        GameOver
     }
 }

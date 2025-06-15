@@ -44,7 +44,6 @@ namespace Infrastructure
         Bootstrap,
         PreGame, // main menu
         Loading,
-        Gameplay,
-        GameOver
+        Gameplay
     }
 }

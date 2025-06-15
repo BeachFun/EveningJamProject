@@ -20,6 +20,14 @@ public class PlayerManager : MonoBehaviour
         SpawnPlayer();
     }
 
+    private void OnDestroy()
+    {
+        if (currentPlayer is not null)
+        {
+            Destroy(currentPlayer.gameObject);
+        }
+    }
+
     /// <summary>
     /// Спавнит игрока в указанной точке спавна
     /// </summary>

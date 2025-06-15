@@ -369,10 +369,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   isVisible: 0
-  sliderMaster: {fileID: 0}
+  sliderMaster: {fileID: 392179458213529977}
   sliderMusic: {fileID: 6943768132264246269}
   sliderSFX: {fileID: 8729550085828006766}
-  sliderVoice: {fileID: 0}
+  sliderVoice: {fileID: 5544946902372218144}
 --- !u!1 &1382936589643957839
 GameObject:
   m_ObjectHideFlags: 0
@@ -2397,6 +2397,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
+--- !u!114 &5544946902372218144 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8375603566162703794, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
+  m_PrefabInstance: {fileID: 4093636567993876626}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!224 &6580297774823813775 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 7178294923403833885, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
@@ -2511,6 +2522,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
+--- !u!114 &392179458213529977 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8375603566162703794, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}
+  m_PrefabInstance: {fileID: 8164272078012988619}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!224 &1356497189414833878 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 7178294923403833885, guid: 4baa8febe74474046b0208720afd8f8c, type: 3}

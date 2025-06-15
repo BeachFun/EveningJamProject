@@ -10,9 +10,9 @@ namespace Infrastructure
     {
         [Header("Audio Settings")]
         [SerializeField] private ReactiveProperty<float> _volumeMaster = new(1f);
-        [SerializeField] private ReactiveProperty<float> _volumeMusic = new();
-        [SerializeField] private ReactiveProperty<float> _volumeSFX = new();
-        [SerializeField] private ReactiveProperty<float> _volumeVoice = new();
+        [SerializeField] private ReactiveProperty<float> _volumeMusic = new(1f);
+        [SerializeField] private ReactiveProperty<float> _volumeSFX = new(1f);
+        [SerializeField] private ReactiveProperty<float> _volumeVoice = new(1f);
 
         [Inject] private AudioMixer _mixer;
 
@@ -53,6 +53,7 @@ namespace Infrastructure
             _volumeMaster.OnNext(PlayerPrefs.GetFloat("MasterVolume", _volumeMaster.Value));
             _volumeMusic.OnNext(PlayerPrefs.GetFloat("MusicVolume", _volumeMusic.Value));
             _volumeSFX.OnNext(PlayerPrefs.GetFloat("SFXVolume", _volumeSFX.Value));
+            _volumeVoice.OnNext(PlayerPrefs.GetFloat("SFXVolume", _volumeVoice.Value));
 
             print("Setting Service is Started");
         }

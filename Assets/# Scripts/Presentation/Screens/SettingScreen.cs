@@ -25,8 +25,10 @@ public class SettingScreen : ScreenBase
 
     private void OnEnable()
     {
+        sliderMaster.value = service.MasterVolume.Value;
         sliderMusic.value = service.MusicVolume.Value;
         sliderSFX.value = service.SFXVolume.Value;
+        sliderVoice.value = service.VoiceVolume.Value;
     }
 
 

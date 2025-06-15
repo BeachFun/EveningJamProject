@@ -599,7 +599,7 @@ MonoBehaviour:
   isVisible: 1
   zombieLosePoster: {fileID: 21300000, guid: fe7d0f359376a1f4ea0b9ecb47c5df90, type: 3}
   zombieFoundPoster: {fileID: 21300000, guid: 21d5ca1a2342f6d47bbf68014d9b81ed, type: 3}
-  background: {fileID: 0}
+  background: {fileID: 1842851015588154588}
 --- !u!1 &5856436945786834321
 GameObject:
   m_ObjectHideFlags: 0

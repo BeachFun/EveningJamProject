@@ -12,10 +12,7 @@ public class VictoryScreen : ScreenBase
         base.Awake();
 
         GameServicesInstaller.DiContainer.Inject(this); // TODO: заделать дыру
-    }
 
-    private void Start()
-    {
         gameoverManager.State
             .Subscribe(state =>
             {

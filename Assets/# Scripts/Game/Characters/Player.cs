@@ -13,6 +13,7 @@ public class Player : MonoBehaviour, IKillable
     [SerializeField, Space] private UnityEvent onKilled;
 
     [Inject] private PowerSensor powerSensor;
+    [Inject] private GlobalStateService globalStateService;
 
     [HideInInspector] public FirstPersonController fpsController;
 
@@ -24,6 +25,11 @@ public class Player : MonoBehaviour, IKillable
     private void Awake()
     {
         fpsController = gameObject.GetComponent<FirstPersonController>();
+
+        globalStateService.CurrentGameState
+            .Where(state => state != GlobalGameState.Gameplay)
+            .Subscribe(x => DestroyImmediate(this.gameObject))
+            .AddTo(this);
     }
 
     private void Start()

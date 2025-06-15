@@ -1,11 +1,12 @@
 ﻿using UnityEngine;
+using Zenject;
 
 [RequireComponent(typeof(Enemy))]
 public class EnemyVision : MonoBehaviour
 {
     [Header("Vision Settings")]
     [SerializeField] private float _viewDistance = 10f;
-    [SerializeField][Range(0, 180)] private float _viewAngle = 60f;
+    [SerializeField][Range(0, 180)] private float _viewAngle = 90f;
     [SerializeField] private LayerMask _obstacleMask;
     [SerializeField] private int _rayCount = 50; // Количество лучей для плавного конуса
     [SerializeField] private Color _idleColor = new Color(0, 1, 1, 0.2f);
@@ -13,10 +14,16 @@ public class EnemyVision : MonoBehaviour
 
     private Transform _player;
     private bool _playerDetected;
+    [Inject] private GameoverManager gameoverManager;
 
     private void Awake() => _player = GameObject.FindGameObjectWithTag("Player")?.transform;
 
-    private void Update() => _playerDetected = CanSeePlayer();
+    private void FixedUpdate()
+    {
+        _playerDetected = CanSeePlayer();
+
+        if (_playerDetected) gameoverManager.Finish(GameoverState.LoseDetected);
+    }
 
     public bool CanSeePlayer()
     {

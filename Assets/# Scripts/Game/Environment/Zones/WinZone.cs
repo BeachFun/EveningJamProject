@@ -1,0 +1,21 @@
+﻿using Zenject;
+
+public class WinZone : TriggerZone
+{
+    [Inject] private GameoverManager gameoverManager;
+
+    private void Awake()
+    {
+        actionOnEnter.AddListener(Win);
+    }
+
+    private void OnDestroy()
+    {
+        actionOnEnter.RemoveListener(Win);
+    }
+
+    private void Win()
+    {
+        gameoverManager.Finish(GameoverState.Win);
+    }
+}

@@ -929,27 +929,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2906650805847964821, guid: f95b74ef33e78c142b0f2a782cbf8d92, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2906650805847964821, guid: f95b74ef33e78c142b0f2a782cbf8d92, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2906650805847964821, guid: f95b74ef33e78c142b0f2a782cbf8d92, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 320
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2906650805847964821, guid: f95b74ef33e78c142b0f2a782cbf8d92, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -30
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7316002394511113082, guid: f95b74ef33e78c142b0f2a782cbf8d92, type: 3}
       propertyPath: m_Name
       value: Victory Screen
-      objectReference: {fileID: 0}
-    - target: {fileID: 7316002394511113082, guid: f95b74ef33e78c142b0f2a782cbf8d92, type: 3}
-      propertyPath: m_IsActive
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8591931922110243958, guid: f95b74ef33e78c142b0f2a782cbf8d92, type: 3}
       propertyPath: isVisible
@@ -979,19 +975,19 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4724962302968914613, guid: 83256c7b0e8bbf0419da82713589b0ff, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4724962302968914613, guid: 83256c7b0e8bbf0419da82713589b0ff, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4724962302968914613, guid: 83256c7b0e8bbf0419da82713589b0ff, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 160
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4724962302968914613, guid: 83256c7b0e8bbf0419da82713589b0ff, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -30
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5031664487569026738, guid: 83256c7b0e8bbf0419da82713589b0ff, type: 3}
       propertyPath: m_Pivot.x
@@ -1077,25 +1073,21 @@ PrefabInstance:
       propertyPath: m_Name
       value: GameOver Screen
       objectReference: {fileID: 0}
-    - target: {fileID: 5777786252831617542, guid: 83256c7b0e8bbf0419da82713589b0ff, type: 3}
-      propertyPath: m_IsActive
+    - target: {fileID: 8076216616023740313, guid: 83256c7b0e8bbf0419da82713589b0ff, type: 3}
+      propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8076216616023740313, guid: 83256c7b0e8bbf0419da82713589b0ff, type: 3}
-      propertyPath: m_AnchorMax.y
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 8076216616023740313, guid: 83256c7b0e8bbf0419da82713589b0ff, type: 3}
       propertyPath: m_AnchorMin.y
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8076216616023740313, guid: 83256c7b0e8bbf0419da82713589b0ff, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 480
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8076216616023740313, guid: 83256c7b0e8bbf0419da82713589b0ff, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -30
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

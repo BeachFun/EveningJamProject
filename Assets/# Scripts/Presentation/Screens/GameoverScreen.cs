@@ -19,7 +19,7 @@ public class GameoverScreen : ScreenBase
     {
         base.Awake();
 
-        GlobalServicesInstaller.DiContainer.Inject(this); // TODO: заделать дыру
+        GameServicesInstaller.DiContainer.Inject(this); // TODO: заделать дыру
     }
 
     private void Start()
@@ -30,7 +30,7 @@ public class GameoverScreen : ScreenBase
                 if (state == GameoverState.LoseHunger)
                 {
                     background.sprite = zombieLosePoster;
-                    Show(false);
+                    Show(true);
                 }
                 if (state == GameoverState.LoseDetected)
                 {

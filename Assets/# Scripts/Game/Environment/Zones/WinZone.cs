@@ -6,6 +6,8 @@ public class WinZone : TriggerZone
 
     private void Awake()
     {
+        GameManagersInstaller.DiContainer.Inject(this);
+
         actionOnEnter.AddListener(Win);
     }
 

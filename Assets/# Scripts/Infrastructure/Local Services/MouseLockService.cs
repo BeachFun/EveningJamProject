@@ -13,7 +13,8 @@ public class MouseLockService : MonoBehaviour
             .Subscribe(state =>
             {
                 if (state == GameState.SensorAdaptive ||
-                    state == GameState.Paused)
+                    state == GameState.Paused ||
+                    state == GameState.GameOver)
                     Cursor.lockState = CursorLockMode.Confined;
                 else
                     Cursor.lockState = CursorLockMode.Locked;

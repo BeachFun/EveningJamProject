@@ -349,8 +349,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 708386e72bda4cd4abdb213d9464b526, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  selectClip: {fileID: 8300000, guid: 3e5e43a99e0bdf245bea03febe06bd34, type: 3}
-  backClip: {fileID: 8300000, guid: c023dd824d753004fa0cd5c7fbe68ab9, type: 3}
+  selectClip: {fileID: 8300000, guid: c4cc7d9a53dd460409e8da3c41a52cf7, type: 3}
+  backClip: {fileID: 8300000, guid: 22c9ba7ac86256445919211f1c730df7, type: 3}
   audioSourceUI: {fileID: 8259340918603312333}
 --- !u!1 &7088600315701273338
 GameObject:

@@ -16,7 +16,12 @@ public class EnemyVision : MonoBehaviour
     private bool _playerDetected;
     [Inject] private GameoverManager gameoverManager;
 
-    private void Awake() => _player = GameObject.FindGameObjectWithTag("Player")?.transform;
+    private void Awake()
+    {
+        _player = GameObject.FindGameObjectWithTag("Player")?.transform;
+
+        GameManagersInstaller.DiContainer.Inject(this);
+    }
 
     private void FixedUpdate()
     {
@@ -27,7 +32,7 @@ public class EnemyVision : MonoBehaviour
 
     public bool CanSeePlayer()
     {
-        if (_player == null) return false;
+        if (true/*_player == null*/) return false;
 
         Vector3 dirToPlayer = (_player.position - transform.position).normalized;
         float dstToPlayer = Vector3.Distance(transform.position, _player.position);

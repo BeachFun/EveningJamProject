@@ -31,9 +31,9 @@ public class InteractionDetector : MonoBehaviour
 
     private Interaction DetectInteraction()
     {
-        if (mainCamera == null) return null;
+        if (Camera.main == null) return null;
 
-        Ray ray = mainCamera.ViewportPointToRay(new Vector3(0.5f, 0.5f, 0));
+        Ray ray = Camera.main.ViewportPointToRay(new Vector3(0.5f, 0.5f, 0));
         RaycastHit hit;
 
         if (Physics.Raycast(ray, out hit, detectionRange, interactableLayer))

@@ -26,6 +26,5 @@ public class GlobalServicesInstaller : MonoInstaller
         Container.Bind<UIService>().FromComponentInHierarchy().AsSingle().NonLazy();
         Container.Bind<AudioService>().FromComponentInHierarchy().AsSingle().NonLazy();
         Container.Bind<GlobalStateService>().FromComponentInHierarchy().AsSingle().NonLazy();
-        Container.Bind<IGameService>().To<GameplayService>().FromComponentInHierarchy().AsSingle().NonLazy();
     }
 }

@@ -13,7 +13,7 @@ namespace Game
 
         private ReactiveProperty<PowerState> state = new();
 
-        public ReadOnlyReactiveProperty<PowerState> State => state.ToReadOnlyReactiveProperty();
+        public ReactiveProperty<PowerState> State => state;
 
         protected override void OnSensorStateUpdate()
         {

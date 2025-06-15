@@ -16,7 +16,7 @@ namespace Game
 
         private ReactiveProperty<ZombieSensorState> state = new();
 
-        public ReadOnlyReactiveProperty<ZombieSensorState> State => state.ToReadOnlyReactiveProperty();
+        public ReactiveProperty<ZombieSensorState> State => state;
 
         protected override void OnSensorStateUpdate()
         {

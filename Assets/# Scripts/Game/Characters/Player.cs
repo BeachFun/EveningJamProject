@@ -12,7 +12,6 @@ public class Player : MonoBehaviour, IKillable
     [Header("Actions")]
     [SerializeField, Space] private UnityEvent onKilled;
 
-    [Inject] private GlobalStateService gameStateService;
     [Inject] private PowerSensor powerSensor;
 
     [HideInInspector] public FirstPersonController fpsController;
@@ -29,8 +28,8 @@ public class Player : MonoBehaviour, IKillable
 
     private void Start()
     {
-        gameStateService.CurrentGameState
-            .Subscribe(state => fpsController.enabled = state == GlobalGameState.Gameplay)
+        GameStateService.Instance.CurrentGameState
+            .Subscribe(state => fpsController.enabled = state == GameState.FreeRoam)
             .AddTo(this);
     }
 

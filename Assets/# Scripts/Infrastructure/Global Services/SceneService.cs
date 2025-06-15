@@ -43,8 +43,6 @@ namespace Infrastructure
             });
 
             currentGameScene = null;
-
-            globalStateService.ChangeGameState(GlobalGameState.PreGame);
         }
 
         /// <summary>
@@ -53,6 +51,7 @@ namespace Infrastructure
         public void GoToGameScene(string sceneName)
         {
             sceneLoader.UnloadSceneAsync("PreGame");
+            sceneLoader.UnloadSceneAsync(sceneName);
             sceneLoader.LoadSceneAsync(new()
             {
                 SceneName = sceneName,
@@ -62,8 +61,6 @@ namespace Infrastructure
             });
 
             currentGameScene = sceneName;
-
-            globalStateService.ChangeGameState(GlobalGameState.Gameplay);
         }
     }
 }

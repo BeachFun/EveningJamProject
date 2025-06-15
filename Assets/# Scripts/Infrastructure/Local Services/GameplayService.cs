@@ -8,10 +8,11 @@ namespace Infrastructure
 {
     public class GameplayService : ServiceBase, IGameService
     {
-        [Inject] private GlobalStateService gameStateService;
+        [Inject] private GameStateService gameStateService;
         [Inject] private SceneService sceneService;
         [Inject] private InputService _inputService;
 
+        private GameState stateBeforePause = GameState.FreeRoam;
 
         #region [Методы] Инициализация и запуск
 
@@ -30,18 +31,18 @@ namespace Infrastructure
 
         public void Resume()
         {
-            gameStateService.ChangeGameState(GlobalGameState.Gameplay);
+            gameStateService.ChangeGameState(stateBeforePause);
         }
 
         public void Pause()
         {
-            gameStateService.ChangeGameState(GlobalGameState.Paused);
+            stateBeforePause = gameStateService.CurrentGameState.CurrentValue;
+            gameStateService.ChangeGameState(GameState.Paused);
         }
 
         public void Restart()
         {
-            Scene currentScene = SceneManager.GetActiveScene();
-            sceneService.GoToGameScene(currentScene.name);
+            sceneService.GoToGameScene("Game");
         }
 
         public void Exit()
@@ -52,13 +53,13 @@ namespace Infrastructure
 
         private void SwitchGameState()
         {
-            if (gameStateService.CurrentGameState.CurrentValue == GlobalGameState.Gameplay)
-            {
-                Pause();
-            }
-            else if (gameStateService.CurrentGameState.CurrentValue == GlobalGameState.Paused)
+            if (gameStateService.CurrentGameState.CurrentValue == GameState.Paused)
             {
                 Resume();
+            }
+            else
+            {
+                Pause();
             }
         }
     }

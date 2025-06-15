@@ -5,17 +5,18 @@ using Zenject;
 
 public class MouseLockService : MonoBehaviour
 {
-    [Inject] private GlobalStateService stateService;
+    [Inject] private GameStateService gameStateService;
 
     private void Awake()
     {
-        stateService.CurrentGameState
+        gameStateService.CurrentGameState
             .Subscribe(state =>
             {
-                if (state == GlobalGameState.Gameplay)
-                    Cursor.lockState = CursorLockMode.Locked;
-                else
+                if (state == GameState.SensorAdaptive ||
+                    state == GameState.Paused)
                     Cursor.lockState = CursorLockMode.Confined;
+                else
+                    Cursor.lockState = CursorLockMode.Locked;
             });
     }
 }

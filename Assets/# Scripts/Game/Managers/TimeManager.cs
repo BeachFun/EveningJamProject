@@ -8,7 +8,7 @@ public class TimeManager : ManagerBase
 {
     [SerializeField] private ReactiveProperty<float> _elapsedTime = new();
 
-    [Inject] private GlobalStateService globalStateService;
+    [Inject] private GameStateService gameStateService;
 
     public ReactiveProperty<float> ElapsedTime => _elapsedTime;
     public bool IsPaused { get; private set; }
@@ -18,12 +18,12 @@ public class TimeManager : ManagerBase
 
     public override void Startup()
     {
-        globalStateService.CurrentGameState
-            .Where(x => x == GlobalGameState.Paused)
+        gameStateService.CurrentGameState
+            .Where(x => x == GameState.Paused)
             .Subscribe(x => Pause());
 
-        globalStateService.CurrentGameState
-            .Where(x => x == GlobalGameState.Gameplay)
+        gameStateService.CurrentGameState
+            .Where(x => x == GameState.FreeRoam)
             .Subscribe (x => Resume());
 
         this.status.Value = LifecycleState.Started;

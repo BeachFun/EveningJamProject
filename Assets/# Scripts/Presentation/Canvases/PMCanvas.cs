@@ -6,7 +6,7 @@ using R3;
 public class PMCanvas : CanvasBase
 {
     [Inject] private IGameService gameService;
-    [Inject] private GlobalStateService stateService;
+    [Inject] private GameStateService stateService;
     [Inject] private UIService _uiService;
 
 
@@ -18,8 +18,13 @@ public class PMCanvas : CanvasBase
         }
 
         stateService.CurrentGameState
-            .Subscribe(state => Show(state == GlobalGameState.Paused))
+            .Subscribe(state => Show(state == GameState.Paused))
             .AddTo(this);
+    }
+
+    private void Start()
+    {
+        Show(stateService.CurrentGameState.CurrentValue == GameState.Paused);
     }
 
 

@@ -45,7 +45,6 @@ namespace Infrastructure
         PreGame, // main menu
         Loading,
         Gameplay,
-        Paused,
         GameOver
     }
 }

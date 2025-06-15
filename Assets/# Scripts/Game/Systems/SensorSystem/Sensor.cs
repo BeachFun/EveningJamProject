@@ -10,23 +10,26 @@
         /// <summary>
         /// Усилить сенсор
         /// </summary>
-        public void Strengthen()
+        public bool Strengthen()
         {
-            if (data.Level.CurrentValue >= data.MaxLevel.CurrentValue) return;
+            if (data.Level.CurrentValue >= data.MaxLevel.CurrentValue) return false;
             data.Level.Value++;
 
             OnSensorStateUpdate();
+
+            return true;
         }
 
         /// <summary>
         /// Ослабить сенсор
         /// </summary>
-        public void Weaken()
+        public bool Weaken()
         {
-            if (data.Level.CurrentValue <= 0) return;
+            if (data.Level.CurrentValue <= 0) return false;
             data.Level.Value--;
 
             OnSensorStateUpdate();
+            return true;
         }
 
         /// <summary>

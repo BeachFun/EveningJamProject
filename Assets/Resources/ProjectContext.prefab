@@ -131,7 +131,6 @@ Transform:
   - {fileID: 9074611670561491710}
   - {fileID: 1901680260625419284}
   - {fileID: 3103472176892976055}
-  - {fileID: 6503530739641881973}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &7700973760706016732
@@ -353,50 +352,6 @@ MonoBehaviour:
   selectClip: {fileID: 0}
   backClip: {fileID: 0}
   audioSourceUI: {fileID: 8259340918603312333}
---- !u!1 &6789028361339659633
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 6503530739641881973}
-  - component: {fileID: 3707686967538826305}
-  m_Layer: 0
-  m_Name: Gameplay service
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &6503530739641881973
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6789028361339659633}
-  serializedVersion: 2
-  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 8321382964966204004}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &3707686967538826305
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6789028361339659633}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 1f90115ff925b1a4e9f028d36815ad05, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &7088600315701273338
 GameObject:
   m_ObjectHideFlags: 0

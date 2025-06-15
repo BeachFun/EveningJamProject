@@ -1,4 +1,5 @@
-﻿using Zenject;
+﻿using R3;
+using Zenject;
 
 namespace Game
 {
@@ -15,27 +16,36 @@ namespace Game
         [Inject] private AuditorySensor auditorySensor;
         [Inject] private PowerSensor powerSensor;
 
-
-        public void Strengthen(SensorType type)
-        {
-            GetSensor(type).Strengthen();
-        }
-
-        public void Weaken(SensorType type)
-        {
-            GetSensor(type).Weaken();
-        }
+        public ReactiveProperty<SensorType> currentActiveSensor = new();
 
         public void ResetSensors()
         {
             zombieSensor?.Reset();
             auditorySensor?.Reset();
             powerSensor?.Reset();
+
+            currentActiveSensor.Value = SensorType.None;
         }
 
-        public void SetActive(SensorType type, bool isActive)
+        public void Activate(SensorType type)
         {
-            GetSensor(type).SetActive(isActive);
+            Sensor sensor = GetSensor(type);
+
+            // Если уже активирован навык, то повторно активировать другой навык не получится
+            if (currentActiveSensor.CurrentValue != SensorType.None) return;
+
+            switch (type)
+            {
+                case SensorType.AuditorySensor:
+                    (sensor as AuditorySensor).State.Value = AuditorySensorState.Heared;
+                    break;
+                case SensorType.PowerSensor:
+                    (sensor as PowerSensor).State.Value = PowerState.Strong;
+                    break;
+                case SensorType.ZombieSensor:
+                    (sensor as ZombieSensor).State.Value = ZombieSensorState.XRay;
+                    break;
+            }
         }
 
         private Sensor GetSensor(SensorType type)

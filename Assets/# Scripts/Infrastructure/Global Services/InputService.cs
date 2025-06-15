@@ -9,7 +9,7 @@ namespace Infrastructure
     {
         public ReactiveProperty<bool> EscapeIsDown { get; private set; } = new();
         public Action Interact { get; set; }
-
+        public Action Sensors { get; set; }
 
         #region [Методы] Инициализация и запуск
 
@@ -28,6 +28,11 @@ namespace Infrastructure
             if (Input.GetKeyDown(KeyCode.E))
             {
                 Interact.Invoke();
+            }
+
+            if (Input.GetKeyDown(KeyCode.Q))
+            {
+                Sensors.Invoke();
             }
         }
     }

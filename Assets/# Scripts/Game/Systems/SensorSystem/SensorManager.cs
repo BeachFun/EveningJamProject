@@ -1,4 +1,5 @@
-﻿using R3;
+﻿using Infrastructure;
+using R3;
 using Zenject;
 
 namespace Game
@@ -46,6 +47,8 @@ namespace Game
                     (sensor as ZombieSensor).State.Value = ZombieSensorState.XRay;
                     break;
             }
+
+            currentActiveSensor.Value = type;
         }
 
         private Sensor GetSensor(SensorType type)

@@ -13,6 +13,7 @@ namespace Infrastructure
         [Inject] private InputService _inputService;
 
         private GameState stateBeforePause = GameState.FreeRoam;
+        private GameState stateBeforeSensors = GameState.FreeRoam;
 
         #region [Методы] Инициализация и запуск
 
@@ -23,7 +24,14 @@ namespace Infrastructure
                 .Subscribe(x => SwitchGameState())
                 .AddTo(this);
 
+            _inputService.Sensors += SwitchSensorState;
+
             this.status.Value = LifecycleState.Started;
+        }
+
+        private void OnDestroy()
+        {
+            _inputService.Sensors -= SwitchSensorState;
         }
 
         #endregion
@@ -60,6 +68,19 @@ namespace Infrastructure
             else
             {
                 Pause();
+            }
+        }
+
+        private void SwitchSensorState()
+        {
+            if (gameStateService.CurrentGameState.CurrentValue == GameState.SensorAdaptive)
+            {
+                gameStateService.ChangeGameState(stateBeforeSensors);
+            }
+            else
+            {
+                stateBeforeSensors = gameStateService.CurrentGameState.CurrentValue;
+                gameStateService.ChangeGameState(GameState.SensorAdaptive);
             }
         }
     }

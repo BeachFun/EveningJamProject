@@ -734,6 +734,22 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0.000015258789
       objectReference: {fileID: 0}
+    - target: {fileID: 737855077430701452, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1625084217197364338, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1625084217197364338, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 3.8409576
+      objectReference: {fileID: 0}
+    - target: {fileID: 1625084217197364338, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 7.6818695
+      objectReference: {fileID: 0}
     - target: {fileID: 2264341262372564016, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
       propertyPath: m_Pivot.x
       value: 0
@@ -814,6 +830,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3500839736731004683, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3538334089177660106, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -836,6 +856,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3538334089177660106, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
       propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4247922665195779001, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
+      propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4710295644433767543, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
@@ -866,6 +890,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: HUD Canvas
       objectReference: {fileID: 0}
+    - target: {fileID: 6819982997767481388, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
+      propertyPath: m_fontSize
+      value: 43.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 7990503292573480806, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: -3.8409119
+      objectReference: {fileID: 0}
     - target: {fileID: 8131346951324725595, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -888,6 +920,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8131346951324725595, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
       propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8159428736134537325, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
+      propertyPath: m_SizeDelta.y
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []

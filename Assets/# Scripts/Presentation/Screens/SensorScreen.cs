@@ -57,6 +57,7 @@ public class SensorScreen : ScreenBase
     public void ResetSensors()
     {
         sensorManager?.ResetSensors();
+        CloseScreen();
     }
 
     public void CloseScreen()
@@ -73,10 +74,24 @@ public class SensorScreen : ScreenBase
             image.color = inactiveColor;
     }
 
-    public void ActivateZombieSensor() =>
+    public void ActivateZombieSensor()
+    {
+        sensorManager?.ResetSensors();
         sensorManager?.Activate(SensorType.ZombieSensor);
-    public void ActivateAuditorySensor() =>
+        CloseScreen();
+    }
+
+    public void ActivateAuditorySensor()
+    {
+        sensorManager?.ResetSensors();
         sensorManager?.Activate(SensorType.AuditorySensor);
-    public void ActivatePowerSensor() =>
+        CloseScreen();
+    }
+
+    public void ActivatePowerSensor()
+    {
+        sensorManager?.ResetSensors();
         sensorManager?.Activate(SensorType.PowerSensor);
+        CloseScreen();
+    }
 }

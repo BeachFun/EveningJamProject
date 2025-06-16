@@ -30,24 +30,26 @@ namespace Game
 
         public void Activate(SensorType type)
         {
-            Sensor sensor = GetSensor(type);
+            // Sensor sensor = GetSensor(type);
 
             // Если уже активирован навык, то повторно активировать другой навык не получится
-            if (currentActiveSensor.CurrentValue != SensorType.None) return;
+            // if (currentActiveSensor.CurrentValue != SensorType.None) return;
 
             switch (type)
             {
                 case SensorType.AuditorySensor:
-                    (sensor as AuditorySensor).State.Value = AuditorySensorState.Heared;
+                    auditorySensor.State.Value = AuditorySensorState.Heared;
+                    // (sensor as AuditorySensor).State.Value = AuditorySensorState.Heared;
                     break;
                 case SensorType.PowerSensor:
-                    (sensor as PowerSensor).State.Value = PowerState.Strong;
+                    powerSensor.State.Value = PowerState.Strong;
+                    // (sensor as PowerSensor).State.Value = PowerState.Strong;
                     break;
                 case SensorType.ZombieSensor:
-                    (sensor as ZombieSensor).State.Value = ZombieSensorState.XRay;
+                    zombieSensor.State.Value = ZombieSensorState.XRay;
+                    // (sensor as ZombieSensor).State.Value = ZombieSensorState.XRay;
                     break;
             }
-
             currentActiveSensor.Value = type;
         }
 

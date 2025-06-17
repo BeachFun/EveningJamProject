@@ -1,7 +1,7 @@
 ﻿using Game;
 using Zenject;
 
-public class PowerInteraction : Interaction
+public class PowerInteraction : SingleStateInteraction
 {
     [Inject] private PowerSensor powerSensor;
 

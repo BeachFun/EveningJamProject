@@ -56,6 +56,7 @@ public class Generator : MonoBehaviour, IActivatable, IDeactivable
         // Плавный переход на зацикленный звук
         float timer = 0;
         float startVolume = _audioSource.volume;
+        _audioSource.volume = 0;
 
         // Начинаем проигрывать зацикленный звук
         _audioSource.loop = true;

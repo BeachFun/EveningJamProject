@@ -1,19 +1,18 @@
 ﻿using UnityEngine;
 using UnityEngine.Events;
 
-public class Interaction : MonoBehaviour
+public abstract class Interaction : MonoBehaviour
 {
     [Header("Settings")]
-    [SerializeField] private string _hint;
+    // [SerializeField] private string _hint;
     [SerializeField] private bool _useMultiply;
     [Header("Visual Feedback")]
     [SerializeField] private Material _highlightMaterial;
     private Material _originalMaterial;
     private MeshRenderer _meshRenderer;
-    [Header("Actions")]
-    [SerializeField] private UnityEvent OnInteract;
+    
 
-    public string Hint => _hint;
+    public abstract string Hint { get; }
 
     public bool IsDeactived { get; private set; }
 
@@ -38,8 +37,6 @@ public class Interaction : MonoBehaviour
         if (IsDeactived) return;
 
         Debug.Log($"Interacted with {gameObject.name}");
-
-        OnInteract.Invoke();
 
         _meshRenderer.material = _originalMaterial;
 

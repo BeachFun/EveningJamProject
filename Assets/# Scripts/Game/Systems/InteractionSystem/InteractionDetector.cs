@@ -22,14 +22,14 @@ public class InteractionDetector : MonoBehaviour
 
     private void FixedUpdate()
     {
-        Interaction currentInteraction = DetectInteraction();
+        IInteraction currentInteraction = DetectInteraction();
         if (currentInteraction == null)
             interactor.ChangeInteraction(currentInteraction);
-        else if (!currentInteraction.IsDeactived)
+        else if (!currentInteraction.IsDeactivated)
             interactor.ChangeInteraction(currentInteraction);
     }
 
-    private Interaction DetectInteraction()
+    private IInteraction DetectInteraction()
     {
         if (Camera.main == null) return null;
 
@@ -38,7 +38,7 @@ public class InteractionDetector : MonoBehaviour
 
         if (Physics.Raycast(ray, out hit, detectionRange, interactableLayer))
         {
-            return hit.collider.GetComponent<Interaction>();
+            return hit.collider.GetComponent<IInteraction>();
         }
 
         return null;

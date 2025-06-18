@@ -10,13 +10,13 @@ public class Interactor : MonoBehaviour
     [Inject] private GlobalStateService globalStateService;
     [Inject] private GameStateService gameStateService;
 
-    private ReactiveProperty<Interaction> currentInteraction = new();
+    private ReactiveProperty<IInteraction> currentInteraction = new();
 
-    public ReadOnlyReactiveProperty<Interaction> CurrentInteraction 
+    public ReadOnlyReactiveProperty<IInteraction> CurrentInteraction 
         => currentInteraction.ToReadOnlyReactiveProperty();
 
 
-    public void ChangeInteraction(Interaction newInteraction)
+    public void ChangeInteraction(IInteraction newInteraction)
     {
         if (currentInteraction.CurrentValue == newInteraction) return;
 

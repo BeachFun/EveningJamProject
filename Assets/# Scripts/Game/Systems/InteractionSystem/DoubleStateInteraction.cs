@@ -3,7 +3,6 @@ using UnityEngine.Events;
 
 public class DoubleStateINteraction : Interaction
 {
-    [Header("Settings")]
     [SerializeField] private string _firstStateHint;
     [SerializeField] private string _secondStateHint;
     

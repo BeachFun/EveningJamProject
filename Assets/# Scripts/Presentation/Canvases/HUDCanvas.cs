@@ -56,7 +56,7 @@ public class HUDCanvas : CanvasBase
         };
     }
 
-    private void OnInteractionUpdated(Interaction interaction)
+    private void OnInteractionUpdated(IInteraction interaction)
     {
         textInteractTip.gameObject.SetActive(interaction != null);
 

@@ -744,7 +744,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1625084217197364338, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 3.8409576
+      value: 3.8409424
       objectReference: {fileID: 0}
     - target: {fileID: 1625084217197364338, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -830,6 +830,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2994990033710765584, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
+      propertyPath: m_AspectRatio
+      value: 1.030303
+      objectReference: {fileID: 0}
     - target: {fileID: 3500839736731004683, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
       propertyPath: m_SizeDelta.x
       value: 0
@@ -893,6 +897,10 @@ PrefabInstance:
     - target: {fileID: 6819982997767481388, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
       propertyPath: m_fontSize
       value: 43.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 7069298683651704515, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
+      propertyPath: m_AspectRatio
+      value: 0.9705883
       objectReference: {fileID: 0}
     - target: {fileID: 7990503292573480806, guid: 1ab728f571337b240968d3d306cb9f18, type: 3}
       propertyPath: m_AnchoredPosition.y

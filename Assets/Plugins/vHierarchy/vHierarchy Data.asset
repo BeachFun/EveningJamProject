@@ -173,8 +173,11 @@ MonoBehaviour:
         keys:
         - globalObjectIdString: GlobalObjectId_V1-2-2d9a57f2e57d08948ada7849cd469443-83359788-0
         - globalObjectIdString: GlobalObjectId_V1-2-2d9a57f2e57d08948ada7849cd469443-876247560-0
+        - globalObjectIdString: GlobalObjectId_V1-2-2d9a57f2e57d08948ada7849cd469443-239433503-0
         values:
         - colorIndex: 0
           iconNameOrGuid: Terrain Icon
         - colorIndex: 0
           iconNameOrGuid: StandaloneInputModule Icon
+        - colorIndex: 0
+          iconNameOrGuid: Terrain Icon

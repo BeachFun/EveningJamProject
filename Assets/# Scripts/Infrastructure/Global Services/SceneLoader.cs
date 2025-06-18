@@ -52,7 +52,7 @@ namespace Infrastructure
             currentLoadOp.allowSceneActivation = false;
 
             // Обновление прогресса
-            while (currentLoadOp.progress < 0.79f)
+            while (currentLoadOp.progress < 0.9f)
             {
                 progress.Value = currentLoadOp.progress;
                 await UniTask.Yield();

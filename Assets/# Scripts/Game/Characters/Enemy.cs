@@ -7,14 +7,15 @@ public class Enemy : MonoBehaviour
 {
     [Inject] private GameStateService gameStateService;
 
+    [SerializeField] private CharacterVoice voice;
 
     private void Awake()
     {
         GameServicesInstaller.DiContainer.Inject(this);
 
-        gameStateService.CurrentGameState
-            .Subscribe(state => this.gameObject.SetActive(state == GameState.FreeRoam))
-            .AddTo(this);
+        // gameStateService.CurrentGameState
+        //     .Subscribe(state => this.gameObject.SetActive(state == GameState.FreeRoam))
+        //     .AddTo(this);
     }
 
     //[SerializeField] private Animator _animator;

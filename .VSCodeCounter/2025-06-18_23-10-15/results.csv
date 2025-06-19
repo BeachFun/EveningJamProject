@@ -1,0 +1,903 @@
+"filename", "language", "Markdown", "C#", "JSON", "UnityShader", "XML", "comment", "blank", "total"
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\Architecture\Game\IActivatable.cs", "C#", 0, 7, 0, 0, 0, 0, 1, 8
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\Architecture\Game\IDeactivable.cs", "C#", 0, 7, 0, 0, 0, 0, 1, 8
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\Architecture\Game\IKillable.cs", "C#", 0, 7, 0, 0, 0, 0, 0, 7
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\Architecture\Game\ITogglable.cs", "C#", 0, 7, 0, 0, 0, 0, 0, 7
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\Architecture\IManager.cs", "C#", 0, 9, 0, 0, 0, 3, 3, 15
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\Architecture\IService.cs", "C#", 0, 9, 0, 0, 0, 3, 3, 15
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\Architecture\LifecycleState.cs", "C#", 0, 10, 0, 0, 0, 0, 1, 11
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\Architecture\ManagerBase.cs", "C#", 0, 20, 0, 0, 0, 0, 6, 26
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\Architecture\Presentation\ICollectable.cs", "C#", 0, 7, 0, 0, 0, 0, 1, 8
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\Architecture\Presentation\IDataUpdatable.cs", "C#", 0, 11, 0, 0, 0, 0, 2, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\Architecture\Presentation\IFieldsReseting.cs", "C#", 0, 7, 0, 0, 0, 0, 1, 8
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\Architecture\Presentation\IOperable.cs", "C#", 0, 8, 0, 0, 0, 0, 1, 9
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\Architecture\Presentation\IRefreshable.cs", "C#", 0, 7, 0, 0, 0, 0, 1, 8
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\Architecture\Presentation\ISavable.cs", "C#", 0, 7, 0, 0, 0, 0, 1, 8
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\Architecture\ServiceBase.cs", "C#", 0, 20, 0, 0, 0, 0, 6, 26
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\KeyValuePair.cs", "C#", 0, 10, 0, 0, 0, 0, 2, 12
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\Messenger.cs", "C#", 0, 326, 0, 0, 0, 31, 59, 416
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\UI\CanvasBase.cs", "C#", 0, 13, 0, 0, 0, 0, 5, 18
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\UI\IScreen.cs", "C#", 0, 5, 0, 0, 0, 1, 2, 8
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Core\UI\ScreenBase.cs", "C#", 0, 22, 0, 0, 0, 0, 7, 29
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\CameraDetector.cs", "C#", 0, 79, 0, 0, 0, 7, 18, 104
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Characters\Enemy.cs", "C#", 0, 18, 0, 0, 0, 51, 15, 84
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Characters\EnemyVision.cs", "C#", 0, 65, 0, 0, 0, 4, 18, 87
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Characters\Player.cs", "C#", 0, 36, 0, 0, 0, 0, 11, 47
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Environment\Generator.cs", "C#", 0, 54, 0, 0, 0, 4, 17, 75
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Environment\Zones\TriggerZone.cs", "C#", 0, 24, 0, 0, 0, 0, 4, 28
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Environment\Zones\WinZone.cs", "C#", 0, 18, 0, 0, 0, 0, 5, 23
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Managers\GameoverManager.cs", "C#", 0, 34, 0, 0, 0, 2, 14, 50
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Managers\Gameover\GameoverTrigger.cs", "C#", 0, 18, 0, 0, 0, 0, 5, 23
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Managers\MusicManager.cs", "C#", 0, 22, 0, 0, 0, 0, 4, 26
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Managers\PlayerManager.cs", "C#", 0, 55, 0, 0, 0, 3, 15, 73
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Managers\TimeManager.cs", "C#", 0, 41, 0, 0, 0, 0, 14, 55
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\CheckpointSystem\Checkpoint.cs", "C#", 0, 16, 0, 0, 0, 0, 6, 22
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\CheckpointSystem\CheckpointManager.cs", "C#", 0, 11, 0, 0, 0, 0, 5, 16
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\InteractionSystem\DoubleStateInteraction.cs", "C#", 0, 36, 0, 0, 0, 0, 7, 43
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\InteractionSystem\IInteraction.cs", "C#", 0, 7, 0, 0, 0, 0, 0, 7
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\InteractionSystem\Interaction.cs", "C#", 0, 34, 0, 0, 0, 1, 12, 47
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\InteractionSystem\InteractionDetector.cs", "C#", 0, 44, 0, 0, 0, 3, 11, 58
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\InteractionSystem\InteractionPart.cs", "C#", 0, 15, 0, 0, 0, 0, 4, 19
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\InteractionSystem\Interactor.cs", "C#", 0, 45, 0, 0, 0, 0, 12, 57
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\InteractionSystem\PowerInteraction.cs", "C#", 0, 17, 0, 0, 0, 0, 3, 20
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\InteractionSystem\SingleStateInteraction.cs", "C#", 0, 14, 0, 0, 0, 0, 6, 20
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\SensorSystem\AuditorySensor.cs", "C#", 0, 36, 0, 0, 0, 0, 8, 44
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\SensorSystem\PowerSensor.cs", "C#", 0, 38, 0, 0, 0, 0, 8, 46
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\SensorSystem\Sensor.cs", "C#", 0, 33, 0, 0, 0, 15, 14, 62
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\SensorSystem\SensorData.cs", "C#", 0, 10, 0, 0, 0, 0, 2, 12
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\SensorSystem\SensorManager.cs", "C#", 0, 58, 0, 0, 0, 6, 12, 76
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\SensorSystem\ZombieSensor.cs", "C#", 0, 38, 0, 0, 0, 3, 8, 49
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\Skill System\AuditorySkill.cs", "C#", 0, 48, 0, 0, 0, 0, 14, 62
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\Skill System\HungerSkill.cs", "C#", 0, 39, 0, 0, 0, 3, 9, 51
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\Skill System\PlayerSkills.cs", "C#", 0, 9, 0, 0, 0, 0, 4, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\Skill System\SensorSkill.cs", "C#", 0, 4, 0, 0, 0, 3, 1, 8
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\Skill System\Skill.cs", "C#", 0, 14, 0, 0, 0, 6, 4, 24
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Game\Systems\Skill System\XRaySkill.cs", "C#", 0, 49, 0, 0, 0, 3, 14, 66
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Infrastructure\Abstractions\IGameService.cs", "C#", 0, 10, 0, 0, 0, 0, 0, 10
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Infrastructure\Abstractions\ISceneLoader.cs", "C#", 0, 20, 0, 0, 0, 24, 4, 48
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Infrastructure\Global Services\Audio System\UIAudioTrigger.cs", "C#", 0, 14, 0, 0, 0, 0, 4, 18
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Infrastructure\Global Services\AudioService.cs", "C#", 0, 42, 0, 0, 0, 0, 9, 51
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Infrastructure\Global Services\GlobalStateService.cs", "C#", 0, 36, 0, 0, 0, 3, 11, 50
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Infrastructure\Global Services\InputService.cs", "C#", 0, 31, 0, 0, 0, 0, 9, 40
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Infrastructure\Global Services\LoadingService.cs", "C#", 0, 21, 0, 0, 0, 2, 8, 31
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Infrastructure\Global Services\SceneLoader.cs", "C#", 0, 78, 0, 0, 0, 11, 20, 109
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Infrastructure\Global Services\SceneService.cs", "C#", 0, 47, 0, 0, 0, 6, 14, 67
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Infrastructure\Global Services\SettingService.cs", "C#", 0, 54, 0, 0, 0, 0, 19, 73
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Infrastructure\Global Services\State System\GlobalStateInitializer.cs", "C#", 0, 13, 0, 0, 0, 0, 3, 16
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Infrastructure\Global Services\State System\GlobalStateTrigger.cs", "C#", 0, 25, 0, 0, 0, 0, 6, 31
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Infrastructure\Global Services\UIService.cs", "C#", 0, 70, 0, 0, 0, 0, 19, 89
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Infrastructure\Local Services\BoostrapService.cs", "C#", 0, 25, 0, 0, 0, 0, 5, 30
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Infrastructure\Local Services\GameStateService.cs", "C#", 0, 48, 0, 0, 0, 0, 15, 63
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Infrastructure\Local Services\GameplayService.cs", "C#", 0, 71, 0, 0, 0, 0, 16, 87
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Infrastructure\Local Services\MonoSceneLoader.cs", "C#", 0, 29, 0, 0, 0, 0, 5, 34
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Infrastructure\Local Services\MouseLockService.cs", "C#", 0, 21, 0, 0, 0, 0, 3, 24
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Presentation\Animations\UI_Highlighting.cs", "C#", 0, 41, 0, 0, 0, 0, 9, 50
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Presentation\Canvases\HUDCanvas.cs", "C#", 0, 56, 0, 0, 0, 0, 10, 66
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Presentation\Canvases\LoadingCanvas.cs", "C#", 0, 22, 0, 0, 0, 4, 6, 32
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Presentation\Canvases\LoadingSceneCanvas.cs", "C#", 0, 39, 0, 0, 0, 3, 8, 50
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Presentation\Canvases\MMCanvas.cs", "C#", 0, 23, 0, 0, 0, 0, 5, 28
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Presentation\Canvases\PMCanvas.cs", "C#", 0, 36, 0, 0, 0, 0, 10, 46
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Presentation\Elements\AutoScrollRect.cs", "C#", 0, 45, 0, 0, 0, 0, 10, 55
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Presentation\Elements\Fields\SliderField.cs", "C#", 0, 64, 0, 0, 0, 0, 13, 77
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Presentation\Elements\ProgressBar.cs", "C#", 0, 25, 0, 0, 0, 0, 5, 30
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Presentation\Elements\Tab System\TabButton.cs", "C#", 0, 34, 0, 0, 0, 0, 7, 41
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Presentation\Elements\Tab System\TabGroup.cs", "C#", 0, 45, 0, 0, 0, 0, 10, 55
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Presentation\Elements\Tab System\TabView.cs", "C#", 0, 10, 0, 0, 0, 0, 2, 12
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Presentation\Screens\CreditsScreen.cs", "C#", 0, 3, 0, 0, 0, 1, 0, 4
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Presentation\Screens\GameoverScreen.cs", "C#", 0, 43, 0, 0, 0, 0, 8, 51
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Presentation\Screens\LoadingScreen.cs", "C#", 0, 34, 0, 0, 0, 3, 10, 47
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Presentation\Screens\SensorScreen.cs", "C#", 0, 83, 0, 0, 0, 0, 14, 97
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Presentation\Screens\SettingScreen.cs", "C#", 0, 32, 0, 0, 0, 0, 8, 40
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Presentation\Screens\VictoryScreen.cs", "C#", 0, 26, 0, 0, 0, 0, 5, 31
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Zenject Installers\GameManagersInstaller.cs", "C#", 0, 21, 0, 0, 0, 3, 6, 30
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Zenject Installers\GameServicesInstaller.cs", "C#", 0, 14, 0, 0, 0, 0, 3, 17
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\# Scripts\Zenject Installers\GlobalServicesInstaller.cs", "C#", 0, 22, 0, 0, 0, 2, 6, 30
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\EasyOutlines\Editor\Inspector\Base\BasicShaderEditor.cs", "C#", 0, 166, 0, 0, 0, 12, 60, 238
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\EasyOutlines\Editor\Inspector\Base\RampEditor.cs", "C#", 0, 105, 0, 0, 0, 6, 39, 150
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\EasyOutlines\Editor\Inspector\Base\ShaderEditorUtility.cs", "C#", 0, 36, 0, 0, 0, 0, 5, 41
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\EasyOutlines\Editor\Inspector\MaskOutlineEditor.cs", "C#", 0, 112, 0, 0, 0, 0, 39, 151
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\EasyOutlines\Editor\Inspector\OnlyOutlineEditor.cs", "C#", 0, 108, 0, 0, 0, 0, 37, 145
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\EasyOutlines\Editor\Inspector\OutlineEditor.cs", "C#", 0, 80, 0, 0, 0, 0, 29, 109
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\EasyOutlines\Editor\Tools\SmoothNormalsBaker.cs", "C#", 0, 175, 0, 0, 0, 1, 39, 215
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\EasyOutlines\URP\Shaders\MaskOutline\OnlyOutlineWithMask.shader", "UnityShader", 0, 0, 0, 1545, 0, 92, 375, 2012
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\EasyOutlines\URP\Shaders\MaskOutline\OutlineMask.shader", "UnityShader", 0, 0, 0, 1162, 0, 26, 325, 1513
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\EasyOutlines\URP\Shaders\OnlyOutline.shader", "UnityShader", 0, 0, 0, 1541, 0, 93, 377, 2011
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\EasyOutlines\URP\Shaders\OutlineMetallic.shader", "UnityShader", 0, 0, 0, 3059, 0, 235, 661, 3955
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\EasyOutlines\URP\Shaders\OutlineSpecular.shader", "UnityShader", 0, 0, 0, 2677, 0, 232, 572, 3481
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\ModularFirstPersonController\FirstPersonController\FirstPersonController.cs", "C#", 0, 529, 0, 0, 0, 56, 157, 742
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\NuGet.config", "XML", 0, 0, 0, 0, 18, 0, 0, 18
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\NuGet\Editor\NuGetForUnity.PluginAPI.xml", "XML", 0, 0, 0, 0, 350, 0, 1, 351
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Packages\Microsoft.Bcl.AsyncInterfaces.6.0.0\Microsoft.Bcl.AsyncInterfaces.nuspec", "XML", 0, 0, 0, 0, 30, 0, 1, 31
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Packages\Microsoft.Bcl.AsyncInterfaces.6.0.0\lib\netstandard2.1\Microsoft.Bcl.AsyncInterfaces.xml", "XML", 0, 0, 0, 0, 8, 0, 1, 9
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Packages\Microsoft.Bcl.TimeProvider.8.0.0\Microsoft.Bcl.TimeProvider.nuspec", "XML", 0, 0, 0, 0, 31, 0, 1, 32
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Packages\Microsoft.Bcl.TimeProvider.8.0.0\PACKAGE.md", "Markdown", 40, 0, 0, 0, 0, 0, 17, 57
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Packages\Microsoft.Bcl.TimeProvider.8.0.0\buildTransitive\net461\Microsoft.Bcl.TimeProvider.targets", "XML", 0, 0, 0, 0, 6, 0, 1, 7
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Packages\Microsoft.Bcl.TimeProvider.8.0.0\buildTransitive\netcoreapp2.0\Microsoft.Bcl.TimeProvider.targets", "XML", 0, 0, 0, 0, 6, 0, 1, 7
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Packages\Microsoft.Bcl.TimeProvider.8.0.0\lib\netstandard2.0\Microsoft.Bcl.TimeProvider.xml", "XML", 0, 0, 0, 0, 415, 0, 1, 416
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Packages\R3.1.3.0\R3.nuspec", "XML", 0, 0, 0, 0, 36, 0, 0, 36
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Packages\R3.1.3.0\lib\netstandard2.1\R3.xml", "XML", 0, 0, 0, 0, 444, 0, 3, 447
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Packages\System.ComponentModel.Annotations.5.0.0\System.ComponentModel.Annotations.nuspec", "XML", 0, 0, 0, 0, 68, 0, 2, 70
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Packages\System.ComponentModel.Annotations.5.0.0\lib\netstandard2.1\System.ComponentModel.Annotations.xml", "XML", 0, 0, 0, 0, 1201, 0, 9, 1210
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Packages\System.Runtime.CompilerServices.Unsafe.6.0.0\System.Runtime.CompilerServices.Unsafe.nuspec", "XML", 0, 0, 0, 0, 28, 0, 1, 29
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Packages\System.Runtime.CompilerServices.Unsafe.6.0.0\buildTransitive\netcoreapp2.0\System.Runtime.CompilerServices.Unsafe.targets", "XML", 0, 0, 0, 0, 6, 0, 1, 7
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\netstandard2.0\System.Runtime.CompilerServices.Unsafe.xml", "XML", 0, 0, 0, 0, 289, 0, 2, 291
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Packages\System.Threading.Channels.8.0.0\PACKAGE.md", "Markdown", 41, 0, 0, 0, 0, 7, 25, 73
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Packages\System.Threading.Channels.8.0.0\System.Threading.Channels.nuspec", "XML", 0, 0, 0, 0, 33, 0, 1, 34
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Packages\System.Threading.Channels.8.0.0\buildTransitive\net461\System.Threading.Channels.targets", "XML", 0, 0, 0, 0, 6, 0, 1, 7
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Packages\System.Threading.Channels.8.0.0\buildTransitive\netcoreapp2.0\System.Threading.Channels.targets", "XML", 0, 0, 0, 0, 6, 0, 1, 7
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Packages\System.Threading.Channels.8.0.0\lib\netstandard2.1\System.Threading.Channels.xml", "XML", 0, 0, 0, 0, 243, 0, 0, 243
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Demigiant\DOTween\DOTween.XML", "XML", 0, 0, 0, 0, 3089, 0, 1, 3090
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Demigiant\DOTween\Editor\DOTweenEditor.XML", "XML", 0, 0, 0, 0, 144, 0, 1, 145
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Demigiant\DOTween\Modules\DOTweenModuleAudio.cs", "C#", 0, 94, 0, 0, 0, 80, 25, 199
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Demigiant\DOTween\Modules\DOTweenModuleEPOOutline.cs", "C#", 0, 109, 0, 0, 0, 18, 20, 147
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Demigiant\DOTween\Modules\DOTweenModulePhysics.cs", "C#", 0, 137, 0, 0, 0, 60, 20, 217
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Demigiant\DOTween\Modules\DOTweenModulePhysics2D.cs", "C#", 0, 125, 0, 0, 0, 51, 18, 194
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Demigiant\DOTween\Modules\DOTweenModuleSprite.cs", "C#", 0, 63, 0, 0, 0, 17, 14, 94
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Demigiant\DOTween\Modules\DOTweenModuleUI.cs", "C#", 0, 390, 0, 0, 0, 203, 70, 663
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Demigiant\DOTween\Modules\DOTweenModuleUnityVersion.cs", "C#", 0, 254, 0, 0, 0, 99, 37, 390
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Demigiant\DOTween\Modules\DOTweenModuleUtils.cs", "C#", 0, 123, 0, 0, 0, 27, 18, 168
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Editor\SplitterGUILayout.cs", "C#", 0, 50, 0, 0, 0, 1, 12, 63
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Editor\UniTask.Editor.asmdef", "JSON", 0, 0, 17, 0, 0, 0, 0, 17
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Editor\UniTaskTrackerTreeView.cs", "C#", 0, 152, 0, 0, 0, 0, 31, 183
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Editor\UniTaskTrackerWindow.cs", "C#", 0, 164, 0, 0, 0, 6, 40, 210
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\AsyncLazy.cs", "C#", 0, 214, 0, 0, 0, 0, 32, 246
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\AsyncReactiveProperty.cs", "C#", 0, 518, 0, 0, 0, 8, 118, 644
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\AsyncUnit.cs", "C#", 0, 21, 0, 0, 0, 0, 6, 27
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\CancellationTokenEqualityComparer.cs", "C#", 0, 18, 0, 0, 0, 0, 6, 24
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\CancellationTokenExtensions.cs", "C#", 0, 152, 0, 0, 0, 0, 31, 183
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\CancellationTokenSourceExtensions.cs", "C#", 0, 35, 0, 0, 0, 0, 10, 45
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Channel.cs", "C#", 0, 377, 0, 0, 0, 1, 72, 450
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\CompilerServices\AsyncMethodBuilderAttribute.cs", "C#", 0, 13, 0, 0, 0, 0, 5, 18
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\CompilerServices\AsyncUniTaskMethodBuilder.cs", "C#", 0, 222, 0, 0, 0, 20, 27, 269
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\CompilerServices\AsyncUniTaskVoidMethodBuilder.cs", "C#", 0, 107, 0, 0, 0, 14, 17, 138
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\CompilerServices\StateMachineRunner.cs", "C#", 0, 310, 0, 0, 0, 8, 63, 381
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\EnumerableAsyncExtensions.cs", "C#", 0, 25, 0, 0, 0, 1, 9, 35
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\EnumeratorAsyncExtensions.cs", "C#", 0, 245, 0, 0, 0, 5, 37, 287
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\ExceptionExtensions.cs", "C#", 0, 11, 0, 0, 0, 0, 4, 15
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\External\Addressables\AddressablesAsyncExtensions.cs", "C#", 0, 404, 0, 0, 0, 2, 77, 483
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\External\Addressables\UniTask.Addressables.asmdef", "JSON", 0, 0, 28, 0, 0, 0, 1, 29
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\External\DOTween\DOTweenAsyncExtensions.cs", "C#", 0, 371, 0, 0, 0, 4, 62, 437
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\External\DOTween\UniTask.DOTween.asmdef", "JSON", 0, 0, 22, 0, 0, 0, 0, 22
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\External\TextMeshPro\TextMeshProAsyncExtensions.InputField.cs", "C#", 0, 179, 0, 0, 0, 0, 45, 224
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\External\TextMeshPro\TextMeshProAsyncExtensions.cs", "C#", 0, 112, 0, 0, 0, 2, 16, 130
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\External\TextMeshPro\UniTask.TextMeshPro.asmdef", "JSON", 0, 0, 27, 0, 0, 0, 1, 28
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\IUniTaskAsyncEnumerable.cs", "C#", 0, 70, 0, 0, 0, 5, 16, 91
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\IUniTaskSource.cs", "C#", 0, 93, 0, 0, 0, 11, 24, 128
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Internal\ArrayPool.cs", "C#", 0, 126, 0, 0, 0, 3, 22, 151
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Internal\ArrayPoolUtil.cs", "C#", 0, 97, 0, 0, 0, 0, 19, 116
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Internal\ArrayUtil.cs", "C#", 0, 59, 0, 0, 0, 4, 11, 74
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Internal\ContinuationQueue.cs", "C#", 0, 196, 0, 0, 0, 4, 26, 226
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Internal\DiagnosticsExtensions.cs", "C#", 0, 211, 0, 0, 0, 7, 32, 250
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Internal\Error.cs", "C#", 0, 66, 0, 0, 0, 0, 14, 80
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Internal\MinimumQueue.cs", "C#", 0, 96, 0, 0, 0, 1, 15, 112
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Internal\PlayerLoopRunner.cs", "C#", 0, 231, 0, 0, 0, 5, 25, 261
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Internal\PooledDelegate.cs", "C#", 0, 42, 0, 0, 0, 0, 8, 50
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Internal\RuntimeHelpersAbstraction.cs", "C#", 0, 48, 0, 0, 0, 4, 13, 65
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Internal\StatePool.cs", "C#", 0, 129, 0, 0, 0, 0, 25, 154
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Internal\TaskTracker.cs", "C#", 0, 147, 0, 0, 0, 9, 23, 179
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Internal\UnityEqualityComparer.cs", "C#", 0, 224, 0, 0, 0, 0, 44, 268
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Internal\UnityWebRequestExtensions.cs", "C#", 0, 25, 0, 0, 0, 0, 3, 28
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Internal\ValueStopwatch.cs", "C#", 0, 29, 0, 0, 0, 0, 8, 37
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Internal\WeakDictionary.cs", "C#", 0, 290, 0, 0, 0, 9, 36, 335
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Aggregate.cs", "C#", 0, 274, 0, 0, 0, 2, 42, 318
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\All.cs", "C#", 0, 96, 0, 0, 0, 0, 12, 108
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Any.cs", "C#", 0, 120, 0, 0, 0, 0, 16, 136
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\AppendPrepend.cs", "C#", 0, 125, 0, 0, 0, 0, 27, 152
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\AsUniTaskAsyncEnumerable.cs", "C#", 0, 10, 0, 0, 0, 0, 1, 11
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\AsyncEnumeratorBase.cs", "C#", 0, 297, 0, 0, 0, 13, 46, 356
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Average.cs", "C#", 0, 1322, 0, 0, 0, 0, 203, 1525
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Buffer.cs", "C#", 0, 299, 0, 0, 0, 0, 46, 345
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Cast.cs", "C#", 0, 44, 0, 0, 0, 0, 9, 53
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\CombineLatest.cs", "C#", 0, 10467, 0, 0, 0, 0, 905, 11372
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Concat.cs", "C#", 0, 139, 0, 0, 0, 0, 25, 164
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Contains.cs", "C#", 0, 45, 0, 0, 0, 0, 5, 50
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Count.cs", "C#", 0, 124, 0, 0, 0, 0, 20, 144
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Create.cs", "C#", 0, 157, 0, 0, 0, 0, 28, 185
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\DefaultIfEmpty.cs", "C#", 0, 116, 0, 0, 0, 0, 27, 143
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Distinct.cs", "C#", 0, 233, 0, 0, 0, 0, 44, 277
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\DistinctUntilChanged.cs", "C#", 0, 598, 0, 0, 0, 0, 64, 662
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Do.cs", "C#", 0, 185, 0, 0, 0, 33, 41, 259
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\ElementAt.cs", "C#", 0, 52, 0, 0, 0, 0, 6, 58
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Empty.cs", "C#", 0, 38, 0, 0, 0, 0, 9, 47
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Except.cs", "C#", 0, 97, 0, 0, 0, 0, 19, 116
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\First.cs", "C#", 0, 177, 0, 0, 0, 0, 23, 200
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\ForEach.cs", "C#", 0, 171, 0, 0, 0, 2, 20, 193
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\GroupBy.cs", "C#", 0, 808, 0, 0, 0, 3, 112, 923
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\GroupJoin.cs", "C#", 0, 537, 0, 0, 0, 0, 75, 612
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Intersect.cs", "C#", 0, 97, 0, 0, 0, 0, 20, 117
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Join.cs", "C#", 0, 636, 0, 0, 0, 0, 92, 728
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Last.cs", "C#", 0, 213, 0, 0, 0, 0, 27, 240
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\LongCount.cs", "C#", 0, 124, 0, 0, 0, 0, 20, 144
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Max.cs", "C#", 0, 164, 0, 0, 0, 0, 36, 200
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Merge.cs", "C#", 0, 209, 0, 0, 0, 0, 25, 234
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Min.cs", "C#", 0, 164, 0, 0, 0, 0, 36, 200
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\MinMax.cs", "C#", 0, 3038, 0, 0, 0, 0, 726, 3764
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Never.cs", "C#", 0, 45, 0, 0, 0, 0, 11, 56
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\OfType.cs", "C#", 0, 52, 0, 0, 0, 0, 9, 61
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\OrderBy.cs", "C#", 0, 461, 0, 0, 0, 1, 96, 558
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Pairwise.cs", "C#", 0, 110, 0, 0, 0, 0, 18, 128
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Publish.cs", "C#", 0, 142, 0, 0, 0, 0, 31, 173
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Queue.cs", "C#", 0, 87, 0, 0, 0, 0, 16, 103
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Range.cs", "C#", 0, 59, 0, 0, 0, 0, 16, 75
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Repeat.cs", "C#", 0, 55, 0, 0, 0, 0, 13, 68
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Return.cs", "C#", 0, 51, 0, 0, 0, 0, 12, 63
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Reverse.cs", "C#", 0, 65, 0, 0, 0, 1, 12, 78
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Select.cs", "C#", 0, 670, 0, 0, 0, 0, 90, 760
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\SelectMany.cs", "C#", 0, 765, 0, 0, 0, 11, 116, 892
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\SequenceEqual.cs", "C#", 0, 81, 0, 0, 0, 2, 4, 87
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Single.cs", "C#", 0, 203, 0, 0, 0, 0, 27, 230
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Skip.cs", "C#", 0, 60, 0, 0, 0, 0, 9, 69
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\SkipLast.cs", "C#", 0, 134, 0, 0, 0, 1, 24, 159
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\SkipUntil.cs", "C#", 0, 164, 0, 0, 0, 0, 23, 187
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\SkipUntilCanceled.cs", "C#", 0, 155, 0, 0, 0, 0, 18, 173
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\SkipWhile.cs", "C#", 0, 315, 0, 0, 0, 0, 64, 379
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Subscribe.cs", "C#", 0, 450, 0, 0, 0, 4, 82, 536
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Sum.cs", "C#", 0, 1042, 0, 0, 0, 0, 203, 1245
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Take.cs", "C#", 0, 106, 0, 0, 0, 0, 18, 124
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\TakeLast.cs", "C#", 0, 150, 0, 0, 0, 1, 24, 175
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\TakeUntil.cs", "C#", 0, 164, 0, 0, 0, 0, 26, 190
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\TakeUntilCanceled.cs", "C#", 0, 142, 0, 0, 0, 0, 22, 164
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\TakeWhile.cs", "C#", 0, 286, 0, 0, 0, 0, 56, 342
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Throw.cs", "C#", 0, 45, 0, 0, 0, 0, 9, 54
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\ToArray.cs", "C#", 0, 53, 0, 0, 0, 0, 7, 60
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\ToDictionary.cs", "C#", 0, 232, 0, 0, 0, 2, 44, 278
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\ToHashSet.cs", "C#", 0, 43, 0, 0, 0, 0, 7, 50
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\ToList.cs", "C#", 0, 37, 0, 0, 0, 0, 5, 42
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\ToLookup.cs", "C#", 0, 452, 0, 0, 0, 4, 98, 554
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\ToObservable.cs", "C#", 0, 80, 0, 0, 0, 2, 15, 97
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\ToUniTaskAsyncEnumerable.cs", "C#", 0, 282, 0, 0, 0, 0, 834, 1116
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\UniTask.Linq.asmdef", "JSON", 0, 0, 15, 0, 0, 0, 0, 15
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Union.cs", "C#", 0, 21, 0, 0, 0, 1, 4, 26
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\UnityExtensions\EveryUpdate.cs", "C#", 0, 83, 0, 0, 0, 0, 17, 100
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\UnityExtensions\EveryValueChanged.cs", "C#", 0, 253, 0, 0, 0, 0, 39, 292
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\UnityExtensions\Timer.cs", "C#", 0, 300, 0, 0, 0, 5, 50, 355
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Where.cs", "C#", 0, 724, 0, 0, 0, 0, 94, 818
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Linq\Zip.cs", "C#", 0, 462, 0, 0, 0, 0, 79, 541
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\MoveNextSource.cs", "C#", 0, 55, 0, 0, 0, 0, 9, 64
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\PlayerLoopHelper.cs", "C#", 0, 441, 0, 0, 0, 36, 105, 582
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\PlayerLoopTimer.cs", "C#", 0, 215, 0, 0, 0, 10, 38, 263
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Progress.cs", "C#", 0, 71, 0, 0, 0, 3, 13, 87
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\TaskPool.cs", "C#", 0, 106, 0, 0, 0, 3, 14, 123
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\TimeoutController.cs", "C#", 0, 100, 0, 0, 0, 10, 19, 129
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\TriggerEvent.cs", "C#", 0, 248, 0, 0, 0, 10, 34, 292
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Triggers\AsyncAwakeTrigger.cs", "C#", 0, 26, 0, 0, 0, 0, 7, 33
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Triggers\AsyncDestroyTrigger.cs", "C#", 0, 78, 0, 0, 0, 1, 17, 96
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Triggers\AsyncStartTrigger.cs", "C#", 0, 31, 0, 0, 0, 0, 7, 38
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Triggers\AsyncTriggerBase.cs", "C#", 0, 250, 0, 0, 0, 0, 60, 310
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Triggers\AsyncTriggerExtensions.cs", "C#", 0, 77, 0, 0, 0, 7, 19, 103
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\Triggers\MonoBehaviourMessagesTriggers.cs", "C#", 0, 3715, 0, 0, 0, 0, 742, 4457
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTask.AsValueTask.cs", "C#", 0, 85, 0, 0, 0, 0, 20, 105
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTask.Bridge.cs", "C#", 0, 13, 0, 0, 0, 1, 5, 19
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTask.Delay.cs", "C#", 0, 921, 0, 0, 0, 30, 182, 1133
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTask.Factory.cs", "C#", 0, 509, 0, 0, 0, 81, 112, 702
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTask.Run.cs", "C#", 0, 233, 0, 0, 0, 8, 49, 290
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTask.Threading.cs", "C#", 0, 318, 0, 0, 0, 18, 77, 413
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTask.WaitUntil.cs", "C#", 0, 806, 0, 0, 0, 1, 150, 957
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTask.WhenAll.Generated.cs", "C#", 0, 4618, 0, 0, 0, 0, 393, 5011
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTask.WhenAll.cs", "C#", 0, 204, 0, 0, 0, 0, 34, 238
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTask.WhenAny.Generated.cs", "C#", 0, 4562, 0, 0, 0, 0, 498, 5060
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTask.WhenAny.cs", "C#", 0, 311, 0, 0, 0, 2, 47, 360
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTask.WhenEach.cs", "C#", 0, 154, 0, 0, 0, 2, 28, 184
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTask.asmdef", "JSON", 0, 0, 45, 0, 0, 0, 0, 45
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTask.cs", "C#", 0, 596, 0, 0, 0, 25, 91, 712
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTaskCompletionSource.cs", "C#", 0, 791, 0, 0, 0, 30, 123, 944
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTaskExtensions.Shorthand.cs", "C#", 0, 136, 0, 0, 0, 1, 50, 187
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTaskExtensions.cs", "C#", 0, 783, 0, 0, 0, 22, 119, 924
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTaskObservableExtensions.cs", "C#", 0, 628, 0, 0, 0, 5, 118, 751
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTaskScheduler.cs", "C#", 0, 77, 0, 0, 0, 14, 13, 104
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTaskSynchronizationContext.cs", "C#", 0, 133, 0, 0, 0, 3, 22, 158
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UniTaskVoid.cs", "C#", 0, 16, 0, 0, 0, 0, 4, 20
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UnityAsyncExtensions.AssetBundleRequestAllAssets.cs", "C#", 0, 212, 0, 0, 0, 1, 41, 254
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UnityAsyncExtensions.AsyncGPUReadback.cs", "C#", 0, 136, 0, 0, 0, 0, 28, 164
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UnityAsyncExtensions.AsyncInstantiate.cs", "C#", 0, 319, 0, 0, 0, 5, 62, 386
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UnityAsyncExtensions.Jobs.cs", "C#", 0, 79, 0, 0, 0, 3, 20, 102
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UnityAsyncExtensions.MonoBehaviour.cs", "C#", 0, 13, 0, 0, 0, 0, 1, 14
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UnityAsyncExtensions.cs", "C#", 0, 1018, 0, 0, 0, 6, 192, 1216
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UnityAsyncExtensions.uGUI.cs", "C#", 0, 705, 0, 0, 0, 2, 152, 859
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UnityAwaitableExtensions.cs", "C#", 0, 16, 0, 0, 0, 0, 2, 18
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UnityBindingExtensions.cs", "C#", 0, 211, 0, 0, 0, 4, 31, 246
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\UnityWebRequestException.cs", "C#", 0, 61, 0, 0, 0, 0, 6, 67
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\Runtime\_InternalVisibleTo.cs", "C#", 0, 5, 0, 0, 0, 0, 1, 6
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\UniTask\package.json", "JSON", 0, 0, 12, 0, 0, 0, 1, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestDiContainerMethods\Foo.cs", "C#", 0, 20, 0, 0, 0, 0, 4, 24
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestDiContainerMethods\Foo2.cs", "C#", 0, 17, 0, 0, 0, 1, 3, 21
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestDiContainerMethods\Gorp.cs", "C#", 0, 20, 0, 0, 0, 0, 5, 25
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestDiContainerMethods\Gorp2.cs", "C#", 0, 20, 0, 0, 0, 1, 5, 26
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromComponentInHierarchyGameObjectContext\Foo.cs", "C#", 0, 11, 0, 0, 0, 0, 2, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromComponentInHierarchyGameObjectContext\FooInstaller.cs", "C#", 0, 15, 0, 0, 0, 0, 4, 19
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromComponentInHierarchyGameObjectContext\Gorp.cs", "C#", 0, 7, 0, 0, 0, 0, 3, 10
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromGameObjectInstaller\Bar.cs", "C#", 0, 7, 0, 0, 0, 0, 2, 9
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromGameObjectInstaller\Foo.cs", "C#", 0, 10, 0, 0, 0, 0, 3, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromNewScriptableObjectResource\Bob.cs", "C#", 0, 17, 0, 0, 0, 1, 4, 22
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromNewScriptableObjectResource\Foo.cs", "C#", 0, 26, 0, 0, 0, 1, 5, 32
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromPrefabInstaller\Bar.cs", "C#", 0, 7, 0, 0, 0, 0, 2, 9
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromPrefabInstaller\Foo.cs", "C#", 0, 10, 0, 0, 0, 0, 3, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromPrefabResource\Bar.cs", "C#", 0, 7, 0, 0, 0, 0, 2, 9
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromPrefabResource\Bob.cs", "C#", 0, 11, 0, 0, 0, 0, 2, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromPrefabResource\Foo.cs", "C#", 0, 10, 0, 0, 0, 0, 3, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromPrefabResource\Gorp.cs", "C#", 0, 16, 0, 0, 0, 0, 4, 20
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromPrefabResource\Jim.cs", "C#", 0, 11, 0, 0, 0, 0, 2, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromPrefabResource\Norf.cs", "C#", 0, 10, 0, 0, 0, 0, 3, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromPrefabResource\Norf2.cs", "C#", 0, 7, 0, 0, 0, 0, 3, 10
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromPrefabResource\Qux.cs", "C#", 0, 16, 0, 0, 0, 0, 4, 20
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromPrefab\Bar.cs", "C#", 0, 7, 0, 0, 0, 0, 2, 9
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromPrefab\Bob.cs", "C#", 0, 11, 0, 0, 0, 0, 2, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromPrefab\Foo.cs", "C#", 0, 10, 0, 0, 0, 0, 3, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromPrefab\Gorp.cs", "C#", 0, 20, 0, 0, 0, 0, 5, 25
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromPrefab\Jim.cs", "C#", 0, 11, 0, 0, 0, 0, 2, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromPrefab\Norf.cs", "C#", 0, 10, 0, 0, 0, 0, 3, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromPrefab\Norf2.cs", "C#", 0, 7, 0, 0, 0, 0, 3, 10
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromPrefab\Qux.cs", "C#", 0, 16, 0, 0, 0, 0, 4, 20
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromSubContainerPrefabResource\Bar.cs", "C#", 0, 7, 0, 0, 0, 0, 3, 10
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromSubContainerPrefabResource\Foo.cs", "C#", 0, 10, 0, 0, 0, 0, 3, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromSubContainerPrefabResource\FooInstaller.cs", "C#", 0, 15, 0, 0, 0, 0, 4, 19
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromSubContainerPrefabResource\Gorp.cs", "C#", 0, 6, 0, 0, 0, 0, 2, 8
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromSubContainerPrefab\Bar.cs", "C#", 0, 7, 0, 0, 0, 0, 3, 10
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromSubContainerPrefab\CircBar.cs", "C#", 0, 9, 0, 0, 0, 0, 2, 11
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromSubContainerPrefab\CircFoo.cs", "C#", 0, 9, 0, 0, 0, 0, 2, 11
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromSubContainerPrefab\Foo.cs", "C#", 0, 10, 0, 0, 0, 0, 3, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromSubContainerPrefab\FooInstaller.cs", "C#", 0, 15, 0, 0, 0, 0, 4, 19
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestFromSubContainerPrefab\Gorp.cs", "C#", 0, 6, 0, 0, 0, 0, 2, 8
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Bindings\TestInstantiateCallback\Foo.cs", "C#", 0, 21, 0, 0, 0, 0, 4, 25
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Factories\PrefabFactory\Foo.cs", "C#", 0, 19, 0, 0, 0, 0, 5, 24
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Factories\PrefabFactory\Foo2.cs", "C#", 0, 18, 0, 0, 0, 0, 5, 23
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Factories\TestBindFactoryFive\Foo.cs", "C#", 0, 30, 0, 0, 0, 0, 6, 36
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Factories\TestBindFactoryFive\FooInstaller.cs", "C#", 0, 29, 0, 0, 0, 0, 4, 33
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Factories\TestBindFactoryOne\Bar.cs", "C#", 0, 20, 0, 0, 0, 1, 5, 26
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Factories\TestBindFactoryOne\Foo.cs", "C#", 0, 30, 0, 0, 0, 0, 6, 36
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Factories\TestBindFactoryOne\FooInstaller.cs", "C#", 0, 17, 0, 0, 0, 0, 3, 20
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Factories\TestBindFactory\Bar.cs", "C#", 0, 10, 0, 0, 0, 1, 3, 14
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Factories\TestBindFactory\Foo.cs", "C#", 0, 16, 0, 0, 0, 0, 4, 20
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Installers\TestInstallers\BarInstaller.cs", "C#", 0, 16, 0, 0, 0, 0, 3, 19
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Installers\TestInstallers\FooInstaller.cs", "C#", 0, 13, 0, 0, 0, 0, 2, 15
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Installers\TestInstallers\QuxInstaller.cs", "C#", 0, 16, 0, 0, 0, 0, 3, 19
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Installers\TestMonoInstallers\BarInstaller.cs", "C#", 0, 16, 0, 0, 0, 0, 3, 19
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Installers\TestMonoInstallers\FooInstaller.cs", "C#", 0, 13, 0, 0, 0, 0, 2, 15
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Installers\TestMonoInstallers\QuxInstaller.cs", "C#", 0, 16, 0, 0, 0, 0, 3, 19
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Installers\TestScriptableObjectInstallers\BarInstaller.cs", "C#", 0, 16, 0, 0, 0, 1, 3, 20
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Installers\TestScriptableObjectInstallers\FooInstaller.cs", "C#", 0, 13, 0, 0, 0, 1, 2, 16
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Installers\TestScriptableObjectInstallers\QuxInstaller.cs", "C#", 0, 16, 0, 0, 0, 1, 3, 20
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Misc\TestAnimationStateBehaviourInject\StateBehaviour1.cs", "C#", 0, 12, 0, 0, 0, 0, 3, 15
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Misc\TestZenAutoInjecter\Bar.cs", "C#", 0, 20, 0, 0, 0, 0, 5, 25
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Misc\TestZenAutoInjecter\Gorp.cs", "C#", 0, 9, 0, 0, 0, 0, 3, 12
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Misc\TestZenAutoInjecter\Qux.cs", "C#", 0, 9, 0, 0, 0, 0, 3, 12
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\SceneContractTests\AutoLoader\Scene1Installer.cs", "C#", 0, 10, 0, 0, 0, 0, 1, 11
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\SceneContractTests\AutoLoader\Scene2Installer.cs", "C#", 0, 10, 0, 0, 0, 0, 1, 11
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\SceneContractTests\AutoLoader\Scene3Installer.cs", "C#", 0, 27, 0, 0, 0, 0, 5, 32
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\SceneContractTests\Decorators\Scene1Installer.cs", "C#", 0, 10, 0, 0, 0, 0, 1, 11
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\SceneContractTests\Decorators\Scene2Installer.cs", "C#", 0, 21, 0, 0, 0, 0, 4, 25
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\SceneTests\TestDestructionOrder\FooDisposable1.cs", "C#", 0, 12, 0, 0, 0, 0, 2, 14
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\SceneTests\TestDestructionOrder\FooDisposable2.cs", "C#", 0, 12, 0, 0, 0, 0, 2, 14
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\SceneTests\TestDestructionOrder\FooDisposable3.cs", "C#", 0, 12, 0, 0, 0, 0, 2, 14
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\SceneTests\TestDestructionOrder\FooMonoBehaviourUnderSceneContext1.cs", "C#", 0, 11, 0, 0, 0, 0, 2, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\SceneTests\TestDestructionOrder\FooMonoBehaviourUnderSceneContext2.cs", "C#", 0, 11, 0, 0, 0, 0, 2, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\SceneTests\TestDestructionOrder\FooMonoBehaviourUnderSceneContext3.cs", "C#", 0, 11, 0, 0, 0, 0, 2, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\SceneTests\TestDestructionOrder\ProjectInstaller.cs", "C#", 0, 10, 0, 0, 0, 0, 1, 11
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\SceneTests\TestDestructionOrder\Scene1Installer.cs", "C#", 0, 12, 0, 0, 0, 0, 3, 15
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\SceneTests\TestDestructionOrder\Scene2Installer.cs", "C#", 0, 23, 0, 0, 0, 0, 3, 26
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\SceneTests\TestSceneContextEvents\SceneContextEventsTester.cs", "C#", 0, 47, 0, 0, 0, 0, 10, 57
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestDiContainerMethods\TestDiContainerMethods.cs", "C#", 0, 236, 0, 0, 0, 0, 79, 315
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestFromComponentInChildren\TestFromComponentInChildren.cs", "C#", 0, 170, 0, 0, 0, 2, 58, 230
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestFromComponentInHierarchyGameObjectContext\TestFromComponentInHierarchyGameObjectContext.cs", "C#", 0, 37, 0, 0, 0, 0, 10, 47
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestFromComponentInHierarchy\TestFromComponentInHierarchy.cs", "C#", 0, 167, 0, 0, 0, 0, 47, 214
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestFromComponentInParents\TestFromComponentInParents.cs", "C#", 0, 184, 0, 0, 0, 0, 54, 238
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestFromComponentInSiblings\TestFromComponentInSiblings.cs", "C#", 0, 179, 0, 0, 0, 2, 64, 245
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestFromComponent\TestFromComponentOn.cs", "C#", 0, 107, 0, 0, 0, 0, 32, 139
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestFromComponent\TestFromNewComponentOn.cs", "C#", 0, 109, 0, 0, 0, 0, 44, 153
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestFromGameObjectInstaller\TestFromGameObjectInstaller.cs", "C#", 0, 46, 0, 0, 0, 0, 14, 60
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestFromGameObject\TestFromGameObject.cs", "C#", 0, 160, 0, 0, 0, 0, 48, 208
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestFromNewScriptableObjectResource\TestFromNewScriptableObjectResource.cs", "C#", 0, 77, 0, 0, 0, 1, 24, 102
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestFromPrefabInstaller\TestFromPrefabInstaller.cs", "C#", 0, 96, 0, 0, 0, 0, 33, 129
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestFromPrefabResource\TestFromPrefabResource.cs", "C#", 0, 137, 0, 0, 0, 6, 37, 180
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestFromPrefab\TestFromPrefab.cs", "C#", 0, 176, 0, 0, 0, 5, 42, 223
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestFromResource\TestFromResource.cs", "C#", 0, 81, 0, 0, 0, 0, 26, 107
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestFromSiblingComponent\TestFromSiblingComponent.cs", "C#", 0, 80, 0, 0, 0, 0, 24, 104
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestFromSubContainerPrefabResource\TestFromSubContainerPrefabResource.cs", "C#", 0, 171, 0, 0, 0, 1, 59, 231
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestFromSubContainerPrefab\TestFromSubContainerPrefab.cs", "C#", 0, 212, 0, 0, 0, 0, 70, 282
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestInstantiateCallback\TestInstantiateCallback.cs", "C#", 0, 169, 0, 0, 0, 0, 56, 225
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Bindings\TestLazy\TestLazy.cs", "C#", 0, 115, 0, 0, 0, 0, 31, 146
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Factories\PrefabFactory\TestPrefabFactory.cs", "C#", 0, 131, 0, 0, 0, 0, 32, 163
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Factories\TestBindFactoryFive\TestBindFactoryFive.cs", "C#", 0, 190, 0, 0, 0, 0, 61, 251
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Factories\TestBindFactoryOne\TestBindFactoryOne.cs", "C#", 0, 227, 0, 0, 0, 0, 72, 299
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Factories\TestBindFactory\TestBindFactory.cs", "C#", 0, 375, 0, 0, 0, 3, 121, 499
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Factories\TestMemoryPools\TestMemoryPool1.cs", "C#", 0, 111, 0, 0, 0, 0, 35, 146
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Installers\TestInstallers\TestInstallers.cs", "C#", 0, 37, 0, 0, 0, 0, 12, 49
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Installers\TestMonoInstallers\TestMonoInstallers.cs", "C#", 0, 45, 0, 0, 0, 0, 13, 58
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Installers\TestScriptableObjectInstallers\TestScriptableObjectInstallers.cs", "C#", 0, 45, 0, 0, 0, 0, 13, 58
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\IntegrationTestTester\TestIntegrationTest.cs", "C#", 0, 59, 0, 0, 0, 0, 16, 75
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Misc\TestAnimationStateBehaviourInject\TestAnimationStateBehaviourInject.cs", "C#", 0, 33, 0, 0, 0, 0, 11, 44
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Misc\TestMonoKernelDecoration\DelayedInitializeKernel.cs", "C#", 0, 13, 0, 0, 0, 0, 1, 14
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Misc\TestMonoKernelDecoration\KernelDecoratorInstaller.cs", "C#", 0, 13, 0, 0, 0, 0, 1, 14
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Misc\TestMonoKernelDecoration\TestMonoKernelDecoration.cs", "C#", 0, 35, 0, 0, 0, 0, 12, 47
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Misc\TestZenAutoInjecter\TestZenAutoInjecter.cs", "C#", 0, 100, 0, 0, 0, 0, 34, 134
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\SceneTests\TestSceneContextEvents.cs", "C#", 0, 15, 0, 0, 0, 0, 2, 17
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Util\FixtureUtil.cs", "C#", 0, 57, 0, 0, 0, 1, 13, 71
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Tests\Zenject-IntegrationTests-Editor.asmdef", "JSON", 0, 0, 24, 0, 0, 0, 0, 24
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\IntegrationTests\Zenject-IntegrationTests.asmdef", "JSON", 0, 0, 23, 0, 0, 0, 0, 23
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\MemoryPoolMonitor\Editor\DebugWindow\InPlaceStableSort.cs", "C#", 0, 168, 0, 0, 0, 8, 17, 193
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\MemoryPoolMonitor\Editor\DebugWindow\MpmView.cs", "C#", 0, 460, 0, 0, 0, 5, 92, 557
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\MemoryPoolMonitor\Editor\DebugWindow\MpmWindow.cs", "C#", 0, 24, 0, 0, 0, 0, 4, 28
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\MemoryPoolMonitor\Editor\MpmSettingsInstaller.cs", "C#", 0, 16, 0, 0, 0, 0, 3, 19
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\MemoryPoolMonitor\Editor\Zenject-PoolMonitor-Editor.asmdef", "JSON", 0, 0, 11, 0, 0, 0, 0, 11
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\ReflectionBaking\Common\CecilExtensions.cs", "C#", 0, 317, 0, 0, 0, 1, 65, 383
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\ReflectionBaking\Common\ReflectionBakingModuleEditor.cs", "C#", 0, 582, 0, 0, 0, 4, 167, 753
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\ReflectionBaking\Unity\AssemblyPathRegistry.cs", "C#", 0, 53, 0, 0, 0, 2, 14, 69
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\ReflectionBaking\Unity\ReflectionBakingBuildObserver.cs", "C#", 0, 82, 0, 0, 0, 6, 20, 108
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\ReflectionBaking\Unity\ReflectionBakingInternalUtil.cs", "C#", 0, 61, 0, 0, 0, 1, 17, 79
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\ReflectionBaking\Unity\ReflectionBakingMenuItems.cs", "C#", 0, 20, 0, 0, 0, 0, 5, 25
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\ReflectionBaking\Unity\UnityAssemblyResolver.cs", "C#", 0, 78, 0, 0, 0, 4, 23, 105
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\ReflectionBaking\Unity\ZenjectReflectionBakingSettings.cs", "C#", 0, 44, 0, 0, 0, 0, 13, 57
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\ReflectionBaking\Unity\ZenjectReflectionBakingSettingsEditor.cs", "C#", 0, 191, 0, 0, 0, 2, 44, 237
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\ReflectionBaking\Zenject-ReflectionBaking-Editor.asmdef", "JSON", 0, 0, 11, 0, 0, 0, 0, 11
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\Signals\Internal\Binders\BindSignal\BindSignalFromBinder.cs", "C#", 0, 51, 0, 0, 0, 4, 13, 68
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\Signals\Internal\Binders\BindSignal\BindSignalIdToBinder.cs", "C#", 0, 17, 0, 0, 0, 0, 4, 21
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\Signals\Internal\Binders\BindSignal\BindSignalToBinder.cs", "C#", 0, 49, 0, 0, 0, 4, 12, 65
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\Signals\Internal\Binders\BindSignal\SignalCallbackWithLookupWrapper.cs", "C#", 0, 43, 0, 0, 0, 3, 8, 54
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\Signals\Internal\Binders\BindSignal\SignalCallbackWrapper.cs", "C#", 0, 30, 0, 0, 0, 3, 6, 39
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\Signals\Internal\Binders\DeclareSignal\DeclareSignalAsyncTickPriorityCopyBinder.cs", "C#", 0, 21, 0, 0, 0, 0, 4, 25
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\Signals\Internal\Binders\DeclareSignal\DeclareSignalIdRequireHandlerAsyncTickPriorityCopyBinder.cs", "C#", 0, 17, 0, 0, 0, 0, 4, 21
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\Signals\Internal\Binders\DeclareSignal\DeclareSignalRequireHandlerAsyncTickPriorityCopyBinder.cs", "C#", 0, 27, 0, 0, 0, 0, 5, 32
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\Signals\Internal\Binders\DeclareSignal\SignalBindingBindInfo.cs", "C#", 0, 20, 0, 0, 0, 0, 5, 25
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\Signals\Internal\Binders\DeclareSignal\SignalDeclarationBindInfo.cs", "C#", 0, 32, 0, 0, 0, 0, 7, 39
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\Signals\Internal\Binders\SignalCopyBinder.cs", "C#", 0, 47, 0, 0, 0, 5, 10, 62
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\Signals\Internal\Binders\SignalExtensions.cs", "C#", 0, 46, 0, 0, 0, 0, 12, 58
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\Signals\Internal\Binders\SignalTickPriorityCopyBinder.cs", "C#", 0, 22, 0, 0, 0, 0, 4, 26
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\Signals\Internal\SignalDeclaration.cs", "C#", 0, 145, 0, 0, 0, 13, 25, 183
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\Signals\Internal\SignalSubscription.cs", "C#", 0, 63, 0, 0, 0, 5, 15, 83
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\Signals\Internal\SignalSubscriptionId.cs", "C#", 0, 55, 0, 0, 0, 0, 11, 66
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\Signals\Main\SignalBus.cs", "C#", 0, 368, 0, 0, 0, 3, 80, 451
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\Signals\Main\SignalBusInstaller.cs", "C#", 0, 16, 0, 0, 0, 2, 7, 25
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\Signals\Main\SignalDeclarationAsyncInitializer.cs", "C#", 0, 31, 0, 0, 0, 4, 6, 41
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\TestFramework\SceneTestFixture.cs", "C#", 0, 83, 0, 0, 0, 3, 24, 110
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\TestFramework\SceneTestFixtureSceneReference.cs", "C#", 0, 12, 0, 0, 0, 0, 4, 16
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\TestFramework\ValidateOnlyAttribute.cs", "C#", 0, 8, 0, 0, 0, 0, 4, 12
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\TestFramework\Zenject-TestFramework.asmdef", "JSON", 0, 0, 14, 0, 0, 0, 0, 14
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\TestFramework\ZenjectIntegrationTestFixture.cs", "C#", 0, 121, 0, 0, 0, 6, 29, 156
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\TestFramework\ZenjectTestUtil.cs", "C#", 0, 42, 0, 0, 0, 2, 6, 50
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\TestFramework\ZenjectUnitTestFixture.cs", "C#", 0, 22, 0, 0, 0, 5, 5, 32
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\BindFeatures\TestBindingInheritanceMethod.cs", "C#", 0, 71, 0, 0, 0, 0, 22, 93
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\BindFeatures\TestConcreteIdentifier.cs", "C#", 0, 38, 0, 0, 0, 0, 10, 48
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\BindFeatures\TestIfNotBound.cs", "C#", 0, 33, 0, 0, 0, 0, 9, 42
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\BindFeatures\TestMoveIntoAllSubContainers.cs", "C#", 0, 0, 0, 0, 0, 0, 1, 1
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\BindFeatures\TestMoveIntoDirectSubContainers.cs", "C#", 0, 0, 0, 0, 0, 0, 1, 1
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\BindFeatures\TestMultipleContractTypes.cs", "C#", 0, 50, 0, 0, 0, 0, 13, 63
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\BindFeatures\TestMultipleContractTypes2.cs", "C#", 0, 67, 0, 0, 0, 2, 22, 91
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\BindFeatures\TestMultipleContractTypes3.cs", "C#", 0, 43, 0, 0, 0, 1, 12, 56
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\BindFeatures\TestNonLazy.cs", "C#", 0, 37, 0, 0, 0, 0, 9, 46
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\BindFeatures\TestRebind.cs", "C#", 0, 26, 0, 0, 0, 0, 8, 34
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\BindFeatures\TestUnbind.cs", "C#", 0, 44, 0, 0, 0, 2, 17, 63
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\BindFeatures\TestWithArguments.cs", "C#", 0, 47, 0, 0, 0, 0, 11, 58
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Bindings\TestFrom.cs", "C#", 0, 199, 0, 0, 0, 0, 62, 261
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Bindings\TestFromFactory.cs", "C#", 0, 133, 0, 0, 0, 0, 55, 188
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Bindings\TestFromGetter.cs", "C#", 0, 90, 0, 0, 0, 0, 28, 118
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Bindings\TestFromIFactory.cs", "C#", 0, 51, 0, 0, 0, 0, 11, 62
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Bindings\TestFromIFactory2.cs", "C#", 0, 60, 0, 0, 0, 0, 15, 75
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Bindings\TestFromInstance.cs", "C#", 0, 40, 0, 0, 0, 1, 12, 53
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Bindings\TestFromMethod.cs", "C#", 0, 65, 0, 0, 0, 0, 21, 86
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Bindings\TestFromMethodMultiple.cs", "C#", 0, 97, 0, 0, 0, 4, 30, 131
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Bindings\TestFromMethodMultipleUntyped.cs", "C#", 0, 97, 0, 0, 0, 4, 31, 132
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Bindings\TestFromResolve.cs", "C#", 0, 158, 0, 0, 0, 0, 50, 208
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Bindings\TestFromSubContainerInstaller.cs", "C#", 0, 98, 0, 0, 0, 0, 27, 125
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Bindings\TestFromSubContainerInstance.cs", "C#", 0, 99, 0, 0, 0, 0, 30, 129
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Bindings\TestFromSubContainerInstanceGetter.cs", "C#", 0, 99, 0, 0, 0, 0, 31, 130
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Bindings\TestFromSubContainerMethod.cs", "C#", 0, 113, 0, 0, 0, 0, 32, 145
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Bindings\TestNonGeneric.cs", "C#", 0, 46, 0, 0, 0, 1, 11, 58
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Bindings\TestWithKernel.cs", "C#", 0, 117, 0, 0, 0, 0, 34, 151
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Conditions\TestConditionsBasic.cs", "C#", 0, 54, 0, 0, 0, 0, 15, 69
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Conditions\TestConditionsComplex.cs", "C#", 0, 33, 0, 0, 0, 0, 8, 41
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Conditions\TestConditionsFieldName.cs", "C#", 0, 43, 0, 0, 0, 0, 13, 56
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Conditions\TestConditionsIdentifier.cs", "C#", 0, 111, 0, 0, 0, 2, 32, 145
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Conditions\TestConditionsParents.cs", "C#", 0, 103, 0, 0, 0, 1, 28, 132
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Conditions\TestConditionsTarget.cs", "C#", 0, 43, 0, 0, 0, 0, 12, 55
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Conditions\TestConditionsTargetInstance.cs", "C#", 0, 31, 0, 0, 0, 0, 8, 39
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Conditions\TestIdentifierTypes.cs", "C#", 0, 97, 0, 0, 0, 0, 23, 120
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Conditions\TestIdentifiers.cs", "C#", 0, 53, 0, 0, 0, 0, 17, 70
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Conventions\Foo.cs", "C#", 0, 32, 0, 0, 0, 0, 9, 41
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Conventions\FooMore.cs", "C#", 0, 11, 0, 0, 0, 0, 4, 15
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Conventions\TestConvention.cs", "C#", 0, 64, 0, 0, 0, 1, 17, 82
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Conventions\TestConvention2.cs", "C#", 0, 40, 0, 0, 0, 0, 14, 54
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Conventions\TestConventionNames.cs", "C#", 0, 50, 0, 0, 0, 0, 16, 66
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Factories\Bindings\TestFactoryFrom0.cs", "C#", 0, 65, 0, 0, 0, 0, 20, 85
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Factories\Bindings\TestFactoryFrom1.cs", "C#", 0, 44, 0, 0, 0, 0, 12, 56
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Factories\Bindings\TestFactoryFrom5.cs", "C#", 0, 50, 0, 0, 0, 0, 15, 65
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Factories\Bindings\TestFactoryFromFactory0.cs", "C#", 0, 60, 0, 0, 0, 0, 16, 76
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Factories\Bindings\TestFactoryFromFactory1.cs", "C#", 0, 53, 0, 0, 0, 0, 12, 65
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Factories\Bindings\TestFactoryFromGetter0.cs", "C#", 0, 35, 0, 0, 0, 0, 7, 42
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Factories\Bindings\TestFactoryFromInstance0.cs", "C#", 0, 35, 0, 0, 0, 0, 11, 46
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Factories\Bindings\TestFactoryFromMethod0.cs", "C#", 0, 35, 0, 0, 0, 0, 11, 46
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Factories\Bindings\TestFactoryFromMethod1.cs", "C#", 0, 46, 0, 0, 0, 0, 13, 59
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Factories\Bindings\TestFactoryFromResolve0.cs", "C#", 0, 53, 0, 0, 0, 0, 20, 73
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Factories\Bindings\TestFactoryFromSubContainerInstaller0.cs", "C#", 0, 43, 0, 0, 0, 0, 13, 56
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Factories\Bindings\TestFactoryFromSubContainerInstaller1.cs", "C#", 0, 61, 0, 0, 0, 0, 15, 76
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Factories\Bindings\TestFactoryFromSubContainerMethod0.cs", "C#", 0, 39, 0, 0, 0, 0, 12, 51
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Factories\Bindings\TestFactoryFromSubContainerMethod1.cs", "C#", 0, 52, 0, 0, 0, 0, 15, 67
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Factories\Bindings\TestFactoryWithArguments.cs", "C#", 0, 56, 0, 0, 0, 0, 13, 69
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Factories\IFactory\TestIFactory.cs", "C#", 0, 74, 0, 0, 0, 0, 20, 94
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Factories\TestFactory.cs", "C#", 0, 24, 0, 0, 0, 0, 7, 31
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Injection\TestAllInjectionTypes.cs", "C#", 0, 254, 0, 0, 0, 3, 65, 322
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Injection\TestBaseClassPropertyInjection.cs", "C#", 0, 34, 0, 0, 0, 0, 11, 45
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Injection\TestCircularDependencies.cs", "C#", 0, 125, 0, 0, 0, 0, 31, 156
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Injection\TestConstructorInjection.cs", "C#", 0, 80, 0, 0, 0, 0, 20, 100
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Injection\TestConstructorInjectionOptional.cs", "C#", 0, 48, 0, 0, 0, 0, 16, 64
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Injection\TestDuplicateInjection.cs", "C#", 0, 27, 0, 0, 0, 0, 8, 35
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Injection\TestInjectSources.cs", "C#", 0, 116, 0, 0, 0, 0, 34, 150
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Injection\TestListInjection.cs", "C#", 0, 105, 0, 0, 0, 0, 17, 122
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Injection\TestNullableValues.cs", "C#", 0, 40, 0, 0, 0, 0, 9, 49
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Injection\TestParameters.cs", "C#", 0, 36, 0, 0, 0, 0, 11, 47
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Injection\TestPostInjectCall.cs", "C#", 0, 153, 0, 0, 0, 3, 38, 194
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Injection\TestPostInjectParameters.cs", "C#", 0, 48, 0, 0, 0, 0, 12, 60
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Injection\TestPropertyInjection.cs", "C#", 0, 37, 0, 0, 0, 0, 12, 49
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Injection\TestStructInjection.cs", "C#", 0, 72, 0, 0, 0, 0, 18, 90
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Injection\TestTestOptional.cs", "C#", 0, 170, 0, 0, 0, 1, 47, 218
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\MemoryPool\TestArrayPool.cs", "C#", 0, 50, 0, 0, 0, 0, 21, 71
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\MemoryPool\TestDisposeBlock.cs", "C#", 0, 115, 0, 0, 0, 0, 27, 142
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\MemoryPool\TestFromPoolableMemoryPoolOne.cs", "C#", 0, 74, 0, 0, 0, 0, 20, 94
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\MemoryPool\TestFromPoolableMemoryPoolSix.cs", "C#", 0, 67, 0, 0, 0, 0, 18, 85
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\MemoryPool\TestFromPoolableMemoryPoolValidation.cs", "C#", 0, 63, 0, 0, 0, 0, 19, 82
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\MemoryPool\TestFromPoolableMemoryPoolZero.cs", "C#", 0, 53, 0, 0, 0, 0, 15, 68
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\MemoryPool\TestMemoryPool0.cs", "C#", 0, 279, 0, 0, 0, 0, 106, 385
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\MemoryPool\TestMemoryPoolCustomFactory.cs", "C#", 0, 39, 0, 0, 0, 0, 14, 53
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\MemoryPool\TestPoolableStaticMemoryPool.cs", "C#", 0, 50, 0, 0, 0, 0, 14, 64
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\MemoryPool\TestStaticMemoryPool.cs", "C#", 0, 189, 0, 0, 0, 0, 66, 255
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestAllocs.cs", "C#", 0, 47, 0, 0, 0, 1, 15, 63
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestAsSingle.cs", "C#", 0, 130, 0, 0, 0, 0, 29, 159
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestBindCallbacks.cs", "C#", 0, 63, 0, 0, 0, 0, 17, 80
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestCircularDependencies.cs", "C#", 0, 69, 0, 0, 0, 0, 14, 83
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestClearCacheProvider.cs", "C#", 0, 33, 0, 0, 0, 1, 14, 48
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestCustomInjectAttribute.cs", "C#", 0, 52, 0, 0, 0, 0, 13, 65
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestDecoratorValidation.cs", "C#", 0, 72, 0, 0, 0, 0, 16, 88
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestDecorators.cs", "C#", 0, 165, 0, 0, 0, 17, 55, 237
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestFacadeSubContainer.cs", "C#", 0, 71, 0, 0, 0, 1, 22, 94
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestFactoryMemoryPoolCustomInterface.cs", "C#", 0, 38, 0, 0, 0, 0, 11, 49
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestGenericContract.cs", "C#", 0, 80, 0, 0, 0, 0, 26, 106
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestKeyedFactoryExample.cs", "C#", 0, 69, 0, 0, 0, 0, 18, 87
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestLazy.cs", "C#", 0, 73, 0, 0, 0, 0, 22, 95
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestNestedContainer.cs", "C#", 0, 43, 0, 0, 0, 0, 12, 55
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestPoolableManager.cs", "C#", 0, 84, 0, 0, 0, 0, 23, 107
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestResolve.cs", "C#", 0, 49, 0, 0, 0, 3, 20, 72
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestResolveMany.cs", "C#", 0, 33, 0, 0, 0, 0, 10, 43
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestSubContainers.cs", "C#", 0, 69, 0, 0, 0, 0, 25, 94
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestSubContainers4.cs", "C#", 0, 62, 0, 0, 0, 0, 21, 83
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestTaskUpdater.cs", "C#", 0, 80, 0, 0, 0, 1, 20, 101
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestTestUtil.cs", "C#", 0, 36, 0, 0, 0, 0, 10, 46
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestTransientMockProvider.cs", "C#", 0, 16, 0, 0, 0, 4, 6, 26
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestValidation.cs", "C#", 0, 180, 0, 0, 0, 0, 47, 227
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\TestValidationSettings.cs", "C#", 0, 49, 0, 0, 0, 8, 18, 75
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Other\ZenjectProfileTest.cs", "C#", 0, 55, 0, 0, 0, 16, 20, 91
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Profiling\TestInstantiateApproaches.cs", "C#", 0, 282, 0, 0, 0, 10, 61, 353
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Signals\TestAsyncSignals.cs", "C#", 0, 115, 0, 0, 0, 0, 39, 154
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Signals\TestBindSignal.cs", "C#", 0, 125, 0, 0, 0, 0, 39, 164
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Signals\TestSignalIdentifiers.cs", "C#", 0, 112, 0, 0, 0, 0, 38, 150
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Signals\TestSignalRuntimeDeclaration.cs", "C#", 0, 44, 0, 0, 0, 0, 8, 52
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Signals\TestSignals1.cs", "C#", 0, 86, 0, 0, 0, 0, 39, 125
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Signals\TestSignalsAdvanced.cs", "C#", 0, 177, 0, 0, 0, 4, 62, 243
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Util\TestListComparer.cs", "C#", 0, 28, 0, 0, 0, 1, 6, 35
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\OptionalExtras\UnitTests\Editor\Zenject-UnitTests-Editor.asmdef", "JSON", 0, 0, 25, 0, 0, 0, 0, 25
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\BindInfo\BindInfo.cs", "C#", 0, 90, 0, 0, 0, 0, 11, 101
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\BindInfo\BindStatement.cs", "C#", 0, 70, 0, 0, 0, 0, 14, 84
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\BindInfo\FactoryBindInfo.cs", "C#", 0, 27, 0, 0, 0, 0, 5, 32
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\BindInfo\GameObjectCreationParameters.cs", "C#", 0, 78, 0, 0, 0, 0, 16, 94
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\BindInfo\MemoryPoolBindInfo.cs", "C#", 0, 30, 0, 0, 0, 0, 6, 36
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\ArgConditionCopyNonLazyBinder.cs", "C#", 0, 90, 0, 0, 0, 3, 14, 107
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\ConcreteBinders\ConcreteBinderGeneric.cs", "C#", 0, 63, 0, 0, 0, 2, 14, 79
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\ConcreteBinders\ConcreteBinderNonGeneric.cs", "C#", 0, 63, 0, 0, 0, 4, 15, 82
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\ConcreteBinders\ConcreteIdBinderGeneric.cs", "C#", 0, 18, 0, 0, 0, 0, 3, 21
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\ConcreteBinders\ConcreteIdBinderNonGeneric.cs", "C#", 0, 18, 0, 0, 0, 0, 3, 21
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\ConcreteIdArgConditionCopyNonLazyBinder.cs", "C#", 0, 16, 0, 0, 0, 0, 2, 18
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\ConditionCopyNonLazyBinder.cs", "C#", 0, 35, 0, 0, 0, 0, 7, 42
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Conventions\ConventionAssemblySelectionBinder.cs", "C#", 0, 57, 0, 0, 0, 2, 14, 73
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Conventions\ConventionBindInfo.cs", "C#", 0, 61, 0, 0, 0, 3, 14, 78
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Conventions\ConventionFilterTypesBinder.cs", "C#", 0, 115, 0, 0, 0, 0, 25, 140
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Conventions\ConventionSelectTypesBinder.cs", "C#", 0, 42, 0, 0, 0, 1, 10, 53
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\CopyNonLazyBinder.cs", "C#", 0, 52, 0, 0, 0, 5, 10, 67
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\DefaultParentScopeConcreteIdArgConditionCopyNonLazyBinder.cs", "C#", 0, 22, 0, 0, 0, 0, 3, 25
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryArgumentsToChoiceBinder\FactoryArgumentsToChoiceBinder0.cs", "C#", 0, 58, 0, 0, 0, 3, 11, 72
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryArgumentsToChoiceBinder\FactoryArgumentsToChoiceBinder1.cs", "C#", 0, 58, 0, 0, 0, 3, 11, 72
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryArgumentsToChoiceBinder\FactoryArgumentsToChoiceBinder10.cs", "C#", 0, 58, 0, 0, 0, 3, 11, 72
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryArgumentsToChoiceBinder\FactoryArgumentsToChoiceBinder2.cs", "C#", 0, 58, 0, 0, 0, 3, 11, 72
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryArgumentsToChoiceBinder\FactoryArgumentsToChoiceBinder3.cs", "C#", 0, 58, 0, 0, 0, 3, 11, 72
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryArgumentsToChoiceBinder\FactoryArgumentsToChoiceBinder4.cs", "C#", 0, 58, 0, 0, 0, 3, 11, 72
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryArgumentsToChoiceBinder\FactoryArgumentsToChoiceBinder5.cs", "C#", 0, 58, 0, 0, 0, 3, 11, 72
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryArgumentsToChoiceBinder\FactoryArgumentsToChoiceBinder6.cs", "C#", 0, 58, 0, 0, 0, 3, 11, 72
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinderBase.cs", "C#", 0, 229, 0, 0, 0, 7, 62, 298
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinder\FactoryFromBinder0.cs", "C#", 0, 134, 0, 0, 0, 19, 30, 183
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinder\FactoryFromBinder1.cs", "C#", 0, 101, 0, 0, 0, 19, 21, 141
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinder\FactoryFromBinder10.cs", "C#", 0, 50, 0, 0, 0, 1, 12, 63
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinder\FactoryFromBinder2.cs", "C#", 0, 102, 0, 0, 0, 19, 21, 142
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinder\FactoryFromBinder3.cs", "C#", 0, 102, 0, 0, 0, 19, 21, 142
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinder\FactoryFromBinder4.cs", "C#", 0, 106, 0, 0, 0, 19, 21, 146
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinder\FactoryFromBinder5.cs", "C#", 0, 107, 0, 0, 0, 19, 21, 147
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinder\FactoryFromBinder6.cs", "C#", 0, 108, 0, 0, 0, 19, 22, 149
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinder\SubContainerBinder\FactorySubContainerBinder0.cs", "C#", 0, 114, 0, 0, 0, 0, 30, 144
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinder\SubContainerBinder\FactorySubContainerBinder1.cs", "C#", 0, 78, 0, 0, 0, 0, 20, 98
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinder\SubContainerBinder\FactorySubContainerBinder10.cs", "C#", 0, 94, 0, 0, 0, 0, 20, 114
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinder\SubContainerBinder\FactorySubContainerBinder2.cs", "C#", 0, 78, 0, 0, 0, 0, 20, 98
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinder\SubContainerBinder\FactorySubContainerBinder3.cs", "C#", 0, 78, 0, 0, 0, 0, 21, 99
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinder\SubContainerBinder\FactorySubContainerBinder4.cs", "C#", 0, 97, 0, 0, 0, 0, 20, 117
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinder\SubContainerBinder\FactorySubContainerBinder5.cs", "C#", 0, 97, 0, 0, 0, 0, 19, 116
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinder\SubContainerBinder\FactorySubContainerBinder6.cs", "C#", 0, 97, 0, 0, 0, 0, 19, 116
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinder\SubContainerBinder\FactorySubContainerBinderBase.cs", "C#", 0, 145, 0, 0, 0, 1, 34, 180
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinder\SubContainerBinder\FactorySubContainerBinderWithParams.cs", "C#", 0, 79, 0, 0, 0, 0, 18, 97
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryFromBinder\Untyped\FactoryFromBinderUntyped.cs", "C#", 0, 13, 0, 0, 0, 1, 3, 17
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryToChoiceBinder\DecoratorToChoiceFromBinder.cs", "C#", 0, 26, 0, 0, 0, 0, 4, 30
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryToChoiceBinder\FactoryToChoiceBinder0.cs", "C#", 0, 35, 0, 0, 0, 1, 7, 43
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryToChoiceBinder\FactoryToChoiceBinder1.cs", "C#", 0, 26, 0, 0, 0, 1, 5, 32
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryToChoiceBinder\FactoryToChoiceBinder10.cs", "C#", 0, 27, 0, 0, 0, 1, 5, 33
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryToChoiceBinder\FactoryToChoiceBinder2.cs", "C#", 0, 26, 0, 0, 0, 1, 6, 33
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryToChoiceBinder\FactoryToChoiceBinder3.cs", "C#", 0, 26, 0, 0, 0, 1, 7, 34
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryToChoiceBinder\FactoryToChoiceBinder4.cs", "C#", 0, 26, 0, 0, 0, 1, 5, 32
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryToChoiceBinder\FactoryToChoiceBinder5.cs", "C#", 0, 27, 0, 0, 0, 1, 5, 33
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryToChoiceBinder\FactoryToChoiceBinder6.cs", "C#", 0, 27, 0, 0, 0, 1, 5, 33
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryToChoiceIdBinder\FactoryToChoiceIdBinder0.cs", "C#", 0, 17, 0, 0, 0, 0, 4, 21
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryToChoiceIdBinder\FactoryToChoiceIdBinder1.cs", "C#", 0, 17, 0, 0, 0, 0, 2, 19
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryToChoiceIdBinder\FactoryToChoiceIdBinder10.cs", "C#", 0, 18, 0, 0, 0, 0, 2, 20
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryToChoiceIdBinder\FactoryToChoiceIdBinder2.cs", "C#", 0, 17, 0, 0, 0, 0, 3, 20
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryToChoiceIdBinder\FactoryToChoiceIdBinder3.cs", "C#", 0, 17, 0, 0, 0, 0, 4, 21
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryToChoiceIdBinder\FactoryToChoiceIdBinder4.cs", "C#", 0, 17, 0, 0, 0, 0, 2, 19
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryToChoiceIdBinder\FactoryToChoiceIdBinder5.cs", "C#", 0, 18, 0, 0, 0, 0, 2, 20
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\FactoryToChoiceIdBinder\FactoryToChoiceIdBinder6.cs", "C#", 0, 18, 0, 0, 0, 0, 2, 20
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\PlaceholderFactoryBindingFinalizer.cs", "C#", 0, 40, 0, 0, 0, 2, 9, 51
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\Pooling\MemoryPoolBindingFinalizer.cs", "C#", 0, 43, 0, 0, 0, 2, 11, 56
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\Pooling\MemoryPoolExpandBinder.cs", "C#", 0, 28, 0, 0, 0, 0, 6, 34
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\Factory\Pooling\MemoryPoolInitialSizeBinder.cs", "C#", 0, 52, 0, 0, 0, 0, 8, 60
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\FromBinders\FromBinder.cs", "C#", 0, 660, 0, 0, 0, 28, 193, 881
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\FromBinders\FromBinderGeneric.cs", "C#", 0, 109, 0, 0, 0, 1, 23, 133
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\FromBinders\FromBinderNonGeneric.cs", "C#", 0, 82, 0, 0, 0, 1, 18, 101
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\GameObject\NameTransformScopeConcreteIdArgConditionCopyNonLazyBinder.cs", "C#", 0, 20, 0, 0, 0, 0, 4, 24
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\GameObject\TransformScopeConcreteIdArgConditionCopyNonLazyBinder.cs", "C#", 0, 38, 0, 0, 0, 0, 8, 46
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\IdBinder.cs", "C#", 0, 16, 0, 0, 0, 0, 5, 21
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\IdScopeConcreteIdArgConditionCopyNonLazyBinder.cs", "C#", 0, 16, 0, 0, 0, 0, 2, 18
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\IfNotBoundBinder.cs", "C#", 0, 20, 0, 0, 0, 1, 4, 25
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\InstantiateCallbackConditionCopyNonLazyBinder.cs", "C#", 0, 30, 0, 0, 0, 2, 6, 38
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\NonLazyBinder.cs", "C#", 0, 21, 0, 0, 0, 0, 3, 24
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\ScopeConcreteIdArgConditionCopyNonLazyBinder.cs", "C#", 0, 27, 0, 0, 0, 1, 4, 32
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\SubContainerBinder.cs", "C#", 0, 253, 0, 0, 0, 1, 63, 317
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\WithKernelDefaultParentScopeConcreteIdArgConditionCopyNonLazyBinder.cs", "C#", 0, 24, 0, 0, 0, 2, 3, 29
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Binders\WithKernelScopeConcreteIdArgConditionCopyNonLazyBinder.cs", "C#", 0, 26, 0, 0, 0, 2, 4, 32
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\BindingUtil.cs", "C#", 0, 325, 0, 0, 0, 11, 45, 381
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Finalizers\IBindingFinalizer.cs", "C#", 0, 11, 0, 0, 0, 0, 2, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Finalizers\NullBindingFinalizer.cs", "C#", 0, 14, 0, 0, 0, 1, 3, 18
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Finalizers\PrefabBindingFinalizer.cs", "C#", 0, 143, 0, 0, 0, 0, 16, 159
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Finalizers\PrefabResourceBindingFinalizer.cs", "C#", 0, 142, 0, 0, 0, 0, 16, 158
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Finalizers\ProviderBindingFinalizer.cs", "C#", 0, 206, 0, 0, 0, 11, 32, 249
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Finalizers\ScopableBindingFinalizer.cs", "C#", 0, 85, 0, 0, 0, 1, 8, 94
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Finalizers\SingleProviderBindingFinalizer.cs", "C#", 0, 32, 0, 0, 0, 1, 5, 38
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Finalizers\SubContainerBindingFinalizer.cs", "C#", 0, 95, 0, 0, 0, 0, 12, 107
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Binding\Finalizers\SubContainerPrefabBindingFinalizer.cs", "C#", 0, 101, 0, 0, 0, 0, 12, 113
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Editor\EditorStaticInstaller.cs", "C#", 0, 11, 0, 0, 0, 18, 2, 31
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Editor\EditorWindow\ZenjectEditorWindow.cs", "C#", 0, 128, 0, 0, 0, 2, 31, 161
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Editor\Editors\ContextEditor.cs", "C#", 0, 45, 0, 0, 0, 0, 5, 50
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Editor\Editors\GameObjectContextEditor.cs", "C#", 0, 22, 0, 0, 0, 0, 8, 30
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Editor\Editors\ProjectContextEditor.cs", "C#", 0, 31, 0, 0, 0, 0, 8, 39
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Editor\Editors\RunnableContextEditor.cs", "C#", 0, 21, 0, 0, 0, 0, 9, 30
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Editor\Editors\SceneContextEditor.cs", "C#", 0, 29, 0, 0, 0, 0, 9, 38
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Editor\Editors\SceneDecoratorContextEditor.cs", "C#", 0, 69, 0, 0, 0, 0, 11, 80
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Editor\ObjectGraphVisualizer.cs", "C#", 0, 94, 0, 0, 0, 6, 26, 126
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Editor\SceneParentLoading\DefaultSceneContractConfig.cs", "C#", 0, 18, 0, 0, 0, 0, 5, 23
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Editor\SceneParentLoading\SceneParentAutomaticLoader.cs", "C#", 0, 261, 0, 0, 0, 5, 61, 327
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Editor\UnityInspectorListEditor.cs", "C#", 0, 74, 0, 0, 0, 0, 20, 94
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Editor\ZenMenuItems.cs", "C#", 0, 302, 0, 0, 0, 1, 47, 350
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Editor\ZenUnityEditorUtil.cs", "C#", 0, 269, 0, 0, 0, 13, 71, 353
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Editor\Zenject-Editor.asmdef", "JSON", 0, 0, 10, 0, 0, 0, 0, 10
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\FactoryProviderWrapper.cs", "C#", 0, 27, 0, 0, 0, 1, 9, 37
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\IFactory.cs", "C#", 0, 50, 0, 0, 0, 0, 13, 63
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\KeyedFactory.cs", "C#", 0, 160, 0, 0, 0, 5, 29, 194
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\PlaceholderFactory.cs", "C#", 0, 254, 0, 0, 0, 23, 26, 303
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\PlaceholderFactoryBase.cs", "C#", 0, 50, 0, 0, 0, 1, 11, 62
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\Pooling\IMemoryPool.cs", "C#", 0, 59, 0, 0, 0, 14, 18, 91
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\Pooling\MemoryPool.cs", "C#", 0, 262, 0, 0, 0, 18, 37, 317
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\Pooling\MemoryPoolBase.cs", "C#", 0, 242, 0, 0, 0, 4, 45, 291
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\Pooling\MonoMemoryPool.cs", "C#", 0, 188, 0, 0, 0, 24, 43, 255
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\Pooling\MonoPoolableMemoryPool.cs", "C#", 0, 300, 0, 0, 0, 9, 64, 373
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\Pooling\PoolFactory.cs", "C#", 0, 30, 0, 0, 0, 2, 7, 39
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\Pooling\PoolableMemoryPool.cs", "C#", 0, 120, 0, 0, 0, 9, 19, 148
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\Pooling\Static\PoolableStaticMemoryPool.cs", "C#", 0, 131, 0, 0, 0, 0, 24, 155
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\Pooling\Static\StaticMemoryPool.cs", "C#", 0, 453, 0, 0, 0, 18, 87, 558
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\Pooling\Util\ArrayPool.cs", "C#", 0, 45, 0, 0, 0, 0, 10, 55
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\Pooling\Util\DictionaryPool.cs", "C#", 0, 26, 0, 0, 0, 0, 7, 33
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\Pooling\Util\HashSetPool.cs", "C#", 0, 26, 0, 0, 0, 0, 6, 32
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\Pooling\Util\ListPool.cs", "C#", 0, 20, 0, 0, 0, 0, 5, 25
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\Pooling\Util\PoolCleanupChecker.cs", "C#", 0, 33, 0, 0, 0, 3, 5, 41
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\Pooling\Util\StaticMemoryPoolRegistry.cs", "C#", 0, 28, 0, 0, 0, 0, 6, 34
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\PrefabFactory.cs", "C#", 0, 86, 0, 0, 0, 15, 27, 128
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Factories\PrefabResourceFactory.cs", "C#", 0, 91, 0, 0, 0, 15, 31, 137
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Injection\InjectContext.cs", "C#", 0, 208, 0, 0, 0, 28, 39, 275
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Injection\InjectUtil.cs", "C#", 0, 111, 0, 0, 0, 3, 14, 128
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Injection\LazyInject.cs", "C#", 0, 35, 0, 0, 0, 0, 8, 43
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Install\Contexts\Context.cs", "C#", 0, 251, 0, 0, 0, 33, 51, 335
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Install\Contexts\GameObjectContext.cs", "C#", 0, 149, 0, 0, 0, 16, 41, 206
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Install\Contexts\ProjectContext.cs", "C#", 0, 227, 0, 0, 0, 12, 60, 299
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Install\Contexts\RunnableContext.cs", "C#", 0, 41, 0, 0, 0, 1, 13, 55
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Install\Contexts\SceneContext.cs", "C#", 0, 292, 0, 0, 0, 18, 72, 382
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Install\Contexts\SceneDecoratorContext.cs", "C#", 0, 98, 0, 0, 0, 2, 23, 123
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Install\Contexts\StaticContext.cs", "C#", 0, 28, 0, 0, 0, 6, 7, 41
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Install\IInstaller.cs", "C#", 0, 11, 0, 0, 0, 1, 3, 15
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Install\Installer.cs", "C#", 0, 59, 0, 0, 0, 11, 8, 78
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Install\InstallerBase.cs", "C#", 0, 17, 0, 0, 0, 0, 5, 22
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Install\MonoInstaller.cs", "C#", 0, 136, 0, 0, 0, 12, 24, 172
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Install\MonoInstallerBase.cs", "C#", 0, 28, 0, 0, 0, 3, 8, 39
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Install\ScriptableObjectInstaller.cs", "C#", 0, 110, 0, 0, 0, 12, 20, 142
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Install\ScriptableObjectInstallerBase.cs", "C#", 0, 24, 0, 0, 0, 2, 8, 34
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Install\ZenjectBinding.cs", "C#", 0, 57, 0, 0, 0, 1, 15, 73
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Install\ZenjectManagersInstaller.cs", "C#", 0, 11, 0, 0, 0, 8, 3, 22
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Internal\Assert.cs", "C#", 0, 380, 0, 0, 0, 13, 41, 434
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Internal\Func.cs", "C#", 0, 19, 0, 0, 0, 2, 4, 25
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Internal\LinqExtensions.cs", "C#", 0, 56, 0, 0, 0, 14, 14, 84
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Internal\Log.cs", "C#", 0, 64, 0, 0, 0, 8, 13, 85
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Internal\MiscExtensions.cs", "C#", 0, 73, 0, 0, 0, 11, 13, 97
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Internal\PreserveAttribute.cs", "C#", 0, 8, 0, 0, 0, 0, 2, 10
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Internal\TypeExtensions.cs", "C#", 0, 337, 0, 0, 0, 6, 49, 392
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Internal\TypeStringFormatter.cs", "C#", 0, 96, 0, 0, 0, 0, 17, 113
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Internal\ValuePair.cs", "C#", 0, 159, 0, 0, 0, 0, 32, 191
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Main\BindingId.cs", "C#", 0, 66, 0, 0, 0, 0, 13, 79
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Main\DiContainer.cs", "C#", 0, 2698, 0, 0, 0, 278, 604, 3580
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Main\IInstantiator.cs", "C#", 0, 80, 0, 0, 0, 14, 14, 108
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Main\LazyInstanceInjector.cs", "C#", 0, 52, 0, 0, 0, 13, 12, 77
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Main\LookupId.cs", "C#", 0, 33, 0, 0, 0, 0, 7, 40
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Main\SingletonMarkRegistry.cs", "C#", 0, 25, 0, 0, 0, 0, 6, 31
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Main\ZenjectSettings.cs", "C#", 0, 144, 0, 0, 0, 18, 29, 191
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\CachedOpenTypeProvider.cs", "C#", 0, 128, 0, 0, 0, 5, 26, 159
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\CachedProvider.cs", "C#", 0, 91, 0, 0, 0, 5, 16, 112
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\ComponentProviders\AddToGameObjectComponentProviders\AddToCurrentGameObjectComponentProvider.cs", "C#", 0, 92, 0, 0, 0, 5, 25, 122
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\ComponentProviders\AddToGameObjectComponentProviders\AddToExistingGameObjectComponentProvider.cs", "C#", 0, 53, 0, 0, 0, 6, 11, 70
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\ComponentProviders\AddToGameObjectComponentProviders\AddToGameObjectComponentProviderBase.cs", "C#", 0, 109, 0, 0, 0, 7, 27, 143
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\ComponentProviders\AddToGameObjectComponentProviders\AddToNewGameObjectComponentProvider.cs", "C#", 0, 34, 0, 0, 0, 0, 8, 42
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\ComponentProviders\GetFromGameObjectComponentProvider.cs", "C#", 0, 54, 0, 0, 0, 1, 17, 72
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\ComponentProviders\GetFromGameObjectGetterComponentProvider.cs", "C#", 0, 62, 0, 0, 0, 1, 19, 82
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\ComponentProviders\GetFromPrefabComponentProvider.cs", "C#", 0, 54, 0, 0, 0, 4, 17, 75
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\ComponentProviders\InstantiateOnPrefabComponentProvider.cs", "C#", 0, 41, 0, 0, 0, 1, 13, 55
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\Decorator\DecoratorProvider.cs", "C#", 0, 86, 0, 0, 0, 0, 18, 104
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\GameObjectProviders\EmptyGameObjectProvider.cs", "C#", 0, 41, 0, 0, 0, 0, 12, 53
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\GameObjectProviders\PrefabGameObjectProvider.cs", "C#", 0, 36, 0, 0, 0, 0, 10, 46
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\GetterProvider.cs", "C#", 0, 80, 0, 0, 0, 1, 16, 97
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\IFactoryProvider.cs", "C#", 0, 307, 0, 0, 0, 32, 58, 397
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\IProvider.cs", "C#", 0, 19, 0, 0, 0, 6, 5, 30
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\IProviderExtensions.cs", "C#", 0, 81, 0, 0, 0, 0, 19, 100
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\InstanceProvider.cs", "C#", 0, 50, 0, 0, 0, 0, 11, 61
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\MethodMultipleProviderUntyped.cs", "C#", 0, 56, 0, 0, 0, 0, 11, 67
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\MethodProvider.cs", "C#", 0, 47, 0, 0, 0, 2, 9, 58
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\MethodProviderMultiple.cs", "C#", 0, 57, 0, 0, 0, 0, 11, 68
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\MethodProviderSimple.cs", "C#", 0, 36, 0, 0, 0, 0, 9, 45
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\MethodProviderUntyped.cs", "C#", 0, 56, 0, 0, 0, 0, 11, 67
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\MethodProviderWithContainer.cs", "C#", 0, 410, 0, 0, 0, 16, 74, 500
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\PoolableMemoryPoolProvider.cs", "C#", 0, 288, 0, 0, 0, 7, 73, 368
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\PrefabCreators\IPrefabInstantiator.cs", "C#", 0, 25, 0, 0, 0, 0, 8, 33
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\PrefabCreators\PrefabInstantiator.cs", "C#", 0, 113, 0, 0, 0, 0, 24, 137
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\PrefabCreators\PrefabInstantiatorCached.cs", "C#", 0, 46, 0, 0, 0, 2, 13, 61
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\PrefabProviders\IPrefabProvider.cs", "C#", 0, 9, 0, 0, 0, 0, 4, 13
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\PrefabProviders\PrefabProvider.cs", "C#", 0, 20, 0, 0, 0, 0, 8, 28
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\PrefabProviders\PrefabProviderCustom.cs", "C#", 0, 23, 0, 0, 0, 0, 7, 30
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\PrefabProviders\PrefabProviderResource.cs", "C#", 0, 23, 0, 0, 0, 0, 9, 32
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\ProviderUtil.cs", "C#", 0, 19, 0, 0, 0, 1, 5, 25
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\ResolveProvider.cs", "C#", 0, 62, 0, 0, 0, 0, 12, 74
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\ResourceProvider.cs", "C#", 0, 55, 0, 0, 0, 2, 19, 76
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\ScriptableObjectInstanceProvider.cs", "C#", 0, 79, 0, 0, 0, 0, 18, 97
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\ScriptableObjectResourceProvider.cs", "C#", 0, 86, 0, 0, 0, 0, 19, 105
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\SubContainerCreators\ISubContainerCreator.cs", "C#", 0, 9, 0, 0, 0, 0, 2, 11
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\SubContainerCreators\SubContainerCreatorBindInfo.cs", "C#", 0, 20, 0, 0, 0, 1, 4, 25
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\SubContainerCreators\SubContainerCreatorByInstaller.cs", "C#", 0, 53, 0, 0, 0, 0, 14, 67
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\SubContainerCreators\SubContainerCreatorByInstance.cs", "C#", 0, 21, 0, 0, 0, 3, 7, 31
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\SubContainerCreators\SubContainerCreatorByInstanceGetter.cs", "C#", 0, 22, 0, 0, 0, 3, 7, 32
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\SubContainerCreators\SubContainerCreatorByMethod.cs", "C#", 0, 313, 0, 0, 0, 8, 70, 391
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\SubContainerCreators\SubContainerCreatorByNewGameObjectDynamicContext.cs", "C#", 0, 321, 0, 0, 0, 0, 46, 367
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\SubContainerCreators\SubContainerCreatorByNewPrefab.cs", "C#", 0, 50, 0, 0, 0, 1, 14, 65
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\SubContainerCreators\SubContainerCreatorByNewPrefabDynamicContext.cs", "C#", 0, 329, 0, 0, 0, 0, 49, 378
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\SubContainerCreators\SubContainerCreatorByNewPrefabWithParams.cs", "C#", 0, 87, 0, 0, 0, 3, 25, 115
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\SubContainerCreators\SubContainerCreatorCached.cs", "C#", 0, 49, 0, 0, 0, 2, 10, 61
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\SubContainerCreators\SubContainerCreatorDynamicContext.cs", "C#", 0, 48, 0, 0, 0, 1, 14, 63
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\SubContainerCreators\SubContainerCreatorUtil.cs", "C#", 0, 40, 0, 0, 0, 0, 4, 44
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\SubContainerDependencyProvider.cs", "C#", 0, 57, 0, 0, 0, 2, 15, 74
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Providers\TransientProvider.cs", "C#", 0, 74, 0, 0, 0, 0, 18, 92
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\AnimatorInterfaces\AnimatorIkHandlerManager.cs", "C#", 0, 23, 0, 0, 0, 1, 5, 29
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\AnimatorInterfaces\AnimatorInstaller.cs", "C#", 0, 17, 0, 0, 0, 0, 5, 22
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\AnimatorInterfaces\AnimatorMoveHandlerManager.cs", "C#", 0, 23, 0, 0, 0, 1, 5, 29
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\AnimatorInterfaces\IAnimatorIkHandler.cs", "C#", 0, 7, 0, 0, 0, 0, 2, 9
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\AnimatorInterfaces\IAnimatorMoveHandler.cs", "C#", 0, 7, 0, 0, 0, 0, 2, 9
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\DisposableManager.cs", "C#", 0, 130, 0, 0, 0, 4, 23, 157
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\GuiRenderableManager.cs", "C#", 0, 69, 0, 0, 0, 3, 11, 83
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\GuiRenderer.cs", "C#", 0, 17, 0, 0, 0, 0, 4, 21
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\InitializableManager.cs", "C#", 0, 81, 0, 0, 0, 4, 15, 100
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\Kernels\DecoratableMonoKernel.cs", "C#", 0, 59, 0, 0, 0, 0, 14, 73
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\Kernels\DefaultGameObjectKernel.cs", "C#", 0, 8, 0, 0, 0, 0, 3, 11
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\Kernels\Kernel.cs", "C#", 0, 39, 0, 0, 0, 0, 10, 49
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\Kernels\MonoKernel.cs", "C#", 0, 108, 0, 0, 0, 5, 18, 131
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\Kernels\ProjectKernel.cs", "C#", 0, 50, 0, 0, 0, 26, 12, 88
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\Kernels\SceneKernel.cs", "C#", 0, 16, 0, 0, 0, 1, 5, 22
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\PoolableManager.cs", "C#", 0, 392, 0, 0, 0, 26, 68, 486
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\SceneContextRegistry.cs", "C#", 0, 75, 0, 0, 0, 0, 20, 95
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\SceneContextRegistryAdderAndRemover.cs", "C#", 0, 24, 0, 0, 0, 0, 6, 30
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\TaskUpdater.cs", "C#", 0, 157, 0, 0, 0, 7, 31, 195
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Runtime\TickableManager.cs", "C#", 0, 183, 0, 0, 0, 6, 44, 233
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Usage\link.xml", "XML", 0, 0, 0, 0, 3, 0, 1, 4
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\ActionInstaller.cs", "C#", 0, 16, 0, 0, 0, 0, 4, 20
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\CheatSheet.cs", "C#", 0, 214, 0, 0, 0, 121, 104, 439
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\DefaultGameObjectParentInstaller.cs", "C#", 0, 39, 0, 0, 0, 2, 13, 54
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\DisposeBlock.cs", "C#", 0, 159, 0, 0, 0, 3, 25, 187
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\ExecutionOrderInstaller.cs", "C#", 0, 22, 0, 0, 0, 2, 6, 30
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\ProfileBlock.cs", "C#", 0, 167, 0, 0, 0, 10, 34, 211
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\ProfileTimers.cs", "C#", 0, 129, 0, 0, 0, 4, 36, 169
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\ReflectionInfoTypeInfoConverter.cs", "C#", 0, 215, 0, 0, 0, 9, 49, 273
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\ReflectionTypeInfo.cs", "C#", 0, 96, 0, 0, 0, 0, 14, 110
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\ReflectionUtil.cs", "C#", 0, 143, 0, 0, 0, 0, 24, 167
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\TypeAnalyzer.cs", "C#", 0, 193, 0, 0, 0, 14, 43, 250
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\UnityUtil.cs", "C#", 0, 116, 0, 0, 0, 0, 24, 140
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\ValidationUtil.cs", "C#", 0, 14, 0, 0, 0, 1, 3, 18
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\ZenAutoInjecter.cs", "C#", 0, 59, 0, 0, 0, 1, 14, 74
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\ZenPools.cs", "C#", 0, 161, 0, 0, 0, 0, 40, 201
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\ZenReflectionTypeAnalyzer.cs", "C#", 0, 197, 0, 0, 0, 14, 51, 262
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\ZenUtilInternal.cs", "C#", 0, 194, 0, 0, 0, 42, 37, 273
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\ZenjectException.cs", "C#", 0, 19, 0, 0, 0, 0, 3, 22
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\ZenjectSceneLoader.cs", "C#", 0, 112, 0, 0, 0, 16, 24, 152
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Util\ZenjectStateMachineBehaviourAutoInjecter.cs", "C#", 0, 31, 0, 0, 0, 5, 5, 41
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Validation\IValidatable.cs", "C#", 0, 7, 0, 0, 0, 0, 1, 8
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\Source\Validation\ValidationMarker.cs", "C#", 0, 28, 0, 0, 0, 0, 6, 34
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\package.json", "JSON", 0, 0, 7, 0, 0, 0, 2, 9
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\Zenject\zenject.asmdef", "JSON", 0, 0, 3, 0, 0, 0, 1, 4
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vHierarchy\VHierarchy.asmdef", "JSON", 0, 0, 16, 0, 0, 0, 0, 16
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vHierarchy\VHierarchy.cs", "C#", 0, 1220, 0, 0, 0, 13, 546, 1779
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vHierarchy\VHierarchyCache.cs", "C#", 0, 28, 0, 0, 0, 4, 11, 43
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vHierarchy\VHierarchyComponentEditor.cs", "C#", 0, 0, 0, 0, 0, 4, 2, 6
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vHierarchy\VHierarchyComponentWindow.cs", "C#", 0, 354, 0, 0, 0, 3, 188, 545
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vHierarchy\VHierarchyData.cs", "C#", 0, 53, 0, 0, 0, 0, 16, 69
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vHierarchy\VHierarchyDataComponent.cs", "C#", 0, 64, 0, 0, 0, 0, 25, 89
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vHierarchy\VHierarchyIconEditor.cs", "C#", 0, 0, 0, 0, 0, 4, 2, 6
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vHierarchy\VHierarchyLibs.cs", "C#", 0, 2722, 0, 0, 0, 68, 976, 3766
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vHierarchy\VHierarchyLightingWindow.cs", "C#", 0, 217, 0, 0, 0, 0, 115, 332
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vHierarchy\VHierarchyMenu.cs", "C#", 0, 316, 0, 0, 0, 2, 68, 386
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vHierarchy\VHierarchyMenuItems.cs", "C#", 0, 0, 0, 0, 0, 4, 2, 6
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vHierarchy\VHierarchyPalette.cs", "C#", 0, 159, 0, 0, 0, 0, 41, 200
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vHierarchy\VHierarchyPaletteEditor.cs", "C#", 0, 490, 0, 0, 0, 0, 208, 698
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vHierarchy\VHierarchyPaletteWindow.cs", "C#", 0, 384, 0, 0, 0, 1, 139, 524
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vInspector\VInspector.asmdef", "JSON", 0, 0, 14, 0, 0, 0, 0, 14
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vInspector\VInspector.cs", "C#", 0, 902, 0, 0, 0, 31, 651, 1584
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vInspector\VInspectorAssetPreview.shader", "UnityShader", 0, 0, 0, 83, 0, 0, 22, 105
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vInspector\VInspectorAttributes.cs", "C#", 0, 90, 0, 0, 0, 1, 48, 139
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vInspector\VInspectorBookmarksGUI.cs", "C#", 0, 0, 0, 0, 0, 4, 2, 6
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vInspector\VInspectorClipboard.cs", "C#", 0, 150, 0, 0, 0, 1, 76, 227
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vInspector\VInspectorComponentClipboard.cs", "C#", 0, 141, 0, 0, 0, 0, 47, 188
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vInspector\VInspectorComponentHeader.cs", "C#", 0, 297, 0, 0, 0, 6, 157, 460
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vInspector\VInspectorComponentWindow.cs", "C#", 0, 320, 0, 0, 0, 3, 187, 510
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vInspector\VInspectorData.cs", "C#", 0, 112, 0, 0, 0, 3, 63, 178
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vInspector\VInspectorDrawers.cs", "C#", 0, 280, 0, 0, 0, 5, 144, 429
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vInspector\VInspectorEditor.cs", "C#", 0, 1316, 0, 0, 0, 21, 768, 2105
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vInspector\VInspectorLibs.cs", "C#", 0, 1623, 0, 0, 0, 8, 899, 2530
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vInspector\VInspectorMenu.cs", "C#", 0, 108, 0, 0, 0, 1, 53, 162
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vInspector\VInspectorNavbar.cs", "C#", 0, 644, 0, 0, 0, 1, 377, 1022
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vInspector\VInspectorResettableVariables.cs", "C#", 0, 91, 0, 0, 0, 2, 53, 146
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vInspector\VInspectorSelectionHistory.cs", "C#", 0, 68, 0, 0, 0, 12, 49, 129
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vInspector\VInspectorSerializedDictionary.cs", "C#", 0, 48, 0, 0, 0, 0, 25, 73
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\Plugins\vInspector\VInspectorState.cs", "C#", 0, 44, 0, 0, 0, 1, 21, 66
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\PolygonApocalypseWasteland\Scripts\FlickerLightWasteland.cs", "C#", 0, 52, 0, 0, 0, 7, 12, 71
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\PolygonApocalypseWasteland\Scripts\SimpleRotateWasteland.cs", "C#", 0, 27, 0, 0, 0, 1, 8, 36
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\PolygonApocalypseWasteland\Scripts\WaterBob.cs", "C#", 0, 35, 0, 0, 0, 3, 7, 45
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\PolygonApocalypseWasteland\Shaders\SyntyCharacterShader.shader", "UnityShader", 0, 0, 0, 2692, 0, 111, 587, 3390
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\PolygonApocalypseWasteland\Shaders\SyntyGoopShader.shader", "UnityShader", 0, 0, 0, 2902, 0, 224, 589, 3715
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\PolygonApocalypseWasteland\Shaders\SyntyStudios_Skybox.shader", "UnityShader", 0, 0, 0, 1239, 0, 58, 337, 1634
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\PolygonApocalypseWasteland\Shaders\SyntyTriplanar.shader", "UnityShader", 0, 0, 0, 2719, 0, 90, 591, 3400
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\PolygonApocalypseWasteland\Shaders\SyntyUVScroll.shader", "UnityShader", 0, 0, 0, 2580, 0, 55, 565, 3200
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\PolygonApocalypseWasteland\Shaders\SyntyVehicleShader_01.shader", "UnityShader", 0, 0, 0, 2713, 0, 113, 585, 3411
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Shaders\SDFFunctions.hlsl", "UnityShader", 0, 0, 0, 130, 0, 18, 31, 179
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Shaders\TMP_Bitmap-Custom-Atlas.shader", "UnityShader", 0, 0, 0, 113, 0, 2, 31, 146
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Shaders\TMP_Bitmap-Mobile.shader", "UnityShader", 0, 0, 0, 123, 0, 3, 30, 156
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Shaders\TMP_Bitmap.shader", "UnityShader", 0, 0, 0, 113, 0, 2, 31, 146
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Shaders\TMP_SDF Overlay.shader", "UnityShader", 0, 0, 0, 253, 0, 4, 70, 327
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Shaders\TMP_SDF SSD.shader", "UnityShader", 0, 0, 0, 253, 0, 4, 65, 322
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Masking.shader", "UnityShader", 0, 0, 0, 198, 0, 10, 51, 259
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile Overlay.shader", "UnityShader", 0, 0, 0, 193, 0, 8, 52, 253
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile SSD.shader", "UnityShader", 0, 0, 0, 82, 0, 4, 21, 107
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile-2-Pass.shader", "UnityShader", 0, 0, 0, 290, 0, 15, 85, 390
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Shaders\TMP_SDF-Mobile.shader", "UnityShader", 0, 0, 0, 192, 0, 8, 51, 251
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Shaders\TMP_SDF-Surface-Mobile.shader", "UnityShader", 0, 0, 0, 104, 0, 8, 28, 140
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Shaders\TMP_SDF-Surface.shader", "UnityShader", 0, 0, 0, 123, 0, 4, 33, 160
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Shaders\TMP_SDF.shader", "UnityShader", 0, 0, 0, 253, 0, 4, 70, 327
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Shaders\TMP_Sprite.shader", "UnityShader", 0, 0, 0, 111, 0, 0, 21, 132
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Shaders\TMPro.cginc", "UnityShader", 0, 0, 0, 63, 0, 2, 20, 85
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Shaders\TMPro_Mobile.cginc", "UnityShader", 0, 0, 0, 129, 0, 2, 35, 166
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Shaders\TMPro_Properties.cginc", "UnityShader", 0, 0, 0, 62, 0, 6, 13, 81
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Shaders\TMPro_Surface.cginc", "UnityShader", 0, 0, 0, 75, 0, 7, 18, 100
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\TextMesh Pro\Sprites\EmojiOne.json", "JSON", 0, 0, 155, 0, 0, 0, 2, 157
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Assets\packages.config", "XML", 0, 0, 0, 0, 9, 0, 0, 9
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Packages\manifest.json", "JSON", 0, 0, 52, 0, 0, 0, 1, 53
+"c:\drive d\MY\Programming\Unity\EveningJamProject\Packages\packages-lock.json", "JSON", 0, 0, 573, 0, 0, 0, 1, 574
+"c:\drive d\MY\Programming\Unity\EveningJamProject\README.md", "Markdown", 15, 0, 0, 0, 0, 0, 5, 20
+"Total", "-", 96, 120482, 1104, 27772, 6469, 4760, 33922, 194605

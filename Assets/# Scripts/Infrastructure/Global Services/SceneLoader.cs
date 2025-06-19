@@ -26,7 +26,11 @@ namespace Infrastructure
             // TODO: Можно улучшить, чтобы был экран выгрузки сцены, если сцена нагруженная
             if (string.IsNullOrEmpty(sceneName)) return;
 
-            await SceneManager.UnloadSceneAsync(sceneName);
+            try
+            {
+                await SceneManager.UnloadSceneAsync(sceneName);
+            }
+            catch { }
         }
 
         public async UniTask LoadSceneAsync(SceneLoadData data)

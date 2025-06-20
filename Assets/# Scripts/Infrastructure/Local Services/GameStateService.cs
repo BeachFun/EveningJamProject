@@ -55,6 +55,7 @@ namespace Infrastructure
         None,
         FreeRoam,
         SensorAdaptive,
+        Arcade,
         Paused,
         Dialogue,
         Cinematic,

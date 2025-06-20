@@ -12,11 +12,6 @@ public class PMCanvas : CanvasBase
 
     private void Awake()
     {
-        if (stateService is null || _uiService is null)
-        {
-            GlobalServicesInstaller.DiContainer.Inject(this); // TODO: заделать дыру
-        }
-
         stateService.CurrentGameState
             .Subscribe(state => Show(state == GameState.Paused))
             .AddTo(this);

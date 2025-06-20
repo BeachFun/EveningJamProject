@@ -3,7 +3,7 @@ using Zenject;
 
 public class GameManagersInstaller : MonoInstaller
 {
-    public static DiContainer DiContainer;
+    public static DiContainer DiContainer { get; private set; }
 
     public override void InstallBindings()
     {

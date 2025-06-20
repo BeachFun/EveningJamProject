@@ -8,7 +8,7 @@ public class GlobalServicesInstaller : MonoInstaller
 {
     [SerializeField] private AudioMixer mixer;
 
-    public static DiContainer DiContainer;
+    public static DiContainer DiContainer { get; private set; }
 
     public override void InstallBindings()
     {

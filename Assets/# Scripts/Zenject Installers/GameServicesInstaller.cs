@@ -4,7 +4,7 @@ using Zenject;
 
 public class GameServicesInstaller : MonoInstaller
 {
-    public static DiContainer DiContainer;
+    public static DiContainer DiContainer { get; private set; }
 
     public override void InstallBindings()
     {

@@ -5,7 +5,7 @@ public class InteractionPart : MonoBehaviour, IInteraction
 
     public string Hint => baseInteraction?.Hint;
 
-    public bool IsDeactivated => baseInteraction.IsDeactivated;
+    public bool IsDeactivated { get => baseInteraction.IsDeactivated; set => baseInteraction.IsDeactivated = value; }
 
     public void SetHighlight(bool state)
     {

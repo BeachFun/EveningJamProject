@@ -12,12 +12,10 @@ public class MouseLockService : MonoBehaviour
         gameStateService.CurrentGameState
             .Subscribe(state =>
             {
-                if (state == GameState.SensorAdaptive ||
-                    state == GameState.Paused ||
-                    state == GameState.GameOver)
-                    Cursor.lockState = CursorLockMode.Confined;
-                else
+                if (state == GameState.FreeRoam)
                     Cursor.lockState = CursorLockMode.Locked;
+                else
+                    Cursor.lockState = CursorLockMode.Confined;
             });
     }
 }

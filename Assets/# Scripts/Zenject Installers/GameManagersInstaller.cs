@@ -15,6 +15,7 @@ public class GameManagersInstaller : MonoInstaller
         Container.Bind<PlayerManager>().FromComponentInHierarchy().AsSingle().NonLazy();
         Container.Bind<TimeManager>().FromComponentInHierarchy().AsSingle().NonLazy();
         Container.Bind<MusicManager>().FromComponentInHierarchy().AsSingle().NonLazy();
+        Container.Bind<ArcadeManager>().FromComponentInHierarchy().AsSingle().NonLazy();
 
         // Sensor System
         Container.Bind<SensorManager>().AsSingle().WithArguments<int>(3).NonLazy();

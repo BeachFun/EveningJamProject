@@ -17,7 +17,7 @@ public abstract class Interaction : MonoBehaviour, IInteraction
     public abstract string Hint { get; }
 
     [SerializeField] private bool _isDeactivated = false;
-    public bool IsDeactivated { get { return _isDeactivated; } private set { _isDeactivated = value; } }
+    public bool IsDeactivated { get { return _isDeactivated; } set { _isDeactivated = value; } }
 
     private void Start()
     {

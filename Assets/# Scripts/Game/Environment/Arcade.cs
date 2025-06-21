@@ -1,21 +1,26 @@
 using System.Linq;
 using UnityEngine;
 using R3;
+using Zenject;
+using Infrastructure;
 
 public class Arcade : MonoBehaviour
 {
-
+    [Inject] private GameStateService gameStateService;
+    [Inject] ArcadeManager arcadeManager;
     [SerializeField] private Input[] _code;
     [SerializeField] private int _codeLenght;
     public int CodeLenght => _codeLenght;
 
     public ReactiveProperty<Input[]> UserInput = new ReactiveProperty<Input[]>();
-    // private Input[] _userInput;
     
     private int currentIndex;
 
+    [SerializeField] private FenceDoor fenceDoor; 
+
     public void Start()
     {
+        GameServicesInstaller.DiContainer.Inject(this);
         Reset();
     }
 
@@ -27,14 +32,20 @@ public class Arcade : MonoBehaviour
 
     public void InputElement(Input input)
     {
-        UserInput.Value[currentIndex] = input;
-        currentIndex++;
+        if (currentIndex < _codeLenght)
+        {
+            UserInput.Value[currentIndex] = input;
+            currentIndex++;
+        }
     }
 
     public void DeleteLastElement()
     {
-        UserInput.Value[currentIndex] = Input.None;
-        currentIndex--;
+        if (currentIndex >= 0)
+        {
+            UserInput.Value[currentIndex] = Input.None;
+            currentIndex--;
+        }
     }
     public bool Check()
     {
@@ -43,8 +54,16 @@ public class Arcade : MonoBehaviour
         {
             if (UserInput.Value[i] != _code[i]) return false;
         }
+        fenceDoor.UnLock();
         return true;
     }
+
+    public void Interact()
+    {
+        arcadeManager.SetActiveArcade(this);
+        gameStateService.ChangeGameState(GameState.Arcade);
+    }
+    
     public enum Input
     {
         None,

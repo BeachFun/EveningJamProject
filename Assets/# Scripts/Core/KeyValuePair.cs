@@ -7,5 +7,11 @@ namespace Core
     {
         public TKey Key;
         public TValue Value;
+
+        public KeyValuePair(TKey key, TValue value)
+        {
+            Key = key;
+            Value = value;
+        }
     }
 }

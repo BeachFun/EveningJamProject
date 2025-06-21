@@ -9,19 +9,23 @@ using Core;
 
 public class ArcadeScreen : ScreenBase
 {
-    [SerializeField] private Arcade _arcade;
+    [Inject] private ArcadeManager arcadeManager;
+    private Arcade Arcade => arcadeManager.ActiveArcade.Value;
     [SerializeField] private GameObject _inputPanel;
     [SerializeField] private GameObject _elementPrefab;
     [SerializeField] private SerializedDictionary<Arcade.Input, Sprite> _inputImages;
-    private Image[] _inputElements;
+    private Image[] _inputElementsImage;
+    private RectTransform[] _inputElementsRect;
 
     [Inject] private GameStateService gameStateService;
     protected override void Awake()
     {
+        GameManagersInstaller.DiContainer.Inject(this);
         base.Awake();
-        _arcade.UserInput.Subscribe(
-            userInput => UpdateInput(userInput)
+        arcadeManager.ActiveArcade.Subscribe(
+            arcade => ConnectArcade(arcade)
         ).AddTo(this);
+        
 
         gameStateService.CurrentGameState.Subscribe(
             state => Show(state == GameState.Arcade)
@@ -30,21 +34,35 @@ public class ArcadeScreen : ScreenBase
 
     void Start()
     {
-        _inputElements = new Image[_arcade.CodeLenght];
+        if (Arcade != null) ConnectArcade(Arcade);
+    }
+
+    void ConnectArcade(Arcade arcade)
+    {
+        _inputElementsImage = new Image[arcade.CodeLenght];
+        _inputElementsRect = new RectTransform[arcade.CodeLenght];
         foreach (Transform element in _inputPanel.transform)
         {
             Destroy(element.gameObject);
         }
-        for (int i = 0; i < _arcade.CodeLenght; i++)
+        for (int i = 0; i < arcade.CodeLenght; i++)
         {
-            _inputElements[i] = Instantiate(_elementPrefab, _inputPanel.transform).GetComponent<Image>();
-            _inputElements[i].sprite = null;
+            GameObject element = Instantiate(_elementPrefab, _inputPanel.transform);
+            _inputElementsImage[i] = element.GetComponent<Image>();
+            _inputElementsImage[i].sprite = null;
+            _inputElementsImage[i].color = new Color(1, 1, 1, 0);
+            _inputElementsRect[i] = element.GetComponent<RectTransform>();
         }
+
+        if (arcade != null) Arcade.UserInput.Subscribe(
+                userInput => UpdateInput(userInput)
+            ).AddTo(this);
     }
 
     public void CloseScreen()
     {
         Show(false);
+        Arcade.Reset();
         gameStateService.ChangeGameState(GameState.FreeRoam);
     }
 
@@ -52,22 +70,56 @@ public class ArcadeScreen : ScreenBase
     {
         for (int i = 0; i < input.Length; i++)
         {
-            _inputElements[i].sprite = _inputImages[input[i]];
+            // if (input[i] == Arcade.Input.None)
+            // {
+            //     _inputElementsImage[i].sprite = null;
+            //     _inputElementsImage[i].color = new Color(1, 1, 1, 0);
+            // }
+            // else
+            // {
+                Vector2 savedSize = _inputElementsRect[i].sizeDelta;
+                _inputElementsImage[i].sprite = _inputImages[input[i]];
+                _inputElementsImage[i].color = new Color(1, 1, 1, 1);
+                _inputElementsRect[i].sizeDelta = savedSize;
+            // }
         }
     }
 
     public void Input(Arcade.Input input)
     {
-        _arcade.InputElement(input);
+        Arcade.InputElement(input);
+        UpdateInput(Arcade.UserInput.Value);
+    }
+    
+    public void InputUp()
+    {
+        Input(Arcade.Input.Up);
+    }
+    public void InputDown()
+    {
+        Input(Arcade.Input.Down);
+    }
+    public void InputLeft()
+    {
+        Input(Arcade.Input.Left);
+    }
+    public void InputRight()
+    {
+        Input(Arcade.Input.Right);
     }
 
+    public void Reset()
+    {
+        Arcade.Reset();
+    }
     public void EraseLast()
     {
-        _arcade.DeleteLastElement();
+        Arcade.DeleteLastElement();
     }
 
     public void Check()
     {
-        if (_arcade.Check()) CloseScreen();
+        if (Arcade.Check()) CloseScreen();
+        else Reset();
     }
 }

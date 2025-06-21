@@ -2,7 +2,7 @@
 using Zenject;
 
 [RequireComponent(typeof(Enemy))]
-public class EnemyVision : ICharacterComponent
+public class EnemyVision : MonoBehaviour
 {
     [Header("Vision Settings")]
     [SerializeField] private float _viewDistance = 10f;
@@ -25,8 +25,6 @@ public class EnemyVision : ICharacterComponent
 
     private void FixedUpdate()
     {
-        if (ComponentState.CurrentValue != global::ComponentState.Activate) return;
-
         _playerDetected = CanSeePlayer();
 
         if (_playerDetected) gameoverManager.Finish(GameoverState.LoseDetected);

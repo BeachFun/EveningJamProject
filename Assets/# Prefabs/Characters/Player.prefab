@@ -131,12 +131,12 @@ MonoBehaviour:
   zoomFOV: 30
   zoomStepTime: 5
   playerCanMove: 1
-  walkSpeed: 1.5
+  walkSpeed: 3
   maxVelocityChange: 10
   enableSprint: 1
-  unlimitedSprint: 0
+  unlimitedSprint: 1
   sprintKey: 304
-  sprintSpeed: 2.5
+  sprintSpeed: 5
   sprintDuration: 5
   sprintCooldown: 0.5
   sprintFOV: 80

@@ -15,12 +15,12 @@ public class MusicManager : ManagerBase
     {
         stateService.CurrentGameState
             .Where(state => state == GameState.Paused)
-            .Subscribe(x => audioSource.Pause())
+            .Subscribe(x => audioSource.mute = true)
             .AddTo(this);
 
         stateService.CurrentGameState
             .Where(state => state != GameState.Paused)
-            .Subscribe(x => audioSource.Play())
+            .Subscribe(x => audioSource.mute = false)
             .AddTo(this);
     }
 }

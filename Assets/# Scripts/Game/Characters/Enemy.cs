@@ -5,9 +5,9 @@ using Zenject;
 
 public class Enemy : MonoBehaviour
 {
-    [SerializeField] private CharacterComponent[] components;
-
     [Inject] private GameStateService gameStateService;
+
+    private CharacterComponent[] components;
 
 
     private void Awake()

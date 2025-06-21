@@ -11,7 +11,7 @@ public class SerializedDictionary<TKey, TValue>
 
     public SerializedDictionary()
     {
-        foreach (var element in elements)
+        if (elements is not null) foreach (var element in elements)
         {
             _elementsDic.Add(element.Key, element.Value);
         }

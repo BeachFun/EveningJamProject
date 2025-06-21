@@ -4,7 +4,8 @@ using Zenject;
 using Game;
 using R3;
 
-public class CharacterVoice : MonoBehaviour
+[RequireComponent(typeof(AudioSource))]
+public class CharacterVoice : ICharacterComponent
 {
     [SerializeField] private AudioClip[] _mumbles;
     [SerializeField] private AudioClip[] _phrases;
@@ -26,7 +27,7 @@ public class CharacterVoice : MonoBehaviour
     [SerializeField] private VoiceState _state;
     public VoiceState State { get { return _state; } set { _state = value; } }
 
-    [SerializeField] private AudioSource _audioSource;
+    private AudioSource _audioSource;
     [SerializeField] private float _minPause;
     [SerializeField] private float _maxPause;
     private float _checkInterval;
@@ -47,6 +48,8 @@ public class CharacterVoice : MonoBehaviour
     }
     void Awake()
     {
+        _audioSource = GetComponent<AudioSource>();
+
         GameServicesInstaller.DiContainer.Inject(this);
         auditorySensor.State.Subscribe(
             state => SetState(state)
@@ -64,7 +67,8 @@ public class CharacterVoice : MonoBehaviour
     {
         while (true)
         {
-            if (Time.time >= nextVoiceTime && !_audioSource.isPlaying)
+            if (ComponentState.CurrentValue == global::ComponentState.Activate &&
+                (Time.time >= nextVoiceTime && !_audioSource.isPlaying))
             {
                 _audioSource.clip = RandSound;
                 _audioSource.Play();

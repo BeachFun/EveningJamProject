@@ -107,6 +107,10 @@ MonoBehaviour:
         - globalObjectIdString: GlobalObjectId_V1-2-ffc1c327cd7cd8d409918da489393d01-1105307411-0
         - globalObjectIdString: GlobalObjectId_V1-2-ffc1c327cd7cd8d409918da489393d01-342578351165311866-1247064172555897084
         - globalObjectIdString: GlobalObjectId_V1-2-ffc1c327cd7cd8d409918da489393d01-2112599648-0
+        - globalObjectIdString: GlobalObjectId_V1-2-ffc1c327cd7cd8d409918da489393d01-1705466994-0
+        - globalObjectIdString: GlobalObjectId_V1-2-ffc1c327cd7cd8d409918da489393d01-83359788-0
+        - globalObjectIdString: GlobalObjectId_V1-2-ffc1c327cd7cd8d409918da489393d01-876247560-0
+        - globalObjectIdString: GlobalObjectId_V1-2-ffc1c327cd7cd8d409918da489393d01-99205915-0
         values:
         - colorIndex: 0
           iconNameOrGuid: Settings Icon
@@ -124,6 +128,14 @@ MonoBehaviour:
           iconNameOrGuid: Settings Icon
         - colorIndex: 0
           iconNameOrGuid: DirectionalLight Icon
+        - colorIndex: 0
+          iconNameOrGuid: CapsuleCollider Icon
+        - colorIndex: 0
+          iconNameOrGuid: Terrain Icon
+        - colorIndex: 0
+          iconNameOrGuid: StandaloneInputModule Icon
+        - colorIndex: 0
+          iconNameOrGuid: Favorite
     - goDatas_byGlobalId:
         keys:
         - globalObjectIdString: GlobalObjectId_V1-2-51a9342bc74466e44ad4c74bfc8c7448-1020440602-0
@@ -171,13 +183,7 @@ MonoBehaviour:
           iconNameOrGuid: Camera Icon
     - goDatas_byGlobalId:
         keys:
-        - globalObjectIdString: GlobalObjectId_V1-2-2d9a57f2e57d08948ada7849cd469443-83359788-0
-        - globalObjectIdString: GlobalObjectId_V1-2-2d9a57f2e57d08948ada7849cd469443-876247560-0
         - globalObjectIdString: GlobalObjectId_V1-2-2d9a57f2e57d08948ada7849cd469443-239433503-0
         values:
-        - colorIndex: 0
-          iconNameOrGuid: Terrain Icon
-        - colorIndex: 0
-          iconNameOrGuid: StandaloneInputModule Icon
         - colorIndex: 0
           iconNameOrGuid: Terrain Icon

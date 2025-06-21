@@ -20,7 +20,10 @@ public class AuditorySkill : SensorSkill
             .Subscribe(x => OnSensorStateUpdate())
             .AddTo(this);
 
-        Activate();
+        if (sensor.State.CurrentValue == AuditorySensorState.Heared)
+            Activate();
+        else
+            Deactivate();
     }
 
 

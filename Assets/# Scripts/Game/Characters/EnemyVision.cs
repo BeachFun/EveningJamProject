@@ -2,7 +2,7 @@
 using Zenject;
 
 [RequireComponent(typeof(Enemy))]
-public class EnemyVision : MonoBehaviour
+public class EnemyVision : CharacterComponent
 {
     [Header("Vision Settings")]
     [SerializeField] private float _viewDistance = 10f;
@@ -16,8 +16,10 @@ public class EnemyVision : MonoBehaviour
     private bool _playerDetected;
     [Inject] private GameoverManager gameoverManager;
 
-    private void Awake()
+    protected override void Awake()
     {
+        base.Awake();
+
         _player = GameObject.FindGameObjectWithTag("Player")?.transform;
 
         GameManagersInstaller.DiContainer.Inject(this);
@@ -25,6 +27,8 @@ public class EnemyVision : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (ComponentState.CurrentValue != LifeState.Activated) return;
+
         _playerDetected = CanSeePlayer();
 
         if (_playerDetected) gameoverManager.Finish(GameoverState.LoseDetected);

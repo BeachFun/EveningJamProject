@@ -1,10 +1,12 @@
-using UnityEngine;
-using System.Collections;
-using Zenject;
 using Game;
+using System.Collections;
+using UnityEngine;
+using Zenject;
 using R3;
+using Cysharp.Threading.Tasks;
 
-public class CharacterVoice : MonoBehaviour
+[RequireComponent(typeof(AudioSource))]
+public class CharacterVoice : CharacterComponent
 {
     [SerializeField] private AudioClip[] _mumbles;
     [SerializeField] private AudioClip[] _phrases;
@@ -24,53 +26,64 @@ public class CharacterVoice : MonoBehaviour
 
     [Inject] private AuditorySensor auditorySensor;
     [SerializeField] private VoiceState _state;
-    public VoiceState State { get { return _state; } set { _state = value; } }
+    public VoiceState State { get => _state; set => _state = value; }
 
-    [SerializeField] private AudioSource _audioSource;
+    private AudioSource _audioSource;
     [SerializeField] private float _minPause;
     [SerializeField] private float _maxPause;
     private float _checkInterval;
     private float nextVoiceTime;
 
-    private Coroutine _voiceRoutine;
+    private WaitForSeconds _delay;
 
     [SerializeField] private bool _isActive;
+
     public bool IsActive 
     {
-        get { return _isActive; }
-        set
-        {
-            _isActive = value;
-            if (value) _voiceRoutine = StartCoroutine(VoiceRoutine());
-            else if (_voiceRoutine != null) StopCoroutine(_voiceRoutine);
-        }
+        get => _isActive;
+        set => _isActive = value;
     }
-    void Awake()
+
+
+    protected override void Awake()
     {
+        base.Awake();
+
+        _audioSource = GetComponent<AudioSource>();
+
         GameServicesInstaller.DiContainer.Inject(this);
-        auditorySensor.State.Subscribe(
-            state => SetState(state)
-        ).AddTo(this);
-    }
 
-    void Start()
-    {
         _checkInterval = _minPause;
-        CalculateNextVoiceTime(Time.time);
-        if (_isActive) StartCoroutine(VoiceRoutine());
+        _delay = new WaitForSeconds(_checkInterval);
+
+        auditorySensor.State
+            .Subscribe(state => SetState(state))
+            .AddTo(this);
+
+        this.ComponentState
+            .Subscribe(state => _isActive = state == LifeState.Activated)
+            .AddTo(this);
     }
 
-    IEnumerator VoiceRoutine()
+    private void Start()
+    {
+        CalculateNextVoiceTime(Time.time);
+
+        StartCoroutine(VoiceRoutine());
+    }
+
+    private IEnumerator VoiceRoutine()
     {
         while (true)
         {
-            if (Time.time >= nextVoiceTime && !_audioSource.isPlaying)
+            if (_isActive && (Time.time >= nextVoiceTime && !_audioSource.isPlaying))
             {
                 _audioSource.clip = RandSound;
                 _audioSource.Play();
                 CalculateNextVoiceTime(Time.time + _audioSource.clip.length);
             }
-            yield return new WaitForSeconds(_checkInterval);
+
+            yield return _delay;
         }
     }
 

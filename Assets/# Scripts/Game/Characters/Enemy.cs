@@ -1,17 +1,19 @@
 using Infrastructure;
 using R3;
-
 using UnityEngine;
 using Zenject;
 
 public class Enemy : MonoBehaviour
 {
+    [SerializeField] private CharacterComponent[] components;
+
     [Inject] private GameStateService gameStateService;
 
-    [SerializeField] private CharacterVoice voice;
 
     private void Awake()
     {
+        components = GetComponents<CharacterComponent>();
+
         GameServicesInstaller.DiContainer.Inject(this);
 
         // gameStateService.CurrentGameState

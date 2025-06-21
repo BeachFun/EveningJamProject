@@ -96,7 +96,7 @@ public class Enemy : MonoBehaviour
        _isMoving = true;
         Speed = _moveSpeed;
     }
-    private void StopMoving()
+    public void StopMoving()
     {
        _isMoving = false;
         Speed = 0;

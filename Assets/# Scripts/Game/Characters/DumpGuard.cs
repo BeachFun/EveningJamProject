@@ -21,7 +21,7 @@ public class DumpGuard : Enemy
                 Debug.Log("start walking");
                 _walkingRoutine = StartCoroutine(WalkingRoutine());
             }
-            else if (_currentState == State.Resting) transform.position = _restPosition;
+            else if (_currentState == State.Resting) Resting();
         }
     }
 
@@ -31,6 +31,11 @@ public class DumpGuard : Enemy
         CurrentState = _currentState;
     }
 
+    public void Resting() {
+        StopMoving();
+        StopCoroutine(_walkingRoutine);
+        transform.position = _restPosition;
+    }
     private IEnumerator WalkingRoutine()
     {
         while (true)
@@ -45,14 +50,14 @@ public class DumpGuard : Enemy
                         positiveMovement = -1;
                     }
                 }
-                    else
-                    {
+                else
+                {
                     if (targetPositionIndex == -1)
                     {
                         targetPositionIndex = 1;
                         positiveMovement = 1;
                     }
-                    }
+                }
                 MoveTo(_walkPositions[targetPositionIndex]);
                 if (positiveMovement == 1) targetPositionIndex++;
                 else targetPositionIndex--;

@@ -3,6 +3,9 @@ using UnityEngine;
 
 namespace Core
 {
+    /// <summary>
+    /// Класс, предназначенный для реализации игровых менеджеров и систем
+    /// </summary>
     public abstract class ManagerBase : MonoBehaviour, IManager
     {
         protected ReactiveProperty<LifecycleState> status = new();

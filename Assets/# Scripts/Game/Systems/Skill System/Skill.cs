@@ -1,4 +1,4 @@
-using Core;
+using Core.Gameplay;
 using UnityEngine;
 
 public abstract class Skill : MonoBehaviour, IActivatable, IDeactivable

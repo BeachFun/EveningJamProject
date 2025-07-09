@@ -3,6 +3,9 @@ using UnityEngine;
 
 namespace Core
 {
+    /// <summary>
+    /// Класс, предназначенный для реализации глобальных и локальных сервисов игры
+    /// </summary>
     public abstract class ServiceBase : MonoBehaviour, IService
     {
         protected ReactiveProperty<LifecycleState> status = new();

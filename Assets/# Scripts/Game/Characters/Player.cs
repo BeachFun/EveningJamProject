@@ -1,4 +1,4 @@
-﻿using Core;
+﻿using Core.Gameplay;
 using Infrastructure;
 using UnityEngine;
 using UnityEngine.Events;

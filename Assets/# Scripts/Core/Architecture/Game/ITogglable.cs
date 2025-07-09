@@ -1,4 +1,4 @@
-﻿namespace Core
+﻿namespace Core.Gameplay
 {
     public interface ITogglable
     {

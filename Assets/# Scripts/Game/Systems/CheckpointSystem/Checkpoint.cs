@@ -1,6 +1,6 @@
-﻿using UnityEngine;
+﻿using Core.Gameplay;
+using UnityEngine;
 using Zenject;
-using Core;
 
 public class Checkpoint : MonoBehaviour, IActivatable
 {

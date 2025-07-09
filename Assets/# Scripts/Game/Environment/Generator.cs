@@ -1,4 +1,4 @@
-using Core;
+using Core.Gameplay;
 using R3;
 using System.Collections;
 using UnityEngine;

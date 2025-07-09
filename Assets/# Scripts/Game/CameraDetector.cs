@@ -1,6 +1,6 @@
+using Core.Gameplay;
 using UnityEngine;
 using System.Collections.Generic;
-using Core;
 
 public class CameraDetector : MonoBehaviour, IActivatable, IDeactivable
 {

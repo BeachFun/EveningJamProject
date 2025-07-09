@@ -4,11 +4,15 @@ using Infrastructure.Abstactions;
 using UnityEngine;
 using UnityEngine.Audio;
 
+/// <summary>
+/// Предназначен для регистрации глобальных сервисов и их зависимостей в DI-контейнере
+/// при запуске игры
+/// </summary>
 public class GlobalServicesInstaller : MonoInstaller
 {
     [SerializeField] private AudioMixer mixer;
 
-    public static DiContainer DiContainer { get; private set; }
+    public static DiContainer DiContainer { get; private set; } // TODO: Заделать дыру
 
     public override void InstallBindings()
     {

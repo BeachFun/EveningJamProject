@@ -1,9 +1,13 @@
 ﻿using Gameplay;
 using Zenject;
 
+/// <summary>
+/// Предназначен для регистрации игровых систем и их зависимостей в DI-контейнере
+/// во время инициализации сцены игры
+/// </summary>
 public class GameManagersInstaller : MonoInstaller
 {
-    public static DiContainer DiContainer { get; private set; }
+    public static DiContainer DiContainer { get; private set; } // TODO: Заделать дыру
 
     public override void InstallBindings()
     {

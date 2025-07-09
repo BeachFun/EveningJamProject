@@ -1,30 +1,36 @@
-﻿using System.Collections;
-using Core;
+﻿using Core;
 using Infrastructure.Abstactions;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using Zenject;
 
-public class BoostrapService : ServiceBase
+namespace Infrastructure
 {
-    [SerializeField] private float delayBeforeLoad;
-
-    [Inject] private ISceneLoader sceneLoader;
-
-    public override void Startup()
+    /// <summary>
+    /// Локальный сервис для запуска игры после загрузки ресурсов
+    /// </summary>
+    public class BoostrapService : ServiceBase
     {
-        StartCoroutine(ToPreGame());
-    }
+        [SerializeField] private float delayBeforeLoad;
 
-    private IEnumerator ToPreGame()
-    {
-        yield return new WaitForSeconds(delayBeforeLoad);
+        [Inject] private ISceneLoader sceneLoader;
 
-        sceneLoader.LoadSceneAsync(new()
+        public override void Startup()
         {
-            SceneName = "PreGame",
-            Mode = LoadSceneMode.Additive
-        });
-        sceneLoader.UnloadSceneAsync("Bootstrap");
+            StartCoroutine(ToPreGame());
+        }
+
+        private IEnumerator ToPreGame()
+        {
+            yield return new WaitForSeconds(delayBeforeLoad);
+
+            sceneLoader.LoadSceneAsync(new()
+            {
+                SceneName = "PreGame",
+                Mode = LoadSceneMode.Additive
+            });
+            sceneLoader.UnloadSceneAsync("Bootstrap");
+        }
     }
 }

@@ -5,6 +5,10 @@ using Zenject;
 
 namespace Infrastructure
 {
+    /// <summary>
+    /// Сервис перехода между сценами глобальных состояний
+    /// <see cref="GlobalGameState.Gameplay"/> и <see cref="GlobalGameState.PreGame"/>
+    /// </summary>
     public class SceneService : ServiceBase
     {
         [Inject] private GlobalStateService globalStateService;

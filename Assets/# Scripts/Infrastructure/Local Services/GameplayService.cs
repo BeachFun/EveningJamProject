@@ -1,11 +1,13 @@
 ﻿using Core;
 using Infrastructure.Abstactions;
-using UnityEngine.SceneManagement;
 using Zenject;
 using R3;
 
 namespace Infrastructure
 {
+    /// <summary>
+    /// Локальный сервис для управления состоянием игры во время игры
+    /// </summary>
     public class GameplayService : ServiceBase, IGameService
     {
         [Inject] private GameStateService gameStateService;
@@ -14,6 +16,7 @@ namespace Infrastructure
 
         private GameState stateBeforePause = GameState.FreeRoam;
         private GameState stateBeforeSensors = GameState.FreeRoam;
+
 
         #region [Методы] Инициализация и запуск
 

@@ -3,6 +3,12 @@ using UnityEngine;
 
 namespace Infrastructure
 {
+    /// <summary>
+    /// Сервис для GUI-аудиосистемы
+    /// </summary>
+    /// <remarks>
+    /// Следует использовать в связке с компонентом <see cref="UIAudioTrigger"/>
+    /// </remarks>
     public class AudioService : ServiceBase
     {
         [Header("Settings")]
@@ -12,6 +18,7 @@ namespace Infrastructure
         [SerializeField] private AudioSource audioSourceUI;
 
         private SoundEffectUI currentEffectUI;
+
 
         #region [Методы] Инициализация и запуск
 
@@ -24,6 +31,7 @@ namespace Infrastructure
         }
 
         #endregion
+
 
         public void PlayEffectUI(SoundEffectUI effect)
         {

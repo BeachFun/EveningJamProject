@@ -1,13 +1,16 @@
+using Core;
 using UnityEngine;
 using R3;
-using Core;
 using VInspector;
 
 namespace Infrastructure
 {
     /// <summary>
-    /// Сервис глобального состояния игры
+    /// Сервис, предназначенный для изменния глобального состояния
     /// </summary>
+    /// <remarks>
+    /// На изменения значения можно подписаться
+    /// </remarks>
     public class GlobalStateService : ServiceBase
     {
         [ShowInInspector]

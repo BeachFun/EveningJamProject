@@ -1,11 +1,14 @@
-﻿using UnityEngine;
+﻿using Core;
+using UnityEngine;
 using UnityEngine.Audio;
-using R3;
-using Core;
 using Zenject;
+using R3;
 
 namespace Infrastructure
 {
+    /// <summary>
+    /// Сервис для настройки игры с возможностью чтения настроек
+    /// </summary>
     public class SettingService : ServiceBase
     {
         [Header("Audio Settings")]
@@ -27,19 +30,19 @@ namespace Infrastructure
         public override void Startup()
         {
             MasterVolume
-                .Subscribe(x => OnVolumeUpdated("MasterVolume", "MasterVolume", x))
+                .Subscribe(x => VolumeUpdatedHandler("MasterVolume", "MasterVolume", x))
                 .AddTo(this);
 
             MusicVolume
-                .Subscribe(x => OnVolumeUpdated("MusicVolume", "MusicVolume", x))
+                .Subscribe(x => VolumeUpdatedHandler("MusicVolume", "MusicVolume", x))
                 .AddTo(this);
 
             SFXVolume
-                .Subscribe(x => OnVolumeUpdated("SFXVolume", "SFXVolume", x))
+                .Subscribe(x => VolumeUpdatedHandler("SFXVolume", "SFXVolume", x))
                 .AddTo(this);
 
             VoiceVolume
-                .Subscribe(x => OnVolumeUpdated("VoiceVolume", "VoiceVolume", x))
+                .Subscribe(x => VolumeUpdatedHandler("VoiceVolume", "VoiceVolume", x))
                 .AddTo(this);
 
             this.status.Value = LifecycleState.Started;
@@ -59,7 +62,7 @@ namespace Infrastructure
         }
 
 
-        private void OnVolumeUpdated(string mixerParameter, string prefsParameter, float value)
+        private void VolumeUpdatedHandler(string mixerParameter, string prefsParameter, float value)
         {
             _mixer.SetFloat(mixerParameter, ToLinear(value));
 

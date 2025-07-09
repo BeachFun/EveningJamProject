@@ -1,8 +1,11 @@
 ﻿using Infrastructure.Abstactions;
 using UnityEngine;
-using Zenject;
 using UnityEngine.SceneManagement;
+using Zenject;
 
+/// <summary>
+/// Предназначен для настройки запускаемых сцен в инспекторе Unity при инициализации главной сцены
+/// </summary>
 public class MonoSceneLoader : MonoBehaviour
 {
     [Header("Settings")]

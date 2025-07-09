@@ -1,8 +1,11 @@
-﻿using Cysharp.Threading.Tasks;
-using R3;
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.SceneManagement;
+using R3;
+using Cysharp.Threading.Tasks;
 
+/// <summary>
+/// Сервис для загрузки/выгрузки ресурсов
+/// </summary>
 public class LoadingService
 {
     // TODO: доработать

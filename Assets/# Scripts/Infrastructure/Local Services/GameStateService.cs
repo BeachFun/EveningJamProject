@@ -12,14 +12,14 @@ namespace Infrastructure
 
         public ReadOnlyReactiveProperty<GameState> CurrentGameState => gameState.ToReadOnlyReactiveProperty();
 
+        public static GameStateService Instance { get; private set; } // TODO: Заделать дыру
 
-        public static GameStateService Instance { get; private set; }
 
         #region [Методы] Инициализация и запуск
 
         public override void Startup()
         {
-            gameState.Subscribe(OnGameStateChanged).AddTo(this);
+            gameState.Subscribe(GameStateChangedHandler).AddTo(this);
             this.status.Value = LifecycleState.Started;
 
             Instance = this;
@@ -43,13 +43,19 @@ namespace Infrastructure
             gameState.Value = state;
         }
 
-        private void OnGameStateChanged(GameState state)
+        private void GameStateChangedHandler(GameState state)
         {
             Debug.Log($"[{nameof(GameStateService)}] Game state changed to <b>{state}</b>");
         }
-
     }
 
+    /// <summary>
+    /// Перечисление игровых состояний
+    /// </summary>
+    /// <remarks>
+    /// Для введения нового состояния в игру, следует добавлять состояния в перечисления для
+    /// реализации дальнейшей логики
+    /// </remarks>
     public enum GameState
     {
         None,

@@ -1,15 +1,19 @@
-using R3;
 using Core;
-using UnityEngine;
 using System;
+using UnityEngine;
+using R3;
 
 namespace Infrastructure
 {
-    public class InputService : ServiceBase
+    /// <summary>
+    /// Сервис считывающий ввод пользователя во время игры
+    /// </summary>
+    public class InputService : ServiceBase // TODO: стоит ли делать локальным?
     {
         public ReactiveProperty<bool> EscapeIsDown { get; private set; } = new();
         public Action Interact { get; set; }
         public Action Sensors { get; set; }
+
 
         #region [Методы] Инициализация и запуск
 

@@ -1,17 +1,22 @@
 ﻿using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
+using UnityEngine.Serialization;
 using Zenject;
 
 namespace Infrastructure
 {
+    /// <summary>
+    /// Сервис реализующий динамичную загрузку/выгрузку <see cref="CanvasBase"/>
+    /// </summary>
     public class UIService : MonoBehaviour
     {
-        [SerializeField] private KeyCanvasPair[] _canvasHashTable;
+        [FormerlySerializedAs("_canvasHashTable")]
+        [SerializeField] private KeyCanvasPair[] canvasHashTable;
 
-        [Inject] private DiContainer _container;
+        [Inject] private DiContainer container; // TODO: Реализовать динамичное инжектирование зависимостей
 
-        private Dictionary<string, CanvasBase> _canvases = new();
+        private Dictionary<string, CanvasBase> canvases = new();
 
 
         private void Awake()
@@ -26,7 +31,7 @@ namespace Infrastructure
 
         public void OpenCanvas(string canvasName)
         {
-            var pair = _canvasHashTable.FirstOrDefault(x => x.canvasName == canvasName);
+            var pair = canvasHashTable.FirstOrDefault(x => x.canvasName == canvasName);
 
             if (pair is null)
             {
@@ -52,28 +57,28 @@ namespace Infrastructure
                 return;
             }
             canvas.Show(true);
-            canvas.VisibleUpdated += OnCanvasVisibleUpdatedHandler; // Смысла в отписке от события нет, ведь Сервис UI обязан быть всегда
-            _container.Inject(canvas);
+            canvas.VisibleUpdated += CanvasVisibleUpdatedHandler; // Смысла в отписке от события нет, ведь Сервис UI обязан быть всегда
+            container.Inject(canvas);
 
-            _canvases.Add(canvasName, canvas);
+            canvases.Add(canvasName, canvas);
             print($"Screen {canvasName} открыт");
         }
 
         public void CloseCanvas(string canvasName)
         {
-            if (!_canvases.ContainsKey(canvasName)) return;
+            if (!canvases.ContainsKey(canvasName)) return;
 
-            _canvases[canvasName].Show(false);
+            canvases[canvasName].Show(false);
         }
 
-        private void OnCanvasVisibleUpdatedHandler(CanvasBase canvas, bool isShow)
+        private void CanvasVisibleUpdatedHandler(CanvasBase canvas, bool isShow)
         {
             if (isShow) return;
 
-            string key = _canvases.FirstOrDefault(kv => kv.Value == canvas).Key;
+            string key = canvases.FirstOrDefault(kv => kv.Value == canvas).Key;
             if (key != null)
             {
-                _canvases.Remove(key);
+                canvases.Remove(key);
                 Destroy(canvas.gameObject);
             }
         }

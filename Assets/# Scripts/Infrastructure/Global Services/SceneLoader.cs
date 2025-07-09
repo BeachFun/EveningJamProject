@@ -1,15 +1,18 @@
 ﻿using Infrastructure.Abstactions;
 using UnityEngine;
 using UnityEngine.SceneManagement;
-using Cysharp.Threading.Tasks;
-using R3;
 using Zenject;
+using R3;
+using Cysharp.Threading.Tasks;
 
 namespace Infrastructure
 {
+    /// <summary>
+    /// Предназначен для ассинхронной загрузки/выгрузки сцен с возможностью индикации загрузки
+    /// </summary>
     public class SceneLoader : ISceneLoader
     {
-        [Inject] private GlobalStateService _stateService;
+        [Inject] private GlobalStateService stateService;
 
         private readonly ReactiveProperty<SceneLoaderState> state = new();
         private readonly ReactiveProperty<float> progress = new();

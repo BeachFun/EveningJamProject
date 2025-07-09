@@ -1,12 +1,15 @@
 using UnityEngine;
-using UnityEngine.UI;
-using UnityEngine.EventSystems;
 using UnityEngine.Events;
-using TMPro;
+using UnityEngine.EventSystems;
+using UnityEngine.UI;
 using R3;
+using TMPro;
 
-namespace Presentation
+namespace Presentation.Elements
 {
+    /// <summary>
+    /// Компонент прикрепляемый к кнопке (может быть что угодно) для переключения вкладок по нажатию на нее
+    /// </summary>
     [AddComponentMenu("UI/Tabs/Tab Button")]
     public class TabButton : MonoBehaviour, IPointerClickHandler
     {
@@ -17,11 +20,10 @@ namespace Presentation
         [SerializeField] private UnityEvent onSelected;
         [SerializeField] private UnityEvent onDeselected;
 
-        internal readonly Subject<int> OnClick = new(); // проблема инкапсуляции, но она не критичная
-
+        internal Subject<int> OnClick { get; private set; } = new(); // проблема инкапсуляции, но она не критичная
+        public int TabIndex { get; set; }
         public Image Background => background;
         public TMP_Text Caption => textCaption;
-        public int TabIndex { get; set; }
 
 
         public void SetSelected(bool isSelected)

@@ -1,97 +1,108 @@
-﻿using Game;
+﻿using Gameplay;
 using Infrastructure;
-using R3;
-using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 using Zenject;
+using R3;
+using TMPro;
 
-public class SensorScreen : ScreenBase
+namespace Presentation.Screens
 {
-    [Header("Settings")]
-    [SerializeField] private Color inactiveColor = Color.white;
-    [SerializeField] private Color activeColor = Color.green;
-    [Header("Bindings")]
-    [SerializeField] private TMP_Text textCenterHint;
-    [SerializeField] private Image zombieBtn;
-    [SerializeField] private Image auditoryBtn;
-    [SerializeField] private Image powerBtn;
-
-    [Inject] private GameStateService gameStateService;
-    [Inject] private SensorManager sensorManager;
-    [Inject] private ZombieSensor zombieSensor;
-    [Inject] private AuditorySensor auditorySensor;
-    [Inject] private PowerSensor powerSensor;
-
-    protected override void Awake()
+    /// <summary>
+    /// Отвечает за отображение пользовательского интерфейса экрана выбора сенсоров
+    /// </summary>
+    /// Является самостоятельным и включается при изменении состояния игры
+    /// на <see cref="GameState.SensorAdaptive"/>.
+    /// Зависит от <see cref="GameStateService"/>, <see cref="SensorManager"/> и от изменений состояний сенсоров
+    /// <see cref="ZombieSensor"/>, <see cref="AuditorySensor"/> и <see cref="PowerSensor"/>
+    /// </remarks>
+    public class SensorScreen : ScreenBase
     {
-        base.Awake();
+        [Header("Settings")]
+        [SerializeField] private Color inactiveColor = Color.white;
+        [SerializeField] private Color activeColor = Color.green;
+        [Header("Bindings")]
+        [SerializeField] private TMP_Text textCenterHint;
+        [SerializeField] private Image zombieBtn;
+        [SerializeField] private Image auditoryBtn;
+        [SerializeField] private Image powerBtn;
 
-        zombieSensor.State
-            .Subscribe(state => UpdateColor(zombieBtn, state == ZombieSensorState.XRay))
-            .AddTo(this);
+        [Inject] private GameStateService gameStateService;
+        [Inject] private SensorManager sensorManager;
+        [Inject] private ZombieSensor zombieSensor;
+        [Inject] private AuditorySensor auditorySensor;
+        [Inject] private PowerSensor powerSensor;
 
-        auditorySensor.State
-            .Subscribe(state => UpdateColor(auditoryBtn, state == AuditorySensorState.Heared))
-            .AddTo(this);
+        protected override void Awake()
+        {
+            base.Awake();
 
-        powerSensor.State
-            .Subscribe(state => UpdateColor(powerBtn, state == PowerState.Strong))
-            .AddTo(this);
+            zombieSensor.State
+                .Subscribe(state => UpdateColor(zombieBtn, state == ZombieSensorState.XRay))
+                .AddTo(this);
 
-        sensorManager.currentActiveSensor
-            .Subscribe(sensor =>
-            {
-                if (sensor == SensorType.None)
-                    textCenterHint.text = "Выберите сенсор";
-                else
-                    textCenterHint.text = "Сбросить";
-            })
-            .AddTo(this);
+            auditorySensor.State
+                .Subscribe(state => UpdateColor(auditoryBtn, state == AuditorySensorState.Heared))
+                .AddTo(this);
 
-        gameStateService.CurrentGameState
-            .Subscribe(state => Show(state == GameState.SensorAdaptive))
-            .AddTo(this);
-    }
+            powerSensor.State
+                .Subscribe(state => UpdateColor(powerBtn, state == PowerState.Strong))
+                .AddTo(this);
 
-    public void ResetSensors()
-    {
-        sensorManager?.ResetSensors();
-        CloseScreen();
-    }
+            sensorManager.currentActiveSensor
+                .Subscribe(sensor =>
+                {
+                    if (sensor == SensorType.None)
+                        textCenterHint.text = "Выберите сенсор";
+                    else
+                        textCenterHint.text = "Сбросить";
+                })
+                .AddTo(this);
 
-    public void CloseScreen()
-    {
-        Show(false);
-        gameStateService.ChangeGameState(GameState.FreeRoam);
-    }
+            gameStateService.CurrentGameState
+                .Subscribe(state => Show(state == GameState.SensorAdaptive))
+                .AddTo(this);
+        }
 
-    private void UpdateColor(Image image, bool isActive)
-    {
-        if (isActive)
-            image.color = activeColor;
-        else
-            image.color = inactiveColor;
-    }
+        public void ResetSensors()
+        {
+            sensorManager?.ResetSensors();
+            CloseScreen();
+        }
 
-    public void ActivateZombieSensor()
-    {
-        sensorManager?.ResetSensors();
-        sensorManager?.Activate(SensorType.ZombieSensor);
-        CloseScreen();
-    }
+        public void CloseScreen()
+        {
+            Show(false);
+            gameStateService.ChangeGameState(GameState.FreeRoam);
+        }
 
-    public void ActivateAuditorySensor()
-    {
-        sensorManager?.ResetSensors();
-        sensorManager?.Activate(SensorType.AuditorySensor);
-        CloseScreen();
-    }
+        public void ActivateZombieSensor()
+        {
+            sensorManager?.ResetSensors();
+            sensorManager?.Activate(SensorType.ZombieSensor);
+            CloseScreen();
+        }
 
-    public void ActivatePowerSensor()
-    {
-        sensorManager?.ResetSensors();
-        sensorManager?.Activate(SensorType.PowerSensor);
-        CloseScreen();
+        public void ActivateAuditorySensor()
+        {
+            sensorManager?.ResetSensors();
+            sensorManager?.Activate(SensorType.AuditorySensor);
+            CloseScreen();
+        }
+
+        public void ActivatePowerSensor()
+        {
+            sensorManager?.ResetSensors();
+            sensorManager?.Activate(SensorType.PowerSensor);
+            CloseScreen();
+        }
+
+        private void UpdateColor(Image image, bool isActive)
+        {
+            if (isActive)
+                image.color = activeColor;
+            else
+                image.color = inactiveColor;
+        }
     }
 }

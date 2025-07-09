@@ -52,7 +52,7 @@ namespace Infrastructure
                 return;
             }
             canvas.Show(true);
-            canvas.OnVisibleUpdated += OnCanvasVisibleUpdatedHandler; // Смысла в отписке от события нет, ведь Сервис UI обязан быть всегда
+            canvas.VisibleUpdated += OnCanvasVisibleUpdatedHandler; // Смысла в отписке от события нет, ведь Сервис UI обязан быть всегда
             _container.Inject(canvas);
 
             _canvases.Add(canvasName, canvas);

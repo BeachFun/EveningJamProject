@@ -1,46 +1,56 @@
-﻿using FriendNote.UI;
-using TMPro;
+﻿using Core.Presentation;
+using Presentation.Elements;
 using UnityEngine;
+using UnityEngine.Serialization;
+using TMPro;
 
-public class LoadingScreen : ScreenBase, IDataUpdatable<float>
+namespace Presentation.Screens
 {
-    [Header("Settings")]
-    [SerializeField] private string ConfirmLabel;
-    [Header("Bindings")]
-    [SerializeField] private GameObject progressLogo;
-    [SerializeField] private ProgressBar progressBar;
-    [SerializeField] private TMP_Text textNeedConfirm;
-
-
-    protected override void Awake()
-    {
-        base.Awake();
-        textNeedConfirm?.SetText(ConfirmLabel);
-    }
-
-    private void Start()
-    {
-        progressBar?.Refresh();
-
-        progressLogo?.gameObject.SetActive(true);
-        textNeedConfirm?.gameObject.SetActive(false);
-    }
-
-    private void OnEnable() => ShowConfirmLabel(false);
-    private void OnDisable() => ShowConfirmLabel(false);
-
-
-    public void UpdateData(float data)
-    {
-        progressBar?.UpdateData(data);
-    }
-
     /// <summary>
-    /// Переключение бара загрузки на надпись о подтверждении
+    /// Отвечает за отображение пользовательского интерфейса экрана загрузки
     /// </summary>
-    public void ShowConfirmLabel(bool isShow)
+    /// <remarks>
+    /// Является самодостаточным. Можно использовать другими классами.
+    /// </remarks>
+    public class LoadingScreen : ScreenBase, IDataUpdatable<float>
     {
-        progressLogo?.gameObject.SetActive(!isShow);
-        textNeedConfirm?.gameObject.SetActive(isShow);
+        [Header("Settings")]
+        [FormerlySerializedAs("ConfirmLabel")]
+        [SerializeField] private string сonfirmLabel;
+        [Header("Bindings")]
+        [SerializeField] private GameObject progressLogo;
+        [SerializeField] private ProgressBar progressBar;
+        [SerializeField] private TMP_Text textNeedConfirm;
+
+        protected override void Awake()
+        {
+            base.Awake();
+            textNeedConfirm?.SetText(сonfirmLabel);
+        }
+
+        private void Start()
+        {
+            progressBar?.Refresh();
+
+            progressLogo?.gameObject.SetActive(true);
+            textNeedConfirm?.gameObject.SetActive(false);
+        }
+
+        private void OnEnable() => ShowConfirmLabel(false);
+        private void OnDisable() => ShowConfirmLabel(false);
+
+        public void UpdateData(float data)
+        {
+            progressBar?.UpdateData(data);
+        }
+
+        /// <summary>
+        /// Переключение бара загрузки на надпись о подтверждении
+        /// </summary>
+        public void ShowConfirmLabel(bool isShow)
+        {
+            progressLogo?.gameObject.SetActive(!isShow);
+            textNeedConfirm?.gameObject.SetActive(isShow);
+        }
     }
 }

@@ -1,5 +1,5 @@
 ﻿using Zenject;
-using Game;
+using Gameplay;
 using UnityEngine;
 
 public class PlayerSkills : MonoBehaviour

@@ -1,6 +1,6 @@
 ﻿using R3;
 
-namespace Game
+namespace Gameplay
 {
     public class AuditorySensor : Sensor
     {

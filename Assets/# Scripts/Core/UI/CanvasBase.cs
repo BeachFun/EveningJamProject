@@ -1,18 +1,24 @@
 ﻿using System;
 using UnityEngine;
 
+/// <summary>
+/// Базовый класс для всех Canvas
+/// </summary>
+/// <remarks>
+/// Имеет возможность скрывать/раскрывать Canvas через SetActive(bool)
+/// и публичное событие <see cref="VisibleUpdated"/>
+/// </remarks>
 public class CanvasBase : MonoBehaviour, IScreen<CanvasBase>
 {
     public bool IsVisible { get; private set; } = true;
 
-    public event Action<CanvasBase, bool> OnVisibleUpdated;
-
+    public event Action<CanvasBase, bool> VisibleUpdated;
 
     public void Show(bool isShow)
     {
         IsVisible = isShow;
         this.gameObject.SetActive(isShow);
 
-        OnVisibleUpdated?.Invoke(this, isShow);
+        VisibleUpdated?.Invoke(this, isShow);
     }
 }

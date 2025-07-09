@@ -1,4 +1,4 @@
-﻿namespace FriendNote.UI
+﻿namespace Core.Presentation
 {
     public interface IDataUpdatable
     {

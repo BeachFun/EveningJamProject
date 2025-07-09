@@ -1,4 +1,7 @@
-﻿public class CreditsScreen : ScreenBase
+﻿namespace Presentation.Screens
 {
-    // Здесь можно в будущем загружать/сохранять настройки прокрутки
+    public class CreditsScreen : ScreenBase
+    {
+        // Здесь можно в будущем загружать/сохранять настройки прокрутки
+    }
 }

@@ -1,8 +1,12 @@
+using Core;
 using UnityEngine;
 using R3;
 
-namespace Presentation
+namespace Presentation.Elements
 {
+    /// <summary>
+    /// Компонент управляющий переключением вкладок
+    /// </summary>
     [AddComponentMenu("UI/Tabs/Tab Group")]
     public class TabGroup : MonoBehaviour
     {
@@ -10,7 +14,7 @@ namespace Presentation
         [SerializeField] private Sprite backgroundInactive;
         [SerializeField] private Sprite backgroundActive;
         [Header("Bindgins")]
-        [SerializeField] private Core.KeyValuePair<TabButton, TabView>[] tabButtons;
+        [SerializeField] private KeyValuePair<TabButton, TabView>[] tabButtons;
 
         public int CurrentTabIndex { get; private set; } = -1;
 
@@ -30,7 +34,6 @@ namespace Presentation
         {
             if (tabButtons.Length > 0) SelectTab(0); // Автовыбор первой вкладки
         }
-
 
         public void SelectTab(int index)
         {

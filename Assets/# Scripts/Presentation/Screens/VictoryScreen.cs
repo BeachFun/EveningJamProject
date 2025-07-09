@@ -2,30 +2,38 @@
 using Zenject;
 using R3;
 
-public class VictoryScreen : ScreenBase
+namespace Presentation.Screens
 {
-    [Inject] private IGameService gameService;
-    [Inject] private GameoverManager gameoverManager;
-
-    protected override void Awake()
+    /// <summary>
+    /// Отвечает за отображение пользовательского интерфейса экрана выигрыша
+    /// </summary>
+    /// <remarks>
+    /// Является самостоятельным и включается при изменении состояния игры
+    /// на <see cref="GameState.Win"/>.
+    /// Зависит от <see cref="IGameService"/> и <see cref="GameoverManager"/>
+    /// </remarks>
+    public class VictoryScreen : ScreenBase
     {
-        base.Awake();
+        [Inject] private IGameService gameService;
+        [Inject] private GameoverManager gameoverManager;
 
-        GameServicesInstaller.DiContainer.Inject(this); // TODO: заделать дыру
+        protected override void Awake()
+        {
+            base.Awake();
 
-        gameoverManager.State
-            .Subscribe(state =>
-            {
-                if (state == GameoverState.Win)
+            GameServicesInstaller.DiContainer.Inject(this); // TODO: заделать дыру
+
+            gameoverManager.State
+                .Subscribe(state =>
                 {
-                    Show(true);
-                }
-            })
-            .AddTo(this);
-    }
+                    if (state == GameoverState.Win) Show(true);
+                })
+                .AddTo(this);
+        }
 
-    public void Exit()
-    {
-        gameService?.Exit();
+        public void Exit()
+        {
+            gameService?.Exit();
+        }
     }
 }

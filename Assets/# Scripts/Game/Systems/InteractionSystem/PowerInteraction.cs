@@ -1,4 +1,4 @@
-﻿using Game;
+﻿using Gameplay;
 using Zenject;
 
 public class PowerInteraction : SingleStateInteraction

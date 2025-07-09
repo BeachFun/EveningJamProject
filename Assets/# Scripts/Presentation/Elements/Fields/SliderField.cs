@@ -2,8 +2,13 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
-namespace Presentation
+namespace Presentation.Elements
 {
+    /// <summary>
+    /// UI-компонент, объединяющий слайдер, поле ввода и кнопки увеличения/уменьшения.
+    /// Позволяет изменять значение слайдера вручную или с помощью кнопок, 
+    /// автоматически синхронизируя все элементы между собой.
+    /// </summary>
     public class SliderField : MonoBehaviour
     {
         [Header("Settings")]
@@ -14,13 +19,12 @@ namespace Presentation
         [SerializeField] private Button buttonDecrease;
         [SerializeField] private TMP_InputField inputField;
 
-
         private void Awake()
         {
-            slider.onValueChanged.AddListener(OnSliderValueChanged);
+            slider.onValueChanged.AddListener(SliderValueChangedHandler);
             buttonIncrease.onClick.AddListener(Increase);
             buttonDecrease.onClick.AddListener(Decrease);
-            inputField.onSubmit.AddListener(OnTextInput);
+            inputField.onSubmit.AddListener(TextInputHandler);
         }
 
         private void Start()
@@ -30,28 +34,10 @@ namespace Presentation
 
         private void OnDestroy()
         {
-            slider.onValueChanged.RemoveListener(OnSliderValueChanged);
+            slider.onValueChanged.RemoveListener(SliderValueChangedHandler);
             buttonIncrease.onClick.RemoveListener(Increase);
             buttonDecrease.onClick.RemoveListener(Decrease);
-            inputField.onSubmit.RemoveListener(OnTextInput);
-        }
-
-
-        private void OnSliderValueChanged(float newValue)
-        {
-            inputField.text = FormatNumber(newValue);
-        }
-
-        private void OnTextInput(string text)
-        {
-            if (float.TryParse(text, out float newValue))
-            {
-                slider.value = newValue;
-            }
-            else
-            {
-                inputField.text = FormatNumber(slider.value);
-            }
+            inputField.onSubmit.RemoveListener(TextInputHandler);
         }
 
         private void Increase()
@@ -64,8 +50,24 @@ namespace Presentation
             slider.value -= creaseStep;
         }
 
+        private void SliderValueChangedHandler(float newValue)
+        {
+            inputField.text = FormatNumber(newValue);
+        }
 
-        string FormatNumber(float number)
+        private void TextInputHandler(string text)
+        {
+            if (float.TryParse(text, out float newValue))
+            {
+                slider.value = newValue;
+            }
+            else
+            {
+                inputField.text = FormatNumber(slider.value);
+            }
+        }
+
+        private string FormatNumber(float number)
         {
             if (number % 1 == 0)
                 return number.ToString();

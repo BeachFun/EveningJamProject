@@ -4,7 +4,7 @@ using UnityEngine;
 using UnityEngine.Events;
 using Zenject;
 using R3;
-using Game;
+using Gameplay;
 
 [RequireComponent(typeof(FirstPersonController))]
 public class Player : MonoBehaviour, IKillable

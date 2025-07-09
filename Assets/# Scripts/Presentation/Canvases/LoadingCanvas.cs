@@ -1,32 +1,36 @@
-﻿using Zenject;
-using R3;
+﻿using Presentation.Screens;
 using UnityEngine;
+using Zenject;
+using R3;
 
-/// <summary>
-/// Менеджер управления загрузкой
-/// </summary>
-public class LoadingCanvas : CanvasBase
+namespace Presentation.Canvases
 {
-    // TODO: доработать
-
-    [Header("Settings")]
-    [SerializeField] private bool dontDestroyOnLoad = true;
-    [Header("Bindings")]
-    [SerializeField] private LoadingScreen screen;
-
-    [Inject] private LoadingService loadingService;
-
-    private void Awake()
+    /// <summary>
+    /// Для экрана загрузки во время загрузки ресурсов
+    /// </summary>
+    public class LoadingCanvas : CanvasBase
     {
-        if (dontDestroyOnLoad)
-            DontDestroyOnLoad(this.gameObject);
+        // TODO: доработать
 
-        loadingService.IsLoading
-            .Subscribe(Show)
-            .AddTo(this);
+        [Header("Settings")]
+        [SerializeField] private bool dontDestroyOnLoad = true;
+        [Header("Bindings")]
+        [SerializeField] private LoadingScreen screen;
 
-        loadingService.Progress
-            .Subscribe(screen.UpdateData)
-            .AddTo(this);
+        [Inject] private LoadingService loadingService;
+
+        private void Awake()
+        {
+            if (dontDestroyOnLoad)
+                DontDestroyOnLoad(this.gameObject);
+
+            loadingService.IsLoading
+                .Subscribe(Show)
+                .AddTo(this);
+
+            loadingService.Progress
+                .Subscribe(screen.UpdateData)
+                .AddTo(this);
+        }
     }
 }

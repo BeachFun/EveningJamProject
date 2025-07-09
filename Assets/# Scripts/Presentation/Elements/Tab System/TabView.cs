@@ -1,7 +1,10 @@
 ﻿using UnityEngine;
 
-namespace Presentation
+namespace Presentation.Elements
 {
+    /// <summary>
+    /// Компонент, прикрепляемый к вкладке для управления ее отображением
+    /// </summary>
     [AddComponentMenu("UI/Tabs/Tab View")]
     public class TabView : MonoBehaviour
     {

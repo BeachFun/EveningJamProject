@@ -1,125 +1,133 @@
-using Game;
 using Infrastructure;
-using R3;
-using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 using Zenject;
-using Core;
+using R3;
+using UnityEngine.Serialization;
 
-public class ArcadeScreen : ScreenBase
+namespace Presentation.Screens
 {
-    [Inject] private ArcadeManager arcadeManager;
-    private Arcade Arcade => arcadeManager.ActiveArcade.Value;
-    [SerializeField] private GameObject _inputPanel;
-    [SerializeField] private GameObject _elementPrefab;
-    [SerializeField] private SerializedDictionary<Arcade.Input, Sprite> _inputImages;
-    private Image[] _inputElementsImage;
-    private RectTransform[] _inputElementsRect;
-
-    [Inject] private GameStateService gameStateService;
-    protected override void Awake()
+    /// <summary>
+    /// Отвечает за отображение пользовательского интерфейса экрана аркадного автомата
+    /// </summary>
+    /// <remarks>
+    /// Является самостоятельным и включается при изменении состояния игры
+    /// на <see cref="GameState.Arcade"/>.
+    /// Зависит от <see cref="ArcadeManager"/> и <see cref="GameStateService"/>
+    /// </remarks>
+    public class ArcadeScreen : ScreenBase
     {
-        GameManagersInstaller.DiContainer.Inject(this);
-        base.Awake();
-        arcadeManager.ActiveArcade.Subscribe(
-            arcade => ConnectArcade(arcade)
-        ).AddTo(this);
-        
+        [FormerlySerializedAs("_inputPanel")]
+        [SerializeField] private GameObject inputPanel;
+        [FormerlySerializedAs("_elementPrefab")]
+        [SerializeField] private GameObject elementPrefab;
+        [FormerlySerializedAs("_inputImages")]
+        [SerializeField] private SerializedDictionary<Arcade.Input, Sprite> inputImages;
 
-        gameStateService.CurrentGameState.Subscribe(
-            state => Show(state == GameState.Arcade)
-        ).AddTo(this);
-    }
+        private Image[] inputElementsImage;
+        private RectTransform[] inputElementsRect;
 
-    void Start()
-    {
-        if (Arcade != null) ConnectArcade(Arcade);
-    }
+        [Inject] private GameStateService gameStateService;
+        [Inject] private ArcadeManager arcadeManager;
 
-    void ConnectArcade(Arcade arcade)
-    {
-        _inputElementsImage = new Image[arcade.CodeLenght];
-        _inputElementsRect = new RectTransform[arcade.CodeLenght];
-        foreach (Transform element in _inputPanel.transform)
+        private Arcade Arcade => arcadeManager.ActiveArcade.Value;
+
+
+        protected override void Awake()
         {
-            Destroy(element.gameObject);
-        }
-        for (int i = 0; i < arcade.CodeLenght; i++)
-        {
-            GameObject element = Instantiate(_elementPrefab, _inputPanel.transform);
-            _inputElementsImage[i] = element.GetComponent<Image>();
-            _inputElementsImage[i].sprite = null;
-            _inputElementsImage[i].color = new Color(1, 1, 1, 0);
-            _inputElementsRect[i] = element.GetComponent<RectTransform>();
+            GameManagersInstaller.DiContainer.Inject(this); // TODO: заделать дыру
+
+            base.Awake();
+
+            arcadeManager.ActiveArcade
+                .Subscribe(arcade => ConnectArcade(arcade))
+                .AddTo(this);
+
+            gameStateService.CurrentGameState
+                .Subscribe(state => Show(state == GameState.Arcade))
+                .AddTo(this);
         }
 
-        if (arcade != null) Arcade.UserInput.Subscribe(
-                userInput => UpdateInput(userInput)
-            ).AddTo(this);
-    }
-
-    public void CloseScreen()
-    {
-        Show(false);
-        Arcade.Reset();
-        gameStateService.ChangeGameState(GameState.FreeRoam);
-    }
-
-    private void UpdateInput(Arcade.Input[] input)
-    {
-        for (int i = 0; i < input.Length; i++)
+        void Start()
         {
-            // if (input[i] == Arcade.Input.None)
-            // {
-            //     _inputElementsImage[i].sprite = null;
-            //     _inputElementsImage[i].color = new Color(1, 1, 1, 0);
-            // }
-            // else
-            // {
-                Vector2 savedSize = _inputElementsRect[i].sizeDelta;
-                _inputElementsImage[i].sprite = _inputImages[input[i]];
-                _inputElementsImage[i].color = new Color(1, 1, 1, 1);
-                _inputElementsRect[i].sizeDelta = savedSize;
-            // }
+            if (Arcade != null) ConnectArcade(Arcade);
         }
-    }
 
-    public void Input(Arcade.Input input)
-    {
-        Arcade.InputElement(input);
-        UpdateInput(Arcade.UserInput.Value);
-    }
-    
-    public void InputUp()
-    {
-        Input(Arcade.Input.Up);
-    }
-    public void InputDown()
-    {
-        Input(Arcade.Input.Down);
-    }
-    public void InputLeft()
-    {
-        Input(Arcade.Input.Left);
-    }
-    public void InputRight()
-    {
-        Input(Arcade.Input.Right);
-    }
+        public void Reset()
+        {
+            Arcade.Reset();
+        }
 
-    public void Reset()
-    {
-        Arcade.Reset();
-    }
-    public void EraseLast()
-    {
-        Arcade.DeleteLastElement();
-    }
+        public void CloseScreen()
+        {
+            Show(false);
+            Arcade.Reset();
+            gameStateService.ChangeGameState(GameState.FreeRoam);
+        }
 
-    public void Check()
-    {
-        if (Arcade.Check()) CloseScreen();
-        else Reset();
+        public void Input(Arcade.Input input)
+        {
+            Arcade.InputElement(input);
+            UpdateInput(Arcade.UserInput.Value);
+        }
+
+        public void InputUp() => Input(Arcade.Input.Up);
+        public void InputDown() => Input(Arcade.Input.Down);
+        public void InputLeft() => Input(Arcade.Input.Left);
+        public void InputRight() => Input(Arcade.Input.Right);
+
+        public void EraseLast()
+        {
+            Arcade.DeleteLastElement();
+        }
+
+        public void Check()
+        {
+            if (Arcade.Check()) CloseScreen();
+            else Reset();
+        }
+
+        private void ConnectArcade(Arcade arcade)
+        {
+            inputElementsImage = new Image[arcade.CodeLenght];
+            inputElementsRect = new RectTransform[arcade.CodeLenght];
+
+            foreach (Transform element in inputPanel.transform)
+            {
+                Destroy(element.gameObject);
+            }
+
+            for (int i = 0; i < arcade.CodeLenght; i++)
+            {
+                GameObject element = Instantiate(elementPrefab, inputPanel.transform);
+                inputElementsImage[i] = element.GetComponent<Image>();
+                inputElementsImage[i].sprite = null;
+                inputElementsImage[i].color = new Color(1, 1, 1, 0);
+                inputElementsRect[i] = element.GetComponent<RectTransform>();
+            }
+
+            if (arcade != null) Arcade.UserInput
+                .Subscribe(userInput => UpdateInput(userInput))
+                .AddTo(this);
+        }
+
+        private void UpdateInput(Arcade.Input[] input)
+        {
+            for (int i = 0; i < input.Length; i++)
+            {
+                // if (input[i] == Arcade.Input.None)
+                // {
+                //     _inputElementsImage[i].sprite = null;
+                //     _inputElementsImage[i].color = new Color(1, 1, 1, 0);
+                // }
+                // else
+                // {
+                Vector2 savedSize = inputElementsRect[i].sizeDelta;
+                inputElementsImage[i].sprite = inputImages[input[i]];
+                inputElementsImage[i].color = new Color(1, 1, 1, 1);
+                inputElementsRect[i].sizeDelta = savedSize;
+                // }
+            }
+        }
     }
 }

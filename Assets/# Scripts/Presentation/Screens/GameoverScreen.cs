@@ -1,50 +1,61 @@
 ﻿using Infrastructure.Abstactions;
-using R3;
 using UnityEngine;
 using UnityEngine.UI;
 using Zenject;
+using R3;
 
-public class GameoverScreen : ScreenBase
+namespace Presentation.Screens
 {
-    [Header("References")]
-    [SerializeField] private Sprite zombieLosePoster;
-    [SerializeField] private Sprite zombieFoundPoster;
-    [Header("Bindings")]
-    [SerializeField] private Image background;
-
-    [Inject] private IGameService gameService;
-    [Inject] private GameoverManager gameoverManager;
-
-    protected override void Awake()
+    /// <summary>
+    /// Отвечает за отображение пользовательского интерфейса экрана проигрыша
+    /// </summary>
+    /// <remarks>
+    /// Является самостоятельным и включается при изменении состояния игры
+    /// на <see cref="GameState.LoseHunger"/> или <see cref="GameState.LoseDetected"/>.
+    /// Зависит от <see cref="IGameService"/> и <see cref="GameoverManager"/>
+    /// </remarks>
+    public class GameoverScreen : ScreenBase
     {
-        base.Awake();
+        [Header("References")]
+        [SerializeField] private Sprite zombieLosePoster;
+        [SerializeField] private Sprite zombieFoundPoster;
+        [Header("Bindings")]
+        [SerializeField] private Image background;
 
-        GameServicesInstaller.DiContainer.Inject(this); // TODO: заделать дыру
+        [Inject] private IGameService gameService;
+        [Inject] private GameoverManager gameoverManager;
 
-        gameoverManager.State
-            .Subscribe(state =>
-            {
-                if (state == GameoverState.LoseHunger)
+        protected override void Awake()
+        {
+            base.Awake();
+
+            GameServicesInstaller.DiContainer.Inject(this); // TODO: заделать дыру
+
+            gameoverManager.State
+                .Subscribe(state =>
                 {
-                    background.sprite = zombieLosePoster;
-                    Show(true);
-                }
-                if (state == GameoverState.LoseDetected)
-                {
-                    background.sprite = zombieFoundPoster;
-                    Show(true);
-                }
-            })
-            .AddTo(this);
-    }
+                    if (state == GameoverState.LoseHunger)
+                    {
+                        background.sprite = zombieLosePoster;
+                        Show(true);
+                    }
+                    if (state == GameoverState.LoseDetected)
+                    {
+                        background.sprite = zombieFoundPoster;
+                        Show(true);
+                    }
+                })
+                .AddTo(this);
+        }
 
-    public void Restart()
-    {
-        gameService?.Restart();
-    }
+        public void Restart()
+        {
+            gameService?.Restart();
+        }
 
-    public void Exit()
-    {
-        gameService?.Exit();
+        public void Exit()
+        {
+            gameService?.Exit();
+        }
     }
 }

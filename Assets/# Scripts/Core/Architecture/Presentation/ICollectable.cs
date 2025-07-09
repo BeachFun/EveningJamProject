@@ -1,4 +1,4 @@
-﻿namespace FriendNote
+﻿namespace Core.Presentation
 {
     public interface ICollectable<T>
     {

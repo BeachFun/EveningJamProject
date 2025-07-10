@@ -1,21 +1,21 @@
-
 using Core;
-using Infrastructure;
 using R3;
-using UnityEngine;
-using Zenject;
 
-public class ArcadeManager : ManagerBase
+namespace Gameplay
 {
-    public ReactiveProperty<Arcade> ActiveArcade { get; private set; } = new ReactiveProperty<Arcade>();
-
-    public void SetActiveArcade(Arcade arcade)
+    public class ArcadeManager : ManagerBase
     {
-        ActiveArcade.Value = arcade;
-    }
+        public ReactiveProperty<Arcade> ActiveArcade { get; private set; }
+            = new ReactiveProperty<Arcade>();
 
-    public override void Startup()
-    {
+        public override void Startup()
+        {
 
+        }
+
+        public void SetActiveArcade(Arcade arcade)
+        {
+            ActiveArcade.Value = arcade;
+        }
     }
 }

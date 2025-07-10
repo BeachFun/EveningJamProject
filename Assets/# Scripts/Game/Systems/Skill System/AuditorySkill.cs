@@ -1,65 +1,67 @@
-﻿using Gameplay;
-using UnityEngine;
+﻿using UnityEngine;
 using Zenject;
 using R3;
 using UnityEngine.Audio;
 
-public class AuditorySkill : SensorSkill
+namespace Gameplay
 {
-    [Inject] private AuditorySensor sensor;
-    [Inject] private AudioMixer mixer;
-
-    private void Awake()
+    public class AuditorySkill : SensorSkill
     {
-        GameManagersInstaller.DiContainer.Inject(this); // TODO: заделать дыру
-    }
+        [Inject] private AuditorySensor sensor;
+        [Inject] private AudioMixer mixer;
 
-    private void Start()
-    {
-        sensor.State
-            .Subscribe(x => OnSensorStateUpdate())
-            .AddTo(this);
-
-        if (sensor.State.CurrentValue == AuditorySensorState.Heared)
-            Activate();
-        else
-            Deactivate();
-    }
-
-
-    public override void Activate()
-    {
-        base.Activate();
-
-        UpdateAuditoryMixer(1f); // 100%
-        UpdateVoiceMixer(1f); // 100%
-    }
-
-    public override void Deactivate()
-    {
-        base.Deactivate();
-
-        UpdateAuditoryMixer(0.2f); // 20%
-        UpdateVoiceMixer(0.05f); // 20%
-    }
-
-    protected override void OnSensorStateUpdate()
-    {
-        switch (sensor.State.CurrentValue)
+        private void Awake()
         {
-            case AuditorySensorState.Heared:
-                Activate();
-                break;
-
-            default: Deactivate(); break;
+            GameManagersInstaller.DiContainer.Inject(this); // TODO: заделать дыру
         }
+
+        private void Start()
+        {
+            sensor.State
+                .Subscribe(x => SensorStateUpdateHandler())
+                .AddTo(this);
+
+            if (sensor.State.CurrentValue == AuditorySensorState.Heared)
+                Activate();
+            else
+                Deactivate();
+        }
+
+
+        public override void Activate()
+        {
+            base.Activate();
+
+            UpdateAuditoryMixer(1f); // 100%
+            UpdateVoiceMixer(1f); // 100%
+        }
+
+        public override void Deactivate()
+        {
+            base.Deactivate();
+
+            UpdateAuditoryMixer(0.2f); // 20%
+            UpdateVoiceMixer(0.05f); // 20%
+        }
+
+        protected override void SensorStateUpdateHandler()
+        {
+            switch (sensor.State.CurrentValue)
+            {
+                case AuditorySensorState.Heared:
+                    Activate();
+                    break;
+
+                default: Deactivate(); break;
+            }
+        }
+
+        private void UpdateAuditoryMixer(float value) =>
+            mixer.SetFloat("AuditoryVolume", ToLinear(value));
+
+        private void UpdateVoiceMixer(float value) =>
+            mixer.SetFloat("NPCVoiceVolume", ToLinear(value));
+
+        private float ToLinear(float volume) => Mathf.Approximately(volume, 0f) ? -80f : 20f * Mathf.Log10(volume);
     }
-
-    private void UpdateAuditoryMixer(float value) =>
-        mixer.SetFloat("AuditoryVolume", ToLinear(value));
-
-    private void UpdateVoiceMixer(float value) =>
-        mixer.SetFloat("NPCVoiceVolume", ToLinear(value));
-
-    private float ToLinear(float volume) => Mathf.Approximately(volume, 0f) ? -80f : 20f * Mathf.Log10(volume);
 }

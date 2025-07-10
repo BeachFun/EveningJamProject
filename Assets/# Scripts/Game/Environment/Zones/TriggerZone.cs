@@ -1,27 +1,30 @@
 ﻿using UnityEngine;
 using UnityEngine.Events;
 
-[RequireComponent(typeof(Collider))]
-public class TriggerZone : MonoBehaviour
+namespace Gameplay
 {
-    [Tooltip("Действие при входе в зону")]
-    public UnityEvent actionOnEnter;
-    [Tooltip("Действие при выходе из зоны")]
-    public UnityEvent actionOnExit;
-
-    public void OnTriggerEnter(Collider other)
+    [RequireComponent(typeof(Collider))]
+    public class TriggerZone : MonoBehaviour
     {
-        if (other.gameObject.CompareTag("Player"))
+        [Tooltip("Действие при входе в зону")]
+        public UnityEvent actionOnEnter;
+        [Tooltip("Действие при выходе из зоны")]
+        public UnityEvent actionOnExit;
+
+        public void OnTriggerEnter(Collider other)
         {
-            actionOnEnter.Invoke();
+            if (other.gameObject.CompareTag("Player"))
+            {
+                actionOnEnter.Invoke();
+            }
         }
-    }
 
-    public void OnTriggerExit(Collider other)
-    {
-        if (other.gameObject.CompareTag("Player"))
+        public void OnTriggerExit(Collider other)
         {
-            actionOnExit.Invoke();
+            if (other.gameObject.CompareTag("Player"))
+            {
+                actionOnExit.Invoke();
+            }
         }
     }
 }

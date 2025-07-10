@@ -1,20 +1,22 @@
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.Serialization;
 
-public class SingleStateInteraction : Interaction
+namespace Gameplay
 {
-    [SerializeField] private string _hint;
-
-
-    [Header("Actions")]
-    [SerializeField] private UnityEvent OnInteract;
-
-    public override string Hint => _hint;
-
-    public override void Interact()
+    public class SingleStateInteraction : Interaction
     {
-        OnInteract.Invoke();
-        base.Interact();
-    }
+        [FormerlySerializedAs("_hint")]
+        [SerializeField] private string hint;
+        [Header("Actions")]
+        [SerializeField] private UnityEvent OnInteract;
 
+        public override string Hint => hint;
+
+        public override void Interact()
+        {
+            OnInteract.Invoke();
+            base.Interact();
+        }
+    }
 }

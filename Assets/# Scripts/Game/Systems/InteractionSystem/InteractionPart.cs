@@ -1,19 +1,27 @@
+using Gameplay.Abstaction;
 using UnityEngine;
-public class InteractionPart : MonoBehaviour, IInteraction
+
+namespace Gameplay
 {
-    public Interaction baseInteraction;
-
-    public string Hint => baseInteraction?.Hint;
-
-    public bool IsDeactivated { get => baseInteraction.IsDeactivated; set => baseInteraction.IsDeactivated = value; }
-
-    public void SetHighlight(bool state)
+    public class InteractionPart : MonoBehaviour, IInteraction
     {
-        baseInteraction.SetHighlight(state);
-    }
+        [SerializeField] private Interaction baseInteraction;
 
-    public void Interact()
-    {
-        baseInteraction.Interact();
+        public string Hint => baseInteraction?.Hint;
+        public bool IsDeactivated
+        {
+            get => baseInteraction.IsDeactivated;
+            set => baseInteraction.IsDeactivated = value;
+        }
+
+        public void SetHighlight(bool state)
+        {
+            baseInteraction.SetHighlight(state);
+        }
+
+        public void Interact()
+        {
+            baseInteraction.Interact();
+        }
     }
 }

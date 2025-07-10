@@ -1,4 +1,7 @@
-﻿public class EnemyMove : CharacterComponent
+﻿namespace Gameplay
 {
+    public class EnemyMove : CharacterComponent
+    {
 
+    }
 }

@@ -1,15 +1,18 @@
 using UnityEngine;
 
-public class FenceDoor : MonoBehaviour
+namespace Gameplay
 {
-    [SerializeField] private DoubleStateINteraction interaction;
+    public class FenceDoor : MonoBehaviour
+    {
+        [SerializeField] private DoubleStateINteraction interaction;
 
-    public void Lock()
-    {
-        interaction.IsDeactivated = true;
-    }
-    public void UnLock()
-    {
-        interaction.IsDeactivated = false;
+        public void Lock()
+        {
+            interaction.IsDeactivated = true;
+        }
+        public void UnLock()
+        {
+            interaction.IsDeactivated = false;
+        }
     }
 }

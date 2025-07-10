@@ -1,15 +1,16 @@
-﻿using UnityEngine;
-using R3;
+﻿using R3;
 
-public class CheckpointManager
+namespace Gameplay
 {
-    private ReactiveProperty<Checkpoint> _currentCheckpoint;
-
-    public ReactiveProperty<Checkpoint> CurrentCheckpoint => _currentCheckpoint;
-
-
-    public void SwapCheckpoint(Checkpoint point)
+    public class CheckpointManager
     {
-        _currentCheckpoint.Value = point;
+        private ReactiveProperty<Checkpoint> currentCheckpoint;
+
+        public ReactiveProperty<Checkpoint> CurrentCheckpoint => currentCheckpoint;
+
+        public void SwapCheckpoint(Checkpoint point)
+        {
+            currentCheckpoint.Value = point;
+        }
     }
 }

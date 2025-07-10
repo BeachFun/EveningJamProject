@@ -1,43 +1,46 @@
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.Serialization;
 
-public class DoubleStateINteraction : Interaction
+namespace Gameplay
 {
-    [SerializeField] private string _firstStateHint;
-    [SerializeField] private string _secondStateHint;
-    
-    [Header("Actions")]
-    [SerializeField] private UnityEvent OnFirstStateInteract;
-    [SerializeField] private UnityEvent OnSecondStateInteract;
+    public class DoubleStateINteraction : Interaction
+    {
+        [FormerlySerializedAs("_firstStateHint")]
+        [SerializeField] private string firstStateHint;
+        [FormerlySerializedAs("_secondStateHint")]
+        [SerializeField] private string secondStateHint;
+        [Header("Actions")]
+        [SerializeField] private UnityEvent OnFirstStateInteract;
+        [SerializeField] private UnityEvent OnSecondStateInteract;
+        [SerializeField] private State CurrentState;
 
-
-    [SerializeField] private State CurrentState;
-
-    public override string Hint => CurrentState switch
+        public override string Hint => CurrentState switch
         {
-            State.First => _firstStateHint,
-            State.Second => _secondStateHint,
+            State.First => firstStateHint,
+            State.Second => secondStateHint,
             _ => "null"
         };
 
-    public override void Interact()
-    {
-        if (CurrentState == State.First)
+        public override void Interact()
         {
-            OnFirstStateInteract.Invoke();
-            CurrentState = State.Second;
+            if (CurrentState == State.First)
+            {
+                OnFirstStateInteract.Invoke();
+                CurrentState = State.Second;
+            }
+            else if (CurrentState == State.Second)
+            {
+                OnSecondStateInteract.Invoke();
+                CurrentState = State.First;
+            }
+            base.Interact();
         }
-        else if (CurrentState == State.Second)
-        {
-            OnSecondStateInteract.Invoke();
-            CurrentState = State.First;
-        }
-        base.Interact();
-    }
 
-    private enum State
-    {
-        First,
-        Second
+        private enum State
+        {
+            First,
+            Second
+        }
     }
 }

@@ -15,7 +15,7 @@ namespace Gameplay
 
         public ReactiveProperty<AuditorySensorState> State => state;
 
-        protected override void OnSensorStateUpdate()
+        protected override void SensorStateUpdateHandler()
         {
             if (data.IsLocked.CurrentValue)
             {

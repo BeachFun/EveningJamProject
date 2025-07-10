@@ -1,50 +1,52 @@
-﻿using Gameplay;
-using UnityEngine;
+﻿using UnityEngine;
 using Zenject;
 using R3;
 
-/// <summary>
-/// Позволяет игроку пожирать врагов
-/// </summary>
-[RequireComponent(typeof(Collider))]
-public class HungerSkill : SensorSkill
+namespace Gameplay
 {
-    [Inject] private ZombieSensor sensor;
-    [Inject] private GameoverManager gameoverManager;
-
-
-    private void Awake()
+    /// <summary>
+    /// Позволяет игроку пожирать врагов
+    /// </summary>
+    [RequireComponent(typeof(Collider))]
+    public class HungerSkill : SensorSkill
     {
-        GameManagersInstaller.DiContainer.Inject(this); // TODO: заделать дыру
-    }
+        [Inject] private ZombieSensor sensor;
+        [Inject] private GameoverManager gameoverManager;
 
-    private void Start()
-    {
-        sensor.State
-            .Subscribe(x => OnSensorStateUpdate())
-            .AddTo(this);
-    }
 
-    private void OnTriggerEnter(Collider other)
-    {
-        if (!IsActive) return;
-
-        if (other.CompareTag("Enemy"))
+        private void Awake()
         {
-            gameoverManager.Finish(GameoverState.LoseHunger);
+            GameManagersInstaller.DiContainer.Inject(this); // TODO: заделать дыру
         }
-    }
 
-    protected override void OnSensorStateUpdate()
-    {
-        switch (sensor.State.CurrentValue)
+        private void Start()
         {
-            case ZombieSensorState.XRay:
-            case ZombieSensorState.Hunger:
-                Activate();
-                break;
+            sensor.State
+                .Subscribe(x => SensorStateUpdateHandler())
+                .AddTo(this);
+        }
 
-            default: Deactivate(); break;
+        private void OnTriggerEnter(Collider other)
+        {
+            if (!IsActive) return;
+
+            if (other.CompareTag("Enemy"))
+            {
+                gameoverManager.Finish(GameoverState.LoseHunger);
+            }
+        }
+
+        protected override void SensorStateUpdateHandler()
+        {
+            switch (sensor.State.CurrentValue)
+            {
+                case ZombieSensorState.XRay:
+                case ZombieSensorState.Hunger:
+                    Activate();
+                    break;
+
+                default: Deactivate(); break;
+            }
         }
     }
 }

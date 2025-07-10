@@ -1,20 +1,22 @@
-﻿using Gameplay;
-using Zenject;
+﻿using Zenject;
 
-public class PowerInteraction : SingleStateInteraction
+namespace Gameplay
 {
-    [Inject] private PowerSensor powerSensor;
-
-    private void Awake()
+    public class PowerInteraction : SingleStateInteraction
     {
-        GameManagersInstaller.DiContainer.Inject(this);
-    }
+        [Inject] private PowerSensor powerSensor;
 
-    public override void Interact()
-    {
-        if (powerSensor.State.CurrentValue == PowerState.Strong)
+        private void Awake()
         {
-            base.Interact();
+            GameManagersInstaller.DiContainer.Inject(this); // TODO: Заделать дыру
+        }
+
+        public override void Interact()
+        {
+            if (powerSensor.State.CurrentValue == PowerState.Strong)
+            {
+                base.Interact();
+            }
         }
     }
 }

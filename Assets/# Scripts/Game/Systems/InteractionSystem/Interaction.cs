@@ -1,46 +1,62 @@
-﻿using System.Collections.Generic;
+﻿using Gameplay.Abstaction;
+using System.Collections.Generic;
 using UnityEngine;
-using UnityEngine.Events;
+using UnityEngine.Serialization;
 
-public abstract class Interaction : MonoBehaviour, IInteraction
+namespace Gameplay
 {
-    [Header("Visual Feedback")]
-    [SerializeField] private Material _highlightMaterial;
-    private Dictionary<MeshRenderer, Material> _originalMaterials = new Dictionary<MeshRenderer, Material>();
-    [SerializeField] private MeshRenderer[] _meshes;
-
-    [Header("Settings")]
-    // [SerializeField] private string _hint;
-    [SerializeField] private bool _useMultiply;
-    
-
-    public abstract string Hint { get; }
-
-    [SerializeField] private bool _isDeactivated = false;
-    public bool IsDeactivated { get { return _isDeactivated; } set { _isDeactivated = value; } }
-
-    private void Start()
+    public abstract class Interaction : MonoBehaviour, IInteraction
     {
-        if (_meshes != null)
+        [Header("Visual Feedback")]
+        [FormerlySerializedAs("_highlightMaterial")]
+        [SerializeField] private Material highlightMaterial;
+        [FormerlySerializedAs("_meshes")]
+        [SerializeField] private MeshRenderer[] meshes;
+        [Header("Settings")]
+        [FormerlySerializedAs("_useMultiply")]
+        [SerializeField] private bool useMultiply;
+        [FormerlySerializedAs("_isDeactivated")]
+        [SerializeField] private bool isDeactivated = false;
+
+        private Dictionary<MeshRenderer, Material> originalMaterials
+            = new Dictionary<MeshRenderer, Material>();
+
+        public abstract string Hint { get; }
+        public bool IsDeactivated
         {
-            foreach (MeshRenderer mesh in _meshes) _originalMaterials[mesh] = mesh.material;
+            get => isDeactivated;
+            set => isDeactivated = value;
         }
-    }
 
-    public void SetHighlight(bool state)
-    {
-        if (_meshes == null || IsDeactivated) return;
-        foreach (MeshRenderer mesh in _meshes) mesh.material = state ? _highlightMaterial : _originalMaterials[mesh];
-    }
+        private void Start()
+        {
+            if (meshes != null)
+            {
+                foreach (MeshRenderer mesh in meshes)
+                    originalMaterials[mesh] = mesh.material;
+            }
+        }
 
-    public virtual void Interact()
-    {
-        if (IsDeactivated) return;
+        public void SetHighlight(bool state)
+        {
+            if (meshes == null || IsDeactivated) return;
 
-        Debug.Log($"Interacted with {gameObject.name}");
+            foreach (MeshRenderer mesh in meshes) 
+                mesh.material = state
+                    ? highlightMaterial
+                    : originalMaterials[mesh];
+        }
 
-        foreach (MeshRenderer mesh in _meshes) mesh.material = _originalMaterials[mesh];
+        public virtual void Interact()
+        {
+            if (IsDeactivated) return;
 
-        if (!_useMultiply) IsDeactivated = true;
+            Debug.Log($"Interacted with {gameObject.name}");
+
+            foreach (MeshRenderer mesh in meshes)
+                mesh.material = originalMaterials[mesh];
+
+            if (!useMultiply) IsDeactivated = true;
+        }
     }
 }

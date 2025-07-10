@@ -1,21 +1,26 @@
 ﻿using Core.Gameplay;
 using UnityEngine;
+using UnityEngine.Serialization;
 using Zenject;
 
-public class Checkpoint : MonoBehaviour, IActivatable
+namespace Gameplay
 {
-    [Header("Settings")]
-    [SerializeField] private bool _isUseItOnes = true;
-
-    [Inject] private CheckpointManager _manager;
-
-    private bool _isActivated;
-
-    public void Activate()
+    public class Checkpoint : MonoBehaviour, IActivatable
     {
-        if (_isActivated) return;
+        [Header("Settings")]
+        [FormerlySerializedAs("_isUseItOnes")]
+        [SerializeField] private bool isUseItOnes = true;
 
-        if (_isUseItOnes) _isActivated = true;
-        _manager.SwapCheckpoint(this);
+        [Inject] private CheckpointManager manager;
+
+        private bool isActivated;
+
+        public void Activate()
+        {
+            if (isActivated) return;
+
+            if (isUseItOnes) isActivated = true;
+            manager.SwapCheckpoint(this);
+        }
     }
 }

@@ -1,54 +1,59 @@
-﻿using UnityEngine;
-using R3;
-using Core;
-using Zenject;
+﻿using Core;
 using Infrastructure;
+using UnityEngine;
+using UnityEngine.Serialization;
+using Zenject;
+using R3;
 
-public class TimeManager : ManagerBase
+namespace Gameplay
 {
-    [SerializeField] private ReactiveProperty<float> _elapsedTime = new();
-
-    [Inject] private GameStateService gameStateService;
-
-    public ReactiveProperty<float> ElapsedTime => _elapsedTime;
-    public bool IsPaused { get; private set; }
-
-
-    #region [Методы] Инициализация и запуск
-
-    public override void Startup()
+    public class TimeManager : ManagerBase
     {
-        gameStateService.CurrentGameState
-            .Where(x => x == GameState.Paused)
-            .Subscribe(x => Pause());
+        [FormerlySerializedAs("_elapsedTime")]
+        [SerializeField] private ReactiveProperty<float> elapsedTime = new();
 
-        gameStateService.CurrentGameState
-            .Where(x => x == GameState.FreeRoam)
-            .Subscribe (x => Resume());
+        [Inject] private GameStateService gameStateService;
 
-        this.status.Value = LifecycleState.Started;
-    }
-
-    #endregion
+        public ReactiveProperty<float> ElapsedTime => elapsedTime;
+        public bool IsPaused { get; private set; }
 
 
-    private void FixedUpdate()
-    {
-        if (!IsPaused)
+        #region [Методы] Инициализация и запуск
+
+        public override void Startup()
         {
-            _elapsedTime.Value += Time.fixedDeltaTime;
+            gameStateService.CurrentGameState
+                .Where(x => x == GameState.Paused)
+                .Subscribe(x => Pause());
+
+            gameStateService.CurrentGameState
+                .Where(x => x == GameState.FreeRoam)
+                .Subscribe(x => Resume());
+
+            this.status.Value = LifecycleState.Started;
         }
-    }
 
-    public void Pause()
-    {
-        IsPaused = true;
-        Time.timeScale = 0f;
-    }
+        #endregion
 
-    public void Resume()
-    {
-        IsPaused = false;
-        Time.timeScale = 1f;
+
+        private void FixedUpdate()
+        {
+            if (!IsPaused)
+            {
+                elapsedTime.Value += Time.fixedDeltaTime;
+            }
+        }
+
+        public void Pause()
+        {
+            IsPaused = true;
+            Time.timeScale = 0f;
+        }
+
+        public void Resume()
+        {
+            IsPaused = false;
+            Time.timeScale = 1f;
+        }
     }
 }

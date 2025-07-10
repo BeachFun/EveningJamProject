@@ -1,118 +1,113 @@
 using Infrastructure;
-using R3;
 using UnityEngine;
 using Zenject;
+using R3;
 
-public class Enemy : MonoBehaviour
+namespace Gameplay
 {
-    [Inject] private GameStateService gameStateService;
-
-    private CharacterComponent[] components;
-
-
-    private void Awake()
+    public class Enemy : MonoBehaviour
     {
-        components = GetComponents<CharacterComponent>();
+        [SerializeField] private Animator _animator;
+        //[SerializeField] private Rigidbody _rigidbody;
+        [SerializeField] private float _moveSpeed = 3f;
+        [SerializeField] private float _stoppingDistance = 0.2f;
+        [SerializeField] private float _rotationSpeed = 10f;
+        [SerializeField] private float currentSpeed;
 
-        GameServicesInstaller.DiContainer.Inject(this);
+        [Inject] private GameStateService gameStateService;
 
-        // gameStateService.CurrentGameState
-        //     .Subscribe(state => this.gameObject.SetActive(state == GameState.FreeRoam))
-        //     .AddTo(this);
-    }
+        //private static readonly int IsWalking = Animator.StringToHash("IsWalking");
+        private bool isMoving;
+        private bool isTargetReached = true;
+        private Vector3 targetPosition;
+        private CharacterComponent[] components;
 
-    [SerializeField] private Animator _animator;
-    //[SerializeField] private Rigidbody _rigidbody; // Оставляем для физики, но не используем velocity
-    [SerializeField] private float _moveSpeed = 3f;
-    [SerializeField] private float _stoppingDistance = 0.2f;
-    [SerializeField] private float _rotationSpeed = 10f;
-
-    [SerializeField] private float _currentSpeed;
-    public float Speed
-    {
-        get
+        public float Speed
         {
-            return _currentSpeed;
+            get => currentSpeed;
+            private set
+            {
+                currentSpeed = value;
+                _animator.SetFloat("Speed", value);
+            }
         }
-        private set
+        public bool IsTargetReached
         {
-            _currentSpeed = value;
-            _animator.SetFloat("Speed", value);
+            get => isTargetReached;
+            set => isTargetReached = value;
         }
-    }
 
-    //private static readonly int IsWalking = Animator.StringToHash("IsWalking");
-    private Vector3 _targetPosition;
-    private bool _isTargetReached = true;
-    public bool IsTargetReached
-    {
-        get
+        private void Awake()
         {
-            return _isTargetReached;
+            components = GetComponents<CharacterComponent>();
+
+            GameServicesInstaller.DiContainer.Inject(this);
+
+            gameStateService.CurrentGameState
+                .Subscribe(state =>
+                {
+                    bool isActive = state == GameState.FreeRoam;
+                    this.gameObject.SetActive(isActive);
+                    foreach (var component in components)
+                        if (isActive) component.Activate();
+                        else component.Deactivate();
+                })
+                .AddTo(this);
         }
-        set
+
+        private void Update()
         {
-            _isTargetReached = value;
+            if (!isMoving) return;
+
+            Vector3 direction = (targetPosition - transform.position).normalized;
+            float distance = Vector3.Distance(transform.position, targetPosition);
+
+            // Если враг уже у цели
+            if (distance <= _stoppingDistance)
+            {
+                isTargetReached = true;
+                StopMoving();
+                return;
+            }
+
+            // Плавный поворот в сторону движения
+            if (direction != Vector3.zero)
+            {
+                Quaternion targetRotation = Quaternion.LookRotation(direction);
+                transform.rotation = Quaternion.Slerp(
+                    transform.rotation,
+                    targetRotation,
+                    _rotationSpeed * Time.deltaTime
+                );
+            }
+
+            transform.position += direction * (_moveSpeed * Time.deltaTime);
         }
-    }
-    private bool _isMoving;
 
-    
+        public void MoveTo(Vector3 position)
+        {
+            Debug.Log("MoveTo" + position);
+            isTargetReached = false;
+            targetPosition = position;
+            //_targetPosition.y = transform.position.y;
+            isMoving = true;
+            Speed = _moveSpeed;
+        }
+        public void StopMoving()
+        {
+            isMoving = false;
+            Speed = 0;
 
-    private void Update() // Изменили FixedUpdate на Update для плавности
-    {
-       if (!_isMoving) return;
+            //    if (_rigidbody != null)
+            //    {
+            //        _rigidbody.linearVelocity = Vector3.zero;
+            //        _rigidbody.angularVelocity = Vector3.zero;
+            //    }
+        }
 
-       Vector3 direction = (_targetPosition - transform.position).normalized;
-       float distance = Vector3.Distance(transform.position, _targetPosition);
-
-       // Если враг уже у цели
-       if (distance <= _stoppingDistance)
-       {
-            _isTargetReached = true;
-            StopMoving();
-            return;
-       }
-
-       // Поворот в сторону движения (плавный)
-       if (direction != Vector3.zero)
-       {
-           Quaternion targetRotation = Quaternion.LookRotation(direction);
-           transform.rotation = Quaternion.Slerp(
-               transform.rotation,
-               targetRotation,
-               _rotationSpeed * Time.deltaTime // Time.deltaTime вместо Time.fixedDeltaTime
-           );
-       }
-
-       // Движение через Transform (нефизическое)
-       transform.position += direction * (_moveSpeed * Time.deltaTime);
-    }
-
-    public void MoveTo(Vector3 position)
-    {
-        Debug.Log("MoveTo" + position);
-        _isTargetReached = false;
-       _targetPosition = position;
-    //    _targetPosition.y = transform.position.y; // Игнорируем разницу по высоте
-       _isMoving = true;
-        Speed = _moveSpeed;
-    }
-    public void StopMoving()
-    {
-       _isMoving = false;
-        Speed = 0;
-
-       // Если нужно гарантировать полную остановку (например, для Kinematic Rigidbody)
-    //    if (_rigidbody != null)
-    //    {
-    //        _rigidbody.linearVelocity = Vector3.zero;
-    //        _rigidbody.angularVelocity = Vector3.zero;
-    //    }
-    }
-
-    public void ShowOutline(bool isShow)
-    {
-        // Логика подсветки (например, через Shader или отдельный Mesh)
+        public void ShowOutline(bool isShow)
+        {
+            // Логика подсветки (например, через Shader или отдельный Mesh)
+        }
     }
 }

@@ -1,23 +1,26 @@
 using Core.Gameplay;
 using UnityEngine;
 
-public abstract class Skill : MonoBehaviour, IActivatable, IDeactivable
+namespace Gameplay
 {
-    public bool IsActive { get; protected set; }
-
-    /// <summary>
-    /// Включение/Активация работы скилла
-    /// </summary>
-    public virtual void Activate()
+    public abstract class Skill : MonoBehaviour, IActivatable, IDeactivable
     {
-        IsActive = true;
-    }
+        public bool IsActive { get; protected set; }
 
-    /// <summary>
-    /// Отключение/Деактивация работы скилла
-    /// </summary>
-    public virtual void Deactivate()
-    {
-        IsActive = false;
+        /// <summary>
+        /// Включение/Активация работы скилла
+        /// </summary>
+        public virtual void Activate()
+        {
+            IsActive = true;
+        }
+
+        /// <summary>
+        /// Отключение/Деактивация работы скилла
+        /// </summary>
+        public virtual void Deactivate()
+        {
+            IsActive = false;
+        }
     }
 }

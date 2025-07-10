@@ -15,7 +15,7 @@
             if (data.Level.CurrentValue >= data.MaxLevel.CurrentValue) return false;
             data.Level.Value++;
 
-            OnSensorStateUpdate();
+            SensorStateUpdateHandler();
 
             return true;
         }
@@ -28,7 +28,7 @@
             if (data.Level.CurrentValue <= 0) return false;
             data.Level.Value--;
 
-            OnSensorStateUpdate();
+            SensorStateUpdateHandler();
             return true;
         }
 
@@ -39,7 +39,7 @@
         {
             data.Level.Value = 0;
 
-            OnSensorStateUpdate();
+            SensorStateUpdateHandler();
         }
 
         /// <summary>
@@ -49,13 +49,13 @@
         {
             data.IsLocked.Value = !isActive;
 
-            OnSensorStateUpdate();
+            SensorStateUpdateHandler();
         }
 
 
         /// <summary>
         /// Настройка сенсора после изменения состояния сенсора
         /// </summary>
-        protected abstract void OnSensorStateUpdate();
+        protected abstract void SensorStateUpdateHandler();
     }
 }

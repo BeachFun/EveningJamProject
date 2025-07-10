@@ -1,75 +1,85 @@
+using Infrastructure;
 using System.Linq;
 using UnityEngine;
-using R3;
+using UnityEngine.Serialization;
 using Zenject;
-using Infrastructure;
+using R3;
 
-public class Arcade : MonoBehaviour
+namespace Gameplay
 {
-    [Inject] private GameStateService gameStateService;
-    [Inject] ArcadeManager arcadeManager;
-    [SerializeField] private Input[] _code;
-    [SerializeField] private int _codeLenght;
-    public int CodeLenght => _codeLenght;
-
-    public ReactiveProperty<Input[]> UserInput = new ReactiveProperty<Input[]>();
-    
-    private int currentIndex;
-
-    [SerializeField] private FenceDoor fenceDoor; 
-
-    public void Start()
+    public class Arcade : MonoBehaviour
     {
-        GameServicesInstaller.DiContainer.Inject(this);
-        Reset();
-    }
+        [Header("Settings")]
+        [FormerlySerializedAs("_code")]
+        [SerializeField] private Input[] code;
+        [FormerlySerializedAs("_codeLenght")]
+        [SerializeField] private int codeLength;
+        [SerializeField] private FenceDoor fenceDoor;
 
-    public void Reset()
-    {
-        UserInput.Value = new Input[_codeLenght];
-        currentIndex = 0;
-    }
+        [Inject] private GameStateService gameStateService;
+        [Inject] ArcadeManager arcadeManager;
 
-    public void InputElement(Input input)
-    {
-        if (currentIndex < _codeLenght)
+        private int currentIndex;
+
+        private ReactiveProperty<Input[]> userInput = new ReactiveProperty<Input[]>();
+
+        public int CodeLength => codeLength;
+        private ReadOnlyReactiveProperty<Input[]> UserInput => userInput.ToReadOnlyReactiveProperty();
+
+
+        public void Start()
         {
-            UserInput.Value[currentIndex] = input;
-            currentIndex++;
+            GameServicesInstaller.DiContainer.Inject(this);
+            Reset();
         }
-    }
 
-    public void DeleteLastElement()
-    {
-        if (currentIndex >= 0)
+        public void Reset()
         {
-            UserInput.Value[currentIndex] = Input.None;
-            currentIndex--;
+            userInput.Value = new Input[codeLength];
+            currentIndex = 0;
         }
-    }
-    public bool Check()
-    {
-        if (UserInput.Value.Contains(Input.None)) return false;
-        for (int i = 0; i < _codeLenght; i++)
-        {
-            if (UserInput.Value[i] != _code[i]) return false;
-        }
-        fenceDoor.UnLock();
-        return true;
-    }
 
-    public void Interact()
-    {
-        arcadeManager.SetActiveArcade(this);
-        gameStateService.ChangeGameState(GameState.Arcade);
-    }
-    
-    public enum Input
-    {
-        None,
-        Up,
-        Down,
-        Right,
-        Left
+        public void InputElement(Input input)
+        {
+            if (currentIndex < codeLength)
+            {
+                userInput.Value[currentIndex] = input;
+                currentIndex++;
+            }
+        }
+
+        public void DeleteLastElement()
+        {
+            if (currentIndex >= 0)
+            {
+                userInput.Value[currentIndex] = Input.None;
+                currentIndex--;
+            }
+        }
+        public bool Check()
+        {
+            if (userInput.Value.Contains(Input.None)) return false;
+            for (int i = 0; i < codeLength; i++)
+            {
+                if (userInput.Value[i] != code[i]) return false;
+            }
+            fenceDoor.UnLock();
+            return true;
+        }
+
+        public void Interact()
+        {
+            arcadeManager.SetActiveArcade(this);
+            gameStateService.ChangeGameState(GameState.Arcade);
+        }
+
+        public enum Input
+        {
+            None,
+            Up,
+            Down,
+            Right,
+            Left
+        }
     }
 }

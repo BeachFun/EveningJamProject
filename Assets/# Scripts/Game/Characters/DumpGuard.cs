@@ -1,73 +1,81 @@
 using System.Collections;
 using UnityEngine;
 
-public class DumpGuard : Enemy
+namespace Gameplay
 {
-    [SerializeField] private Vector3 _startPosition;
-    [SerializeField] private Vector3[] _walkPositions;
-    [SerializeField] private Vector3 _restPosition;
-    private int targetPositionIndex;
-    private int positiveMovement = 1;
-    private Coroutine _walkingRoutine;
-    [SerializeField] private State _currentState;
-    public State CurrentState
+    public class DumpGuard : Enemy
     {
-        get { return _currentState; }
-        set
-        {
-            _currentState = value;
-            if (_currentState == State.Walking)
-            {
-                Debug.Log("start walking");
-                _walkingRoutine = StartCoroutine(WalkingRoutine());
-            }
-            else if (_currentState == State.Resting) Resting();
-        }
-    }
+        [SerializeField] private Vector3 startPosition;
+        [SerializeField] private Vector3[] walkPositions;
+        [SerializeField] private Vector3 restPosition;
+        [SerializeField] private State currentState;
 
-    void Start()
-    {
-        transform.position = _startPosition;
-        CurrentState = _currentState;
-    }
+        private int targetPositionIndex;
+        private int positiveMovement = 1;
+        private Coroutine _walkingRoutine;
 
-    public void Resting() {
-        StopMoving();
-        StopCoroutine(_walkingRoutine);
-        transform.position = _restPosition;
-    }
-    private IEnumerator WalkingRoutine()
-    {
-        while (true)
+        public State CurrentState
         {
-            if (IsTargetReached)
+            get => currentState;
+            set
             {
-                if (positiveMovement == 1)
+                currentState = value;
+                if (currentState == State.Walking)
                 {
-                    if (targetPositionIndex == _walkPositions.Length)
-                    {
-                        targetPositionIndex = _walkPositions.Length - 2;
-                        positiveMovement = -1;
-                    }
+                    Debug.Log("start walking");
+                    _walkingRoutine = StartCoroutine(WalkingRoutine());
                 }
-                else
-                {
-                    if (targetPositionIndex == -1)
-                    {
-                        targetPositionIndex = 1;
-                        positiveMovement = 1;
-                    }
-                }
-                MoveTo(_walkPositions[targetPositionIndex]);
-                if (positiveMovement == 1) targetPositionIndex++;
-                else targetPositionIndex--;
+                else if (currentState == State.Resting) Resting();
             }
-            yield return new WaitForSeconds(1f);
         }
-    }
-    public enum State
-    {
-        Walking,
-        Resting
+
+
+        private void Start()
+        {
+            transform.position = startPosition;
+            CurrentState = currentState;
+        }
+
+        public void Resting()
+        {
+            StopMoving();
+            StopCoroutine(_walkingRoutine);
+            transform.position = restPosition;
+        }
+
+        private IEnumerator WalkingRoutine()
+        {
+            while (true)
+            {
+                if (IsTargetReached)
+                {
+                    if (positiveMovement == 1)
+                    {
+                        if (targetPositionIndex == walkPositions.Length)
+                        {
+                            targetPositionIndex = walkPositions.Length - 2;
+                            positiveMovement = -1;
+                        }
+                    }
+                    else
+                    {
+                        if (targetPositionIndex == -1)
+                        {
+                            targetPositionIndex = 1;
+                            positiveMovement = 1;
+                        }
+                    }
+                    MoveTo(walkPositions[targetPositionIndex]);
+                    if (positiveMovement == 1) targetPositionIndex++;
+                    else targetPositionIndex--;
+                }
+                yield return new WaitForSeconds(1f);
+            }
+        }
+        public enum State
+        {
+            Walking,
+            Resting
+        }
     }
 }

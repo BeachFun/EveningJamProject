@@ -18,7 +18,7 @@ namespace Gameplay
 
         public ReactiveProperty<ZombieSensorState> State => state;
 
-        protected override void OnSensorStateUpdate()
+        protected override void SensorStateUpdateHandler()
         {
             if (data.IsLocked.CurrentValue)
             {

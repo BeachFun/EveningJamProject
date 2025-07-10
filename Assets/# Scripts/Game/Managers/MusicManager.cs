@@ -1,26 +1,29 @@
-﻿using UnityEngine;
-using R3;
-using Core;
-using Zenject;
+﻿using Core;
 using Infrastructure;
+using UnityEngine;
+using Zenject;
+using R3;
 
-public class MusicManager : ManagerBase
+namespace Gameplay
 {
-    [Header("Bindings")]
-    [SerializeField] private AudioSource audioSource;
-
-    [Inject] private GameStateService stateService;
-
-    public override void Startup()
+    public class MusicManager : ManagerBase
     {
-        stateService.CurrentGameState
-            .Where(state => state == GameState.Paused)
-            .Subscribe(x => audioSource.mute = true)
-            .AddTo(this);
+        [Header("Bindings")]
+        [SerializeField] private AudioSource audioSource;
 
-        stateService.CurrentGameState
-            .Where(state => state != GameState.Paused)
-            .Subscribe(x => audioSource.mute = false)
-            .AddTo(this);
+        [Inject] private GameStateService stateService;
+
+        public override void Startup()
+        {
+            stateService.CurrentGameState
+                .Where(state => state == GameState.Paused)
+                .Subscribe(x => audioSource.mute = true)
+                .AddTo(this);
+
+            stateService.CurrentGameState
+                .Where(state => state != GameState.Paused)
+                .Subscribe(x => audioSource.mute = false)
+                .AddTo(this);
+        }
     }
 }

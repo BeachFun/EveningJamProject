@@ -1,4 +1,5 @@
 using Infrastructure;
+using Gameplay;
 using UnityEngine;
 using UnityEngine.UI;
 using Zenject;
@@ -89,15 +90,15 @@ namespace Presentation.Screens
 
         private void ConnectArcade(Arcade arcade)
         {
-            inputElementsImage = new Image[arcade.CodeLenght];
-            inputElementsRect = new RectTransform[arcade.CodeLenght];
+            inputElementsImage = new Image[arcade.CodeLength];
+            inputElementsRect = new RectTransform[arcade.CodeLength];
 
             foreach (Transform element in inputPanel.transform)
             {
                 Destroy(element.gameObject);
             }
 
-            for (int i = 0; i < arcade.CodeLenght; i++)
+            for (int i = 0; i < arcade.CodeLength; i++)
             {
                 GameObject element = Instantiate(elementPrefab, inputPanel.transform);
                 inputElementsImage[i] = element.GetComponent<Image>();

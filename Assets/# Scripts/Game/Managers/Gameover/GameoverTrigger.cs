@@ -2,21 +2,24 @@ using Core.Gameplay;
 using UnityEngine;
 using Zenject;
 
-public class GameoverTrigger : MonoBehaviour, IActivatable
+namespace Gameplay
 {
-    [Header("Settings")]
-    [SerializeField] private GameoverState state;
-
-    [Inject] private GameoverManager gameoverManager;
-
-    private void Awake()
+    public class GameoverTrigger : MonoBehaviour, IActivatable
     {
-        GameManagersInstaller.DiContainer.Inject(this);
-    }
+        [Header("Settings")]
+        [SerializeField] private GameoverState state;
 
-    public void Activate()
-    {
-        if (gameObject.activeSelf)
-            gameoverManager.Finish(state);
+        [Inject] private GameoverManager gameoverManager;
+
+        private void Awake()
+        {
+            GameManagersInstaller.DiContainer.Inject(this);
+        }
+
+        public void Activate()
+        {
+            if (gameObject.activeSelf)
+                gameoverManager.Finish(state);
+        }
     }
 }

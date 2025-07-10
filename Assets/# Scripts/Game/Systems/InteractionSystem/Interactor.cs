@@ -1,56 +1,59 @@
-using Gameplay;
 using Infrastructure;
-using R3;
+using Gameplay.Abstaction;
 using UnityEngine;
 using Zenject;
+using R3;
 
-public class Interactor : MonoBehaviour
+namespace Gameplay
 {
-    [Inject] private InputService inputService;
-    [Inject] private GlobalStateService globalStateService;
-    [Inject] private GameStateService gameStateService;
-
-    private ReactiveProperty<IInteraction> currentInteraction = new();
-
-    public ReadOnlyReactiveProperty<IInteraction> CurrentInteraction 
-        => currentInteraction.ToReadOnlyReactiveProperty();
-
-
-    public void ChangeInteraction(IInteraction newInteraction)
+    public class Interactor : MonoBehaviour
     {
-        if (currentInteraction.CurrentValue == newInteraction) return;
+        [Inject] private InputService inputService;
+        [Inject] private GlobalStateService globalStateService;
+        [Inject] private GameStateService gameStateService;
 
-        if (currentInteraction.CurrentValue != null)
+        private ReactiveProperty<IInteraction> currentInteraction = new();
+
+        public ReadOnlyReactiveProperty<IInteraction> CurrentInteraction
+            => currentInteraction.ToReadOnlyReactiveProperty();
+
+
+        private void Awake()
         {
-            currentInteraction.CurrentValue.SetHighlight(false);
+            inputService.Interact += Interact;
         }
 
-        currentInteraction.Value = newInteraction;
-
-        if (currentInteraction.CurrentValue != null)
+        private void OnDestroy()
         {
-            currentInteraction.CurrentValue.SetHighlight(true);
+            inputService.Interact -= Interact;
         }
-    }
 
-    private void Awake()
-    {
-        inputService.Interact += Interact;
-    }
-
-    private void OnDestroy()
-    {
-        inputService.Interact -= Interact;
-    }
-
-    private void Interact()
-    {
-        if (currentInteraction != null && 
-            globalStateService.CurrentGameState.CurrentValue == GlobalGameState.Gameplay &&
-            gameStateService.CurrentGameState.CurrentValue == GameState.FreeRoam)
+        public void ChangeInteraction(IInteraction newInteraction)
         {
-            currentInteraction.CurrentValue.Interact();
-            currentInteraction.Value = null;
+            if (currentInteraction.CurrentValue == newInteraction) return;
+
+            if (currentInteraction.CurrentValue != null)
+            {
+                currentInteraction.CurrentValue.SetHighlight(false);
+            }
+
+            currentInteraction.Value = newInteraction;
+
+            if (currentInteraction.CurrentValue != null)
+            {
+                currentInteraction.CurrentValue.SetHighlight(true);
+            }
+        }
+
+        private void Interact()
+        {
+            if (currentInteraction != null &&
+                globalStateService.CurrentGameState.CurrentValue == GlobalGameState.Gameplay &&
+                gameStateService.CurrentGameState.CurrentValue == GameState.FreeRoam)
+            {
+                currentInteraction.CurrentValue.Interact();
+                currentInteraction.Value = null;
+            }
         }
     }
 }

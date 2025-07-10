@@ -1,21 +1,22 @@
-﻿using Infrastructure;
+﻿using Zenject;
 using R3;
-using Zenject;
 
 namespace Gameplay
 {
     public class SensorManager
     {
+        // TODO: Доработать
+
         public SensorManager(int skillPoints)
         {
             this.skillPoints = skillPoints;
         }
 
-        private int skillPoints;
-
         [Inject] private ZombieSensor zombieSensor;
         [Inject] private AuditorySensor auditorySensor;
         [Inject] private PowerSensor powerSensor;
+
+        private int skillPoints;
 
         public ReactiveProperty<SensorType> currentActiveSensor = new();
 

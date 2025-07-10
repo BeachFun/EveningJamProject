@@ -69,7 +69,7 @@ namespace Presentation.Screens
         public void Input(Arcade.Input input)
         {
             Arcade.InputElement(input);
-            UpdateInput(Arcade.UserInput.Value);
+            UpdateInput(Arcade.UserInput.CurrentValue);
         }
 
         public void InputUp() => Input(Arcade.Input.Up);

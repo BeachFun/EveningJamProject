@@ -24,7 +24,7 @@ namespace Gameplay
         private ReactiveProperty<Input[]> userInput = new ReactiveProperty<Input[]>();
 
         public int CodeLength => codeLength;
-        private ReadOnlyReactiveProperty<Input[]> UserInput => userInput.ToReadOnlyReactiveProperty();
+        public ReadOnlyReactiveProperty<Input[]> UserInput => userInput.ToReadOnlyReactiveProperty();
 
 
         public void Start()

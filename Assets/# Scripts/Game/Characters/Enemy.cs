@@ -1,108 +1,71 @@
 using Infrastructure;
+using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 using Zenject;
 using R3;
 
 namespace Gameplay
 {
+    [RequireComponent(typeof(EnemyVision), typeof(EnemyMovement), typeof(CharacterVoice))]
     public class Enemy : MonoBehaviour
     {
-        [SerializeField] private Animator _animator;
-        //[SerializeField] private Rigidbody _rigidbody;
-        [SerializeField] private float _moveSpeed = 3f;
-        [SerializeField] private float _stoppingDistance = 0.2f;
-        [SerializeField] private float _rotationSpeed = 10f;
-        [SerializeField] private float currentSpeed;
-
+        [Inject] private GameoverManager gameoverManager;
         [Inject] private GameStateService gameStateService;
 
-        //private static readonly int IsWalking = Animator.StringToHash("IsWalking");
-        private bool isMoving;
-        private bool isTargetReached = true;
-        private Vector3 targetPosition;
-        private CharacterComponent[] components;
+        private List<CharacterComponent> components;
 
-        public float Speed
-        {
-            get => currentSpeed;
-            private set
-            {
-                currentSpeed = value;
-                _animator.SetFloat("Speed", value);
-            }
-        }
-        public bool IsTargetReached
-        {
-            get => isTargetReached;
-            set => isTargetReached = value;
-        }
+        public EnemyVision Vision { get; private set; }
+        public EnemyMovement Movement { get; private set; }
+        public CharacterVoice Voice { get; private set; }
+
 
         private void Awake()
         {
-            components = GetComponents<CharacterComponent>();
+            components = GetComponents<CharacterComponent>().ToList();
 
-            GameServicesInstaller.DiContainer.Inject(this);
+            Vision = GetComponent<EnemyVision>();
+            Movement = GetComponent<EnemyMovement>();
+            Voice = GetComponent<CharacterVoice>();
+
+            Vision.VisibleTarget
+                .Where(target => target is not null)
+                .Subscribe(value => gameoverManager.Finish(GameoverState.LoseDetected))
+                .AddTo(this);
 
             gameStateService.CurrentGameState
-                .Subscribe(state =>
+                .Where(state => state == GameState.Paused ||
+                                state == GameState.GameOver ||
+                                state == GameState.Arcade)
+                .Subscribe(value =>
                 {
-                    bool isActive = state == GameState.FreeRoam;
-                    this.gameObject.SetActive(isActive);
-                    foreach (var component in components)
-                        if (isActive) component.Activate();
-                        else component.Deactivate();
+                    components.ForEach(x => x.Deactivate());
+                })
+                .AddTo(this);
+
+            gameStateService.CurrentGameState
+                .Where(state => state == GameState.FreeRoam)
+                .Subscribe(value =>
+                {
+                    components.ForEach(x => x.Activate());
                 })
                 .AddTo(this);
         }
 
-        private void Update()
+        /// <summary>
+        /// Преследование цели
+        /// </summary>
+        public void OnPlayerSpotted(Transform player)
         {
-            if (!isMoving) return;
-
-            Vector3 direction = (targetPosition - transform.position).normalized;
-            float distance = Vector3.Distance(transform.position, targetPosition);
-
-            // Если враг уже у цели
-            if (distance <= _stoppingDistance)
-            {
-                isTargetReached = true;
-                StopMoving();
-                return;
-            }
-
-            // Плавный поворот в сторону движения
-            if (direction != Vector3.zero)
-            {
-                Quaternion targetRotation = Quaternion.LookRotation(direction);
-                transform.rotation = Quaternion.Slerp(
-                    transform.rotation,
-                    targetRotation,
-                    _rotationSpeed * Time.deltaTime
-                );
-            }
-
-            transform.position += direction * (_moveSpeed * Time.deltaTime);
+            Movement.Target = player;
         }
 
-        public void MoveTo(Vector3 position)
+        /// <summary>
+        /// Возвращение к обычному состоянию
+        /// </summary>
+        public void OnLoseSight()
         {
-            Debug.Log("MoveTo" + position);
-            isTargetReached = false;
-            targetPosition = position;
-            //_targetPosition.y = transform.position.y;
-            isMoving = true;
-            Speed = _moveSpeed;
-        }
-        public void StopMoving()
-        {
-            isMoving = false;
-            Speed = 0;
-
-            //    if (_rigidbody != null)
-            //    {
-            //        _rigidbody.linearVelocity = Vector3.zero;
-            //        _rigidbody.angularVelocity = Vector3.zero;
-            //    }
+            Movement.ReturnToPatrol();
         }
 
         public void ShowOutline(bool isShow)

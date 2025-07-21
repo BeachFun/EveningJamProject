@@ -3568,6 +3568,7 @@ GameObject:
   - component: {fileID: 7890167667758453937}
   - component: {fileID: -7959707190820470475}
   - component: {fileID: -3850888398817123694}
+  - component: {fileID: 9075756302991677867}
   - component: {fileID: 6518997650050058810}
   - component: {fileID: 4970016225318991781}
   - component: {fileID: 1726715459919095903}
@@ -3673,12 +3674,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c22bbe2f684042d4dbe9fc7c9e7ab24b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  components: []
-  _animator: {fileID: 0}
-  _moveSpeed: 3
-  _stoppingDistance: 0.2
-  _rotationSpeed: 10
-  _currentSpeed: 0
 --- !u!114 &-3850888398817123694
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3691,12 +3686,34 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3b5282cf78f03874b83ef4d9ba3338ab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _mumbles: []
-  _phrases: []
-  _state: 0
-  _minPause: 3
-  _maxPause: 6
-  _isActive: 1
+  mumbles: []
+  phrases: []
+  state: 0
+  minPause: 0
+  maxPause: 0
+  isActive: 0
+--- !u!195 &9075756302991677867
+NavMeshAgent:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8173143095227471618}
+  m_Enabled: 1
+  m_AgentTypeID: 0
+  m_Radius: 0.5
+  m_Speed: 3.5
+  m_Acceleration: 8
+  avoidancePriority: 50
+  m_AngularSpeed: 120
+  m_StoppingDistance: 0
+  m_AutoTraverseOffMeshLink: 1
+  m_AutoBraking: 1
+  m_AutoRepath: 1
+  m_Height: 2
+  m_BaseOffset: 0
+  m_WalkableMask: 4294967295
+  m_ObstacleAvoidanceType: 4
 --- !u!114 &6518997650050058810
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3709,6 +3726,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: acc45fc6af8b326418029986db807ca6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  currentMode: 0
+  patrolPoints: []
 --- !u!114 &4970016225318991781
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3721,14 +3740,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d3195e6ec92d1d24690bc1090f59e423, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _viewDistance: 10
-  _viewAngle: 90
-  _obstacleMask:
+  visionAngle: 60
+  visionDistance: 10
+  targetTag: Player
+  targetMask:
+    serializedVersion: 2
+    m_Bits: 1
+  obstacleMask:
     serializedVersion: 2
     m_Bits: 0
-  _rayCount: 50
-  _idleColor: {r: 0, g: 1, b: 1, a: 0.2}
-  _detectedColor: {r: 1, g: 0, b: 0, a: 0.3}
+  eyePosition: {fileID: 0}
+  visibleColor: {r: 0, g: 1, b: 0, a: 1}
+  blockedColor: {r: 1, g: 0.92156863, b: 0.015686275, a: 1}
+  coneColor: {r: 0, g: 1, b: 0, a: 0.15}
 --- !u!82 &1726715459919095903
 AudioSource:
   m_ObjectHideFlags: 0

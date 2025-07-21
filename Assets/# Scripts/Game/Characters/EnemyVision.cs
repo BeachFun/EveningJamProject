@@ -1,91 +1,96 @@
 ﻿using UnityEngine;
-using Zenject;
+using R3;
 
 namespace Gameplay
 {
-    [RequireComponent(typeof(Enemy))]
+    /// <summary>
+    /// 
+    /// </summary>
+    [RequireComponent(typeof(Collider))]
     public class EnemyVision : CharacterComponent
     {
         [Header("Vision Settings")]
-        [SerializeField] private float viewDistance = 10f;
-        [SerializeField][Range(0, 180)] private float viewAngle = 90f;
+        [SerializeField] private float visionAngle = 60f;
+        [SerializeField] private float visionDistance = 10f;
+        [SerializeField] private string targetTag;
+        [SerializeField] private LayerMask targetMask;
         [SerializeField] private LayerMask obstacleMask;
-        [Tooltip("Количество лучей для плавного конуса")]
-        [SerializeField] private int rayCount = 50;
-        [SerializeField] private Color idleColor = new Color(0, 1, 1, 0.2f);
-        [SerializeField] private Color detectedColor = new Color(1, 0, 0, 0.3f);
+        [SerializeField] private Transform eyePosition;
+        [Header("Debug")]
+        [SerializeField] private Color visibleColor = Color.green;
+        [SerializeField] private Color blockedColor = Color.yellow;
+        [SerializeField] private Color coneColor = new Color(0, 1, 0, 0.15f);
 
-        [Inject] private GameoverManager gameoverManager;
+        private ReactiveProperty<Transform> visibleTarget = new();
 
-        private Transform player;
-        private bool playerDetected;
+        public ReadOnlyReactiveProperty<Transform> VisibleTarget
+            => visibleTarget.ToReadOnlyReactiveProperty();
 
-
-        protected override void Awake()
-        {
-            base.Awake();
-
-            GameManagersInstaller.DiContainer.Inject(this); // TODO: Заделать дыру
-        }
 
         private void FixedUpdate()
         {
             if (ComponentState.CurrentValue != LifeState.Activated) return;
 
-            playerDetected = CanSeePlayer();
-
-            if (playerDetected) gameoverManager.Finish(GameoverState.LoseDetected);
+            ScanForTargets();
         }
 
-        public bool CanSeePlayer()
+        public void ScanForTargets()
         {
-            if (player == null) return false;
+            Vector3 origin = eyePosition ? eyePosition.position : transform.position;
+            Vector3 forward = transform.forward;
 
-            Vector3 dirToPlayer = (player.position - transform.position).normalized;
-            float dstToPlayer = Vector3.Distance(transform.position, player.position);
-            float angleToPlayer = Vector3.Angle(transform.forward, dirToPlayer);
+            Collider[] hits = Physics.OverlapSphere(origin, visionDistance, targetMask);
 
-            return dstToPlayer <= viewDistance &&
-                   angleToPlayer <= viewAngle / 2f &&
-                   !Physics.Raycast(transform.position, dirToPlayer, dstToPlayer, obstacleMask);
-        }
-
-        private void OnDrawGizmos()
-        {
-            if (!Application.isPlaying) return;
-
-            Gizmos.color = Color.blue;
-            Gizmos.DrawRay(transform.position, transform.forward * viewDistance);
-
-            DrawVisionCone();
-
-            if (playerDetected)
+            foreach (var hit in hits)
             {
-                Gizmos.color = Color.red;
-                Gizmos.DrawLine(transform.position, player.position);
+                Transform target = hit.transform;
+                Vector3 toTarget = (target.position - origin).normalized;
+
+                float angleToTarget = Vector3.Angle(forward, toTarget);
+                if (angleToTarget > visionAngle * 0.5f)
+                    continue;
+
+                if (!Physics.Linecast(origin, target.position, obstacleMask) &&
+                    target.CompareTag(targetTag) || string.IsNullOrEmpty(targetTag))
+                {
+                    visibleTarget.Value = target;
+                    Debug.DrawLine(origin, target.position, visibleColor, 0.1f);
+                }
+                else
+                {
+                    Debug.DrawLine(origin, target.position, blockedColor, 0.1f);
+                }
             }
         }
 
-        private void DrawVisionCone()
+        private void OnDrawGizmosSelected()
         {
-            float halfAngle = viewAngle / 2f;
-            Vector3 forward = transform.forward * viewDistance;
-            Vector3 startPoint = transform.position;
+            if (!enabled) return;
 
-            Gizmos.color = playerDetected ? detectedColor : idleColor;
+            Vector3 origin = eyePosition ? eyePosition.position : transform.position;
+            Vector3 forward = transform.forward;
 
-            // Рисование сектора через треугольники
-            Vector3 prevPoint = startPoint + Quaternion.Euler(0, -halfAngle, 0) * forward;
-            for (int i = 1; i <= rayCount; i++)
+            Gizmos.color = coneColor;
+            DrawVisionConeGizmo(origin, forward, visionAngle, visionDistance, 24);
+        }
+
+        private void DrawVisionConeGizmo(Vector3 origin, Vector3 forward, float angle, float distance, int segments)
+        {
+            Vector3 leftBound = Quaternion.Euler(0, -angle * 0.5f, 0) * forward;
+            Vector3 rightBound = Quaternion.Euler(0, angle * 0.5f, 0) * forward;
+
+            Gizmos.DrawLine(origin, origin + leftBound * distance);
+            Gizmos.DrawLine(origin, origin + rightBound * distance);
+
+            Vector3 previousPoint = origin + leftBound * distance;
+            float step = angle / segments;
+
+            for (int i = 1; i <= segments; i++)
             {
-                float angle = Mathf.Lerp(-halfAngle, halfAngle, i / (float)rayCount);
-                Vector3 nextPoint = startPoint + Quaternion.Euler(0, angle, 0) * forward;
-
-                Gizmos.DrawLine(startPoint, nextPoint);
-                Gizmos.DrawLine(startPoint, prevPoint);
-                Gizmos.DrawLine(prevPoint, nextPoint);
-
-                prevPoint = nextPoint;
+                Vector3 nextDir = Quaternion.Euler(0, -angle * 0.5f + step * i, 0) * forward;
+                Vector3 nextPoint = origin + nextDir * distance;
+                Gizmos.DrawLine(previousPoint, nextPoint);
+                previousPoint = nextPoint;
             }
         }
     }
